@@ -1,3 +1,4 @@
+import argparse
 from pathlib import Path
 from bs4 import BeautifulSoup
 import json
@@ -6,18 +7,23 @@ from string import ascii_uppercase
 
 
 def main():
-    IN = Path().joinpath("html", "2025 ICPC Asia Seoul Regional.html")
-    OUT = Path().joinpath("json", "standings_2025_seoul.json")
-    with IN.open("r") as f:
-        text = f.read()
-    soup = BeautifulSoup(text, "html.parser")
-    standings = (
-        soup.find("body")
-        .find("div", id="wrapper")
-        .find("div", id="body")
-        .find("div", id="team-list")
-    )
-    TaskInfo = list(ascii_uppercase[:13])
+    parser = argparse.ArgumentParser(description="保存済みSeoul順位表HTMLをJSONに変換する")
+    parser.add_argument("--year", type=int, default=2026)
+    parser.add_argument("--input", type=Path, help="ブラウザで描画後に保存したHTML")
+    parser.add_argument("--output", type=Path)
+    args = parser.parse_args()
+    root = Path(__file__).resolve().parent
+    IN = args.input or root / "html" / f"{args.year} ICPC Asia Seoul Regional.html"
+    OUT = args.output or root / "json" / f"standings_{args.year}_seoul.json"
+    soup = BeautifulSoup(IN.read_text(encoding="utf-8"), "html.parser")
+    standings = soup.select_one("#team-list")
+    teams = standings.find_all("div", id=re.compile(r"^team-")) if standings else []
+    if not teams:
+        parser.error("チーム行がありません。順位表をブラウザで描画してからHTMLを保存してください。")
+    problem_count = len(teams[0].select(".results .problem-result"))
+    if not 1 <= problem_count <= len(ascii_uppercase):
+        parser.error("HTMLから問題数を取得できません。")
+    TaskInfo = list(ascii_uppercase[:problem_count])
     ContestData = {
         "UnitTime": "minute",
         "Penalty": 20,
@@ -25,7 +31,7 @@ def main():
         "TaskInfo": TaskInfo,
     }
     StandingsData = []
-    for team in standings.find_all("div", id=re.compile(r"^team-")):
+    for team in teams:
         data = {}
         Score = int(team.find("span", class_="solved-count").get_text(strip=True))
         Rank = int(team.find("span", class_="team-rank").get_text(strip=True))
@@ -75,7 +81,8 @@ def main():
         assert Score == Score_
         data["TaskResults"] = TaskResults
         StandingsData.append(data)
-    with OUT.open("w") as f:
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    with OUT.open("w", encoding="utf-8") as f:
         print(
             json.dumps(
                 {
