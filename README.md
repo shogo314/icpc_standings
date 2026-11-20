@@ -2,9 +2,14 @@
 
 ## Seoul順位表の更新
 
-順位表をブラウザで開き、チーム行が表示された状態のHTMLを
-`html/2026 ICPC Asia Seoul Regional.html` に保存します。
-JavaScript描画前のページソースだけでは変換できません。
+2026年の公式最終順位表は、埋め込みJSONを含むHTMLをそのまま保存できます。
+
+```bash
+curl -L --fail https://static.icpckorea.net/2026/regional/scoreboard/ -o 'html/2026 ICPC Asia Seoul Regional.html'
+```
+
+旧形式の順位表はブラウザで開き、チーム行が表示された状態のHTMLを保存します。
+旧形式ではJavaScript描画前のページソースだけでは変換できません。
 開催中・凍結中のHTMLは、その時点の公開状況を表し、最終結果とは限りません。
 
 ```bash
