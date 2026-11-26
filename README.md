@@ -4,7 +4,7 @@
 
 - `sources/<シーズン>/<地域>/<大会ID>/` に、取得した順位表と転記データを大会ごとに置きます。
 - `json/standings_<大会ID>.json` は変換済みの順位表です。ICPC Replayはこの形式のファイルを取り込みます。
-- リポジトリ直下のPythonスクリプトは現行の変換用です。`old/` には過去の順位表形式向けのスクリプトがあります。
+- `tools/` に現行のJSON変換スクリプト、`tools/legacy/` に過去の順位表形式向けのスクリプトを置きます。
 
 シーズンは開催年と分けて `2026-2027` のように書きます。地域名には `asia-pacific` や `europe` などを使い、World Finalsは `world-finals` に置きます。大会IDの年は大会名の年に合わせます。たとえば2025年のWorld Finalsは `sources/2024-2025/world-finals/2025_world_finals/` です。
 
@@ -23,7 +23,7 @@ curl -L --fail https://static.icpckorea.net/2026/regional/scoreboard/ -o sources
 開催中・凍結中のHTMLは、その時点の公開状況を表し、最終結果とは限りません。
 
 ```bash
-python3 seoul.py
+python3 tools/seoul.py
 ```
 
 `json/standings_2026_seoul.json` を生成します。別年度は `--year 2025`、
@@ -31,14 +31,7 @@ python3 seoul.py
 問題数はHTMLから読み取り、各チームの正解数・ペナルティと照合してから出力します。
 BeautifulSoup4が必要です。
 
-ICPC Replayへの反映は、Replayリポジトリで以下を実行します。
-
-```bash
-python3 tools/import_seoul.py --year 2026
-npm run build
-```
-
-JSONの生成・コピーと、大会一覧への登録まで行います。更新後は差分を確認してコミット・pushしてください。
+ICPC Replayに反映するには、生成したJSONをReplayリポジトリの `public/json/` にコピーします。新しい大会の登録方法は [ICPC ReplayのREADME](https://github.com/shogo314/icpc-replay#順位表データを更新する) を参照してください。
 
 ## Manila 2025順位表
 
@@ -48,7 +41,7 @@ JSONの生成・コピーと、大会一覧への登録まで行います。更�
 画像: https://icpc.ateneo.edu/images/finalscoreboard.png
 
 ```bash
-python3 manila.py
+python3 tools/manila.py
 ```
 
 37チームの総正解数・総ペナルティと、画像下部の問題別正解数・誤答数・最初の正解時刻を照合し、
@@ -74,16 +67,16 @@ TSVの `Results` は `A=2` が2分・1回目で正解、`C=269/2` が269分・2�
 | North America | `2026_pacific_northwest_d2` | 74 | [Pacific Northwest D2最終順位表](https://pnw.na.icpc.global/scoreboard/2026/real/index_D2.html) |
 | Northern Eurasia | `2026_uzbekistan` | 80 | [Uzbekistan Regional最終順位表](https://opentrains.opencup.org/uz2026res) |
 
-`convert_scoreboard.py` で各チームの正解数・ペナルティを元の順位表と照合してからJSONを生成します。北米は順位表の形式に応じて `pc2` または `kattis`、中南米は `moj`、ウズベキスタンは `opentrains`、南太平洋は `tsv` を指定します。中南米のJSONには公式順位が付いたチームを収録しています。Pacific NorthwestはD1とD2で問題セットが異なるため、別のJSONです。
+`tools/convert_scoreboard.py` で各チームの正解数・ペナルティを元の順位表と照合してからJSONを生成します。北米は順位表の形式に応じて `pc2` または `kattis`、中南米は `moj`、ウズベキスタンは `opentrains`、南太平洋は `tsv` を指定します。中南米のJSONには公式順位が付いたチームを収録しています。Pacific NorthwestはD1とD2で問題セットが異なるため、別のJSONです。
 
-North Centralの `scoreboard.html` は、ブラウザーで全会場の最終順位表を表示して保存したHTMLから、順位表部分だけを抜き出したものです。変換は `python3 convert_scoreboard.py kattis sources/2026-2027/north-america/2026_north_central/scoreboard.html json/standings_2026_north_central.json` で再実行できます。
+North Centralの `scoreboard.html` は、ブラウザーで全会場の最終順位表を表示して保存したHTMLから、順位表部分だけを抜き出したものです。変換は `python3 tools/convert_scoreboard.py kattis sources/2026-2027/north-america/2026_north_central/scoreboard.html json/standings_2026_north_central.json` で再実行できます。
 
 南太平洋の `scoreboard.jpg` は公式報告書4ページ目の順位表画像（図11）を抽出したものです。転記TSVの問題ごとのセルは、正解なら「試行数/正解分」、未正解なら「誤答数/-」、未提出なら空欄です。チーム別の集計に加え、問題別の正解数・誤答数・最初の正解時刻を画像と照合しました。
 
 中南米合同大会の公式表には開催概要の300分を過ぎた正解が3件あります。表の時刻と総ペナルティを保持し、順位推移は最後の正解が記録された352分まで表示できるようにしています。
 
 ```bash
-python3 convert_scoreboard.py moj sources/2026-2027/latin-america/2026_latin_america/scoreboard.html json/standings_2026_latin_america.json --duration 352
+python3 tools/convert_scoreboard.py moj sources/2026-2027/latin-america/2026_latin_america/scoreboard.html json/standings_2026_latin_america.json --duration 352
 ```
 
 ### Asia East（XCPCIO）
@@ -103,5 +96,5 @@ python3 convert_scoreboard.py moj sources/2026-2027/latin-america/2026_latin_ame
 提出ログから各問題の最初の正解と、それまでにペナルティ対象となった誤答を集計します。正解時刻は分未満を切り捨て、正解数、総ペナルティ、最後の正解時刻で順位を決めます。同じ3項目なら同順位です。
 
 ```bash
-python3 convert_xcpcio.py sources/2026-2027/asia-east/2026_xian json/standings_2026_xian.json
+python3 tools/convert_xcpcio.py sources/2026-2027/asia-east/2026_xian json/standings_2026_xian.json
 ```

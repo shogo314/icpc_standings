@@ -4,9 +4,9 @@ import json
 
 
 def main():
-    root = Path(__file__).resolve().parent
-    IN = root / "sources" / "2025-2026" / "asia-pacific" / "2026_asia_pacific" / "scoreboard.html"
-    OUT = root.joinpath("json", "standings_2026_asia_pacific.json")
+    root = Path(__file__).resolve().parents[1]
+    IN = root / "sources" / "2025-2026" / "asia-pacific" / "2025_yokohama" / "scoreboard.html"
+    OUT = root.joinpath("json", "standings_2025_yokohama.json")
     with IN.open("r") as f:
         text = f.read()
     soup = BeautifulSoup(text, "html.parser")
@@ -64,7 +64,7 @@ def main():
             # print(problem)
             bg = problem.find("div", class_="team-colored-col-bg").get("class", [])[1]
             assert bg.startswith("bg-")
-            if bg == "bg-solved" or bg == "bg-solved-first":
+            if bg == "bg-solved":
                 tm, wa = list(problem.find("div", class_="team-colored-col-fg").stripped_strings)
                 tm = tm.split(":")
                 assert len(tm) == 2

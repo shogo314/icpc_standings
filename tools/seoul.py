@@ -118,7 +118,7 @@ def main():
     parser.add_argument("--input", type=Path, help="公式公開HTML、またはブラウザで描画後に保存したHTML")
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
-    root = Path(__file__).resolve().parent
+    root = Path(__file__).resolve().parents[1]
     season = f"{args.year}-{args.year + 1}"
     IN = args.input or root / "sources" / season / "asia-pacific" / f"{args.year}_seoul" / "scoreboard.html"
     OUT = args.output or root / "json" / f"standings_{args.year}_seoul.json"

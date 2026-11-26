@@ -58,7 +58,7 @@ def convert(source):
 
 
 def main():
-    root = Path(__file__).resolve().parent
+    root = Path(__file__).resolve().parents[1]
     parser = argparse.ArgumentParser(description=__doc__)
     source = root / "sources" / "2025-2026" / "asia-pacific" / "2025_manila" / "standings.tsv"
     parser.add_argument("--input", type=Path, default=source)

@@ -4,7 +4,7 @@ import json
 
 
 def main():
-    root = Path(__file__).resolve().parent
+    root = Path(__file__).resolve().parents[1]
     IN = root / "sources" / "2024-2025" / "world-finals" / "2025_world_finals" / "scoreboard.html"
     OUT = root.joinpath("json", "standings_2025_world_finals.json")
     with IN.open("r") as f:

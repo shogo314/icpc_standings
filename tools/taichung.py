@@ -5,7 +5,7 @@ from string import ascii_uppercase
 
 
 def main():
-    root = Path(__file__).resolve().parent
+    root = Path(__file__).resolve().parents[1]
     IN = root / "sources" / "2025-2026" / "asia-pacific" / "2025_taichung" / "scoreboard.html"
     OUT = root.joinpath("json", "standings_2025_taichung.json")
     with IN.open("r") as f:
