@@ -60,7 +60,8 @@ def convert(source):
 def main():
     root = Path(__file__).resolve().parent
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--input", type=Path, default=root / "transcriptions" / "manila_2025.tsv")
+    source = root / "sources" / "2025-2026" / "asia-pacific" / "2025_manila" / "standings.tsv"
+    parser.add_argument("--input", type=Path, default=source)
     parser.add_argument("--output", type=Path, default=root / "json" / "standings_2025_manila.json")
     args = parser.parse_args()
     data = convert(args.input)

@@ -178,7 +178,7 @@ def to_dict(f: list[tuple[int, str]]) -> dict:
 
 def main():
     html_data = ""
-    with open("html/ICPC 2024 World Finals.html", "r") as f:
+    with open("sources/2023-2024/world-finals/2024_world_finals/scoreboard.html", "r") as f:
         html_data = f.read()
     b = bracket_analysis(html_data)
     formated = depth_analysis(b)

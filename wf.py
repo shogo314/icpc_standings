@@ -4,8 +4,9 @@ import json
 
 
 def main():
-    IN = Path().joinpath("html", "ICPC 2025 World Finals.html")
-    OUT = Path().joinpath("json", "standings_2025_world_finals.json")
+    root = Path(__file__).resolve().parent
+    IN = root / "sources" / "2024-2025" / "world-finals" / "2025_world_finals" / "scoreboard.html"
+    OUT = root.joinpath("json", "standings_2025_world_finals.json")
     with IN.open("r") as f:
         text = f.read()
     soup = BeautifulSoup(text, "html.parser")

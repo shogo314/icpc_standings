@@ -1,0 +1,326 @@
+<HTML>
+    <HEAD>
+        <META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <TITLE>The 2026 ICPC Pacific Northwest Regional Contest</TITLE>
+        <link rel="stylesheet" type="text/css" href="standings.css">
+        <script type="text/javascript">
+				
+					function rgbStringToArray(str) {
+						// Remove 'rgb(' and ')' and split by comma
+						return str
+							.replace(/[^\d,]/g, '') // Remove non-digits and non-commas
+							.split(',')
+							.map(Number);           // Convert each to a number
+					}
+					function getLuminance(rgb) {
+						function channel(c) {
+							var v = c / 255;
+							return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4);
+						}
+						return 0.2126 * channel(rgb[0]) + 0.7152 * channel(rgb[1]) + 0.0722 * channel(rgb[2]);
+					}
+					function getBestTextColor(rgb) {
+						return getLuminance(rgb) > 0.179 ? 'black' : 'white';
+					}
+					window.addEventListener('DOMContentLoaded', function() {
+						document.querySelectorAll('th[style] a.problem-link-auto').forEach(function(a) {
+							var th = a.closest('th');
+							if (th && th.style.background) {
+								var rgb = rgbStringToArray(th.style.background);
+								a.style.color = getBestTextColor(rgb);
+							}
+						});
+					});
+				
+			</script>
+        <META HTTP-EQUIV="REFRESH" CONTENT="60;">
+        <META HTTP-EQUIV="EXPIRES" CONTENT="0">
+        <META HTTP-EQUIV="CACHE-CONTROL" CONTENT="NO-CACHE">
+        <META HTTP-EQUIV="PRAGMA" CONTENT="NO-CACHE">
+    </HEAD>
+    <BODY>
+        <font face="verdana, arial, helvetica" align="right">
+            <center>
+                <IMG width="60%" SRC="header.svg" align="center">
+                <h2>The 2026 ICPC Pacific Northwest Regional Contest</h2>
+                					&nbsp;
+					
+					
+                <br>
+                Final Scoreboard
+                <br>
+                					Generated: Sun Nov 15 08:27:30 PST 2026
+                <br>
+                							The contest has ended
+						
+                <br>
+                <h3>D2 Standings</h3>
+                <table class="standings-grid-table">
+                    <tr><td><a href="index_British Columbia - D1.html">British Columbia - D1 Site Standings</a></td><td><a href="index_British Columbia - D2.html">British Columbia - D2 Site Standings</a></td><td><a href="index_California - D1.html">California - D1 Site Standings</a></td><td><a href="index_California - D2.html">California - D2 Site Standings</a></td><td><a href="index_D1.html">D1 Region Standings</a></td></tr><tr><td><span style="background-color: #d4edda; color: #155724; padding: 4px 8px; border-radius: 4px; font-weight: bold; display: inline-block;">D2 Region Standings</span></td><td><a href="index_Hawaii - D1.html">Hawaii - D1 Site Standings</a></td><td><a href="index_Hawaii - D2.html">Hawaii - D2 Site Standings</a></td><td><a href="index_Oregon - D1.html">Oregon - D1 Site Standings</a></td><td><a href="index_Oregon - D2.html">Oregon - D2 Site Standings</a></td></tr><tr><td><a href="index_Washington - D1.html">Washington - D1 Site Standings</a></td><td><a href="index_Washington - D2.html">Washington - D2 Site Standings</a></td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+                </table>
+                <br>
+                <br>
+            </center>
+        </font>
+        <center>
+            <TABLE>
+                <tr>
+                    <th><strong><u>Rank</u></strong></th><th><strong><u>Name</u></strong></th><th><strong><u>Solved</u></strong></th><th><strong><u>Time</u></strong></th><th style="background: #ff0000"><a href="problems/A2.pdf" target="_blank" class="problem-link-auto">A</a></th><th style="background: #ffff00"><a href="problems/B2.pdf" target="_blank" class="problem-link-auto">B</a></th><th style="background: #ffffff"><a href="problems/C2.pdf" target="_blank" class="problem-link-auto">C</a></th><th style="background: #800080"><a href="problems/D2.pdf" target="_blank" class="problem-link-auto">D</a></th><th style="background: #ffc0cb"><a href="problems/E2.pdf" target="_blank" class="problem-link-auto">E</a></th><th style="background: #add8e6"><a href="problems/F2.pdf" target="_blank" class="problem-link-auto">F</a></th><th style="background: #006400"><a href="problems/G2.pdf" target="_blank" class="problem-link-auto">G</a></th><th style="background: #c0c0c0"><a href="problems/H2.pdf" target="_blank" class="problem-link-auto">H</a></th><th style="background: #ffa500"><a href="problems/I2.pdf" target="_blank" class="problem-link-auto">I</a></th><th style="background: #964b00"><a href="problems/J2.pdf" target="_blank" class="problem-link-auto">J</a></th><th style="background: #00008b"><a href="problems/K2.pdf" target="_blank" class="problem-link-auto">K</a></th><th style="background: #cd7f32"><a href="problems/L2.pdf" target="_blank" class="problem-link-auto">L</a></th><th style="background: #90ee90"><a href="problems/M2.pdf" target="_blank" class="problem-link-auto">M</a></th><th>Total att/solv</th>
+                </tr>
+                <tr class="even">
+                    <td>1</td><td>162: UBC-O(1) (UBCO)</td><td class="center">10</td><td class="right">1028</td><td class="firstYes">1/9</td><td class="yes">3/30</td><td class="yes">1/39</td><td class="yes">1/16</td><td class="yes">1/27</td><td class="yes">5/66</td><td class="center">0/--</td><td class="firstYes">1/126</td><td class="center">0/--</td><td class="yes">1/176</td><td class="yes">1/142</td><td class="no">1/--</td><td class="firstYes">1/277</td><td>17/10</td>
+                </tr>
+                <tr class="odd">
+                    <td>2</td><td>157: Burger Flippers (UBC)</td><td class="center">9</td><td class="right">1128</td><td class="yes">1/43</td><td class="yes">2/92</td><td class="yes">1/88</td><td class="yes">1/9</td><td class="yes">1/23</td><td class="yes">3/156</td><td class="center">0/--</td><td class="no">3/--</td><td class="no">1/--</td><td class="firstYes">1/107</td><td class="yes">2/221</td><td class="firstYes">6/209</td><td class="center">0/--</td><td>22/9</td>
+                </tr>
+                <tr class="even">
+                    <td>3</td><td>268: Watermelon Icy (UW Tacoma)</td><td class="center">8</td><td class="right">1045</td><td class="yes">1/57</td><td class="yes">3/196</td><td class="yes">1/118</td><td class="yes">2/22</td><td class="yes">2/17</td><td class="yes">3/217</td><td class="center">0/--</td><td class="yes">2/179</td><td class="center">0/--</td><td class="no">2/--</td><td class="firstYes">1/99</td><td class="center">0/--</td><td class="center">0/--</td><td>17/8</td>
+                </tr>
+                <tr class="odd">
+                    <td>4</td><td>165: SFU_Mint (SFU)</td><td class="center">6</td><td class="right">238</td><td class="yes">1/16</td><td class="yes">1/56</td><td class="yes">1/31</td><td class="yes">1/28</td><td class="firstYes">1/9</td><td class="firstYes">3/58</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="no">3/--</td><td class="center">0/--</td><td>14/6</td>
+                </tr>
+                <tr class="even">
+                    <td>5</td><td>355: Milk Monsters (WSU)</td><td class="center">6</td><td class="right">329</td><td class="yes">1/16</td><td class="yes">2/30</td><td class="yes">2/72</td><td class="yes">1/44</td><td class="yes">1/39</td><td class="yes">1/88</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">4/--</td><td class="center">0/--</td><td>13/6</td>
+                </tr>
+                <tr class="odd">
+                    <td>6</td><td>353: The Stereotypes (WSU)</td><td class="center">6</td><td class="right">377</td><td class="yes">1/51</td><td class="yes">3/20</td><td class="yes">1/118</td><td class="yes">1/26</td><td class="yes">1/36</td><td class="yes">2/66</td><td class="center">0/--</td><td class="no">9/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>19/6</td>
+                </tr>
+                <tr class="even">
+                    <td>7</td><td>459: Stanford Times New Roman (Stanford)</td><td class="center">6</td><td class="right">427</td><td class="yes">1/18</td><td class="yes">2/35</td><td class="yes">2/94</td><td class="yes">1/21</td><td class="yes">1/26</td><td class="yes">5/113</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="no">2/--</td><td class="no">1/--</td><td class="no">4/--</td><td class="center">0/--</td><td>21/6</td>
+                </tr>
+                <tr class="odd">
+                    <td>8</td><td>278: Whitworth Corsairs (Whitworth)</td><td class="center">6</td><td class="right">459</td><td class="yes">1/16</td><td class="yes">2/31</td><td class="yes">2/90</td><td class="yes">1/6</td><td class="yes">1/19</td><td class="yes">8/117</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="no">1/--</td><td class="no">4/--</td><td class="center">0/--</td><td>22/6</td>
+                </tr>
+                <tr class="even">
+                    <td>9</td><td>161: UBC-O(logN) (UBCO)</td><td class="center">6</td><td class="right">463</td><td class="yes">1/17</td><td class="yes">1/45</td><td class="yes">1/123</td><td class="yes">1/20</td><td class="yes">2/135</td><td class="yes">2/83</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td>11/6</td>
+                </tr>
+                <tr class="odd">
+                    <td>10</td><td>255: Mt Dew Baja Blast (WWU)</td><td class="center">6</td><td class="right">470</td><td class="yes">1/45</td><td class="yes">2/42</td><td class="yes">3/38</td><td class="yes">1/47</td><td class="yes">1/52</td><td class="yes">4/126</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="no">4/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>17/6</td>
+                </tr>
+                <tr class="even">
+                    <td>11</td><td>455: [D2]2 (San Jose SU)</td><td class="center">6</td><td class="right">490</td><td class="yes">1/28</td><td class="yes">2/47</td><td class="yes">1/37</td><td class="yes">1/32</td><td class="yes">1/61</td><td class="yes">3/225</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>9/6</td>
+                </tr>
+                <tr class="odd">
+                    <td>12</td><td>266: star (UW Tacoma)</td><td class="center">6</td><td class="right">493</td><td class="yes">1/68</td><td class="yes">2/74</td><td class="yes">3/138</td><td class="yes">1/12</td><td class="yes">1/26</td><td class="yes">1/115</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">3/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>12/6</td>
+                </tr>
+                <tr class="even">
+                    <td>13</td><td>260: Cardinal++ (NIC)</td><td class="center">6</td><td class="right">511</td><td class="yes">1/12</td><td class="yes">4/237</td><td class="yes">1/40</td><td class="yes">1/42</td><td class="yes">1/47</td><td class="yes">1/73</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">9/--</td><td class="center">0/--</td><td class="center">0/--</td><td>18/6</td>
+                </tr>
+                <tr class="odd">
+                    <td>14</td><td>462: Humboldt Team 2 (Humboldt)</td><td class="center">6</td><td class="right">515</td><td class="yes">1/59</td><td class="yes">2/49</td><td class="yes">1/101</td><td class="yes">1/24</td><td class="yes">1/122</td><td class="yes">1/140</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>7/6</td>
+                </tr>
+                <tr class="even">
+                    <td>15</td><td>456: 404NotFound (SFBU)</td><td class="center">6</td><td class="right">529</td><td class="yes">1/20</td><td class="yes">3/115</td><td class="yes">1/26</td><td class="yes">1/30</td><td class="yes">1/49</td><td class="yes">6/149</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="center">0/--</td><td>17/6</td>
+                </tr>
+                <tr class="odd">
+                    <td>16</td><td>259: Spaghetti Code Factory (WWU)</td><td class="center">6</td><td class="right">542</td><td class="yes">1/21</td><td class="yes">1/87</td><td class="yes">5/134</td><td class="firstYes">1/4</td><td class="yes">1/75</td><td class="yes">3/101</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">6/--</td><td class="center">0/--</td><td>20/6</td>
+                </tr>
+                <tr class="even">
+                    <td>17</td><td>160: BYD (UBC)</td><td class="center">6</td><td class="right">545</td><td class="yes">1/23</td><td class="firstYes">1/18</td><td class="yes">2/83</td><td class="yes">1/26</td><td class="yes">1/61</td><td class="yes">6/214</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">3/--</td><td class="center">0/--</td><td class="center">0/--</td><td>15/6</td>
+                </tr>
+                <tr class="odd">
+                    <td>18</td><td>279: Emerald City Rust Artists (UW Tacoma)</td><td class="center">6</td><td class="right">600</td><td class="yes">1/58</td><td class="yes">3/162</td><td class="yes">2/217</td><td class="yes">1/13</td><td class="yes">1/22</td><td class="yes">1/68</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="no">6/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>16/6</td>
+                </tr>
+                <tr class="even">
+                    <td>19</td><td>151: UVic-Owl (UVic)</td><td class="center">6</td><td class="right">603</td><td class="yes">1/22</td><td class="yes">2/133</td><td class="yes">1/186</td><td class="yes">1/9</td><td class="yes">1/73</td><td class="yes">3/120</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="no">2/--</td><td class="center">0/--</td><td>13/6</td>
+                </tr>
+                <tr class="odd">
+                    <td>20</td><td>163: SFU_Pink (SFU)</td><td class="center">6</td><td class="right">617</td><td class="yes">1/39</td><td class="yes">9/81</td><td class="yes">1/63</td><td class="yes">1/29</td><td class="yes">1/18</td><td class="yes">4/167</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td>20/6</td>
+                </tr>
+                <tr class="even">
+                    <td>21</td><td>356: wildcats (Linfield)</td><td class="center">6</td><td class="right">629</td><td class="yes">1/50</td><td class="yes">2/41</td><td class="firstYes">1/13</td><td class="yes">1/34</td><td class="yes">1/18</td><td class="yes">9/293</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>17/6</td>
+                </tr>
+                <tr class="odd">
+                    <td>22</td><td>273: Git Push 'n Pray (UW Tacoma)</td><td class="center">6</td><td class="right">668</td><td class="yes">1/24</td><td class="yes">3/78</td><td class="yes">2/112</td><td class="yes">1/51</td><td class="yes">1/137</td><td class="yes">1/206</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td>10/6</td>
+                </tr>
+                <tr class="even">
+                    <td>23</td><td>452: Highway to Heaps (CSUMB)</td><td class="center">6</td><td class="right">746</td><td class="yes">1/50</td><td class="yes">3/231</td><td class="yes">1/123</td><td class="yes">1/16</td><td class="yes">1/12</td><td class="yes">2/254</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>9/6</td>
+                </tr>
+                <tr class="odd">
+                    <td>24</td><td>453: [D2]0 (San Jose SU)</td><td class="center">6</td><td class="right">773</td><td class="yes">1/84</td><td class="yes">3/164</td><td class="yes">1/49</td><td class="yes">1/43</td><td class="yes">1/72</td><td class="yes">3/281</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td>13/6</td>
+                </tr>
+                <tr class="even">
+                    <td>25</td><td>166: SFU_NachoCheese (SFU)</td><td class="center">6</td><td class="right">773</td><td class="yes">1/41</td><td class="yes">3/138</td><td class="yes">4/283</td><td class="yes">1/29</td><td class="yes">1/29</td><td class="yes">3/113</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>13/6</td>
+                </tr>
+                <tr class="odd">
+                    <td>26</td><td>258: O(Maybe) (WWU)</td><td class="center">6</td><td class="right">788</td><td class="yes">1/32</td><td class="yes">4/111</td><td class="yes">2/242</td><td class="yes">1/35</td><td class="yes">1/119</td><td class="yes">2/149</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">10/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>21/6</td>
+                </tr>
+                <tr class="even">
+                    <td>27</td><td>257: While(true): fork() (WWU)</td><td class="center">6</td><td class="right">858</td><td class="yes">1/35</td><td class="yes">4/74</td><td class="yes">1/109</td><td class="yes">1/85</td><td class="yes">1/81</td><td class="yes">8/274</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">3/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>19/6</td>
+                </tr>
+                <tr class="odd">
+                    <td>28</td><td>351: River Otters (Lewis &amp; Clark)</td><td class="center">6</td><td class="right">872</td><td class="yes">1/21</td><td class="yes">2/43</td><td class="yes">2/169</td><td class="yes">1/157</td><td class="yes">1/149</td><td class="yes">5/213</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">5/--</td><td class="center">0/--</td><td class="center">0/--</td><td>19/6</td>
+                </tr>
+                <tr class="even">
+                    <td>29</td><td>256: The SoftMaxxers (WWU)</td><td class="center">6</td><td class="right">1078</td><td class="yes">1/88</td><td class="yes">3/190</td><td class="yes">2/236</td><td class="yes">1/99</td><td class="yes">1/95</td><td class="yes">4/250</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>12/6</td>
+                </tr>
+                <tr class="odd">
+                    <td>30</td><td>164: SFU_Purple (SFU)</td><td class="center">5</td><td class="right">285</td><td class="yes">1/49</td><td class="yes">2/59</td><td class="yes">1/75</td><td class="yes">1/13</td><td class="yes">1/69</td><td class="no">11/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>17/5</td>
+                </tr>
+                <tr class="even">
+                    <td>31</td><td>457: !Didn't Submit a Team Name! (UCSC)</td><td class="center">5</td><td class="right">311</td><td class="yes">1/33</td><td class="yes">1/53</td><td class="yes">2/62</td><td class="yes">1/60</td><td class="yes">1/83</td><td class="no">2/--</td><td class="no">1/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td>12/5</td>
+                </tr>
+                <tr class="odd">
+                    <td>32</td><td>251: Lute1 (PLU)</td><td class="center">5</td><td class="right">316</td><td class="yes">1/65</td><td class="yes">1/45</td><td class="yes">2/97</td><td class="yes">1/49</td><td class="yes">2/20</td><td class="no">6/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>13/5</td>
+                </tr>
+                <tr class="even">
+                    <td>33</td><td>261: TCSS 380 (UW Tacoma)</td><td class="center">5</td><td class="right">339</td><td class="yes">1/67</td><td class="yes">2/38</td><td class="yes">1/121</td><td class="yes">1/44</td><td class="yes">1/49</td><td class="no">7/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>13/5</td>
+                </tr>
+                <tr class="odd">
+                    <td>34</td><td>464: CXD (De Anza)</td><td class="center">5</td><td class="right">352</td><td class="yes">1/19</td><td class="yes">2/92</td><td class="yes">1/114</td><td class="yes">1/51</td><td class="yes">1/56</td><td class="no">5/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>12/5</td>
+                </tr>
+                <tr class="even">
+                    <td>35</td><td>155: UVic-Peacock (UVic)</td><td class="center">5</td><td class="right">378</td><td class="yes">1/42</td><td class="yes">3/63</td><td class="yes">2/134</td><td class="yes">1/25</td><td class="yes">1/54</td><td class="no">10/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>20/5</td>
+                </tr>
+                <tr class="odd">
+                    <td>36</td><td>267: Junior Loggerithms (Puget Sound)</td><td class="center">5</td><td class="right">483</td><td class="yes">1/84</td><td class="yes">1/123</td><td class="yes">1/212</td><td class="yes">1/17</td><td class="yes">1/47</td><td class="no">2/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>7/5</td>
+                </tr>
+                <tr class="even">
+                    <td>37</td><td>272: Script Huskies (UW Tacoma)</td><td class="center">5</td><td class="right">529</td><td class="yes">1/13</td><td class="no">7/--</td><td class="yes">2/101</td><td class="yes">1/26</td><td class="yes">2/69</td><td class="yes">6/180</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>20/5</td>
+                </tr>
+                <tr class="odd">
+                    <td>38</td><td>352: CLK (OSU)</td><td class="center">5</td><td class="right">530</td><td class="yes">1/87</td><td class="yes">2/144</td><td class="yes">2/98</td><td class="yes">1/23</td><td class="yes">1/138</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>9/5</td>
+                </tr>
+                <tr class="even">
+                    <td>39</td><td>354: Team Name (WSU)</td><td class="center">5</td><td class="right">607</td><td class="yes">1/19</td><td class="yes">7/223</td><td class="yes">1/114</td><td class="yes">2/27</td><td class="yes">1/84</td><td class="no">7/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>19/5</td>
+                </tr>
+                <tr class="odd">
+                    <td>40</td><td>253: Lute3 (PLU)</td><td class="center">5</td><td class="right">622</td><td class="yes">1/37</td><td class="yes">6/121</td><td class="yes">2/251</td><td class="yes">1/42</td><td class="yes">2/31</td><td class="no">4/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">8/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>24/5</td>
+                </tr>
+                <tr class="even">
+                    <td>41</td><td>270: Kennel Panic (Gonzaga U)</td><td class="center">5</td><td class="right">665</td><td class="yes">1/88</td><td class="yes">2/127</td><td class="yes">1/224</td><td class="yes">1/10</td><td class="yes">3/156</td><td class="no">7/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>15/5</td>
+                </tr>
+                <tr class="odd">
+                    <td>42</td><td>275: Whitworth Buccaneers (Whitworth)</td><td class="center">5</td><td class="right">720</td><td class="yes">2/60</td><td class="yes">3/87</td><td class="no">7/--</td><td class="yes">5/36</td><td class="yes">1/102</td><td class="yes">6/195</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>24/5</td>
+                </tr>
+                <tr class="even">
+                    <td>43</td><td>458: vibe coders (UCSC)</td><td class="center">5</td><td class="right">800</td><td class="yes">3/79</td><td class="yes">1/116</td><td class="yes">2/285</td><td class="yes">1/75</td><td class="yes">1/185</td><td class="no">5/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>13/5</td>
+                </tr>
+                <tr class="odd">
+                    <td>44</td><td>461: Wolverines (Sierra)</td><td class="center">4</td><td class="right">298</td><td class="yes">1/22</td><td class="center">0/--</td><td class="yes">1/42</td><td class="yes">1/54</td><td class="yes">2/160</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>5/4</td>
+                </tr>
+                <tr class="even">
+                    <td>45</td><td>553: CatChu! (UH-Hilo)</td><td class="center">4</td><td class="right">391</td><td class="yes">1/76</td><td class="no">2/--</td><td class="no">1/--</td><td class="yes">1/14</td><td class="yes">1/72</td><td class="yes">4/169</td><td class="center">0/--</td><td class="no">5/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>15/4</td>
+                </tr>
+                <tr class="odd">
+                    <td>46</td><td>451: Heaps Don't Lie (CSUMB)</td><td class="center">4</td><td class="right">455</td><td class="yes">1/63</td><td class="yes">4/295</td><td class="no">3/--</td><td class="yes">1/11</td><td class="yes">1/26</td><td class="no">2/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>12/4</td>
+                </tr>
+                <tr class="even">
+                    <td>47</td><td>274: Whitworth Pirates (Whitworth)</td><td class="center">4</td><td class="right">473</td><td class="yes">2/43</td><td class="center">0/--</td><td class="yes">1/127</td><td class="yes">1/115</td><td class="yes">1/168</td><td class="no">3/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>9/4</td>
+                </tr>
+                <tr class="odd">
+                    <td>48</td><td>271: There's a Python in my boot! (Gonzaga U)</td><td class="center">4</td><td class="right">571</td><td class="yes">1/75</td><td class="center">0/--</td><td class="yes">1/243</td><td class="yes">4/104</td><td class="yes">3/49</td><td class="no">3/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>12/4</td>
+                </tr>
+                <tr class="even">
+                    <td>49</td><td>555: #FF69B4 (HPU)</td><td class="center">4</td><td class="right">592</td><td class="yes">1/78</td><td class="no">4/--</td><td class="yes">1/289</td><td class="yes">1/57</td><td class="yes">1/168</td><td class="no">3/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>11/4</td>
+                </tr>
+                <tr class="odd">
+                    <td>50</td><td>265: Shaved Lightning (UW Tacoma)</td><td class="center">4</td><td class="right">595</td><td class="yes">4/169</td><td class="no">11/--</td><td class="yes">3/90</td><td class="yes">1/50</td><td class="yes">4/126</td><td class="no">10/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>33/4</td>
+                </tr>
+                <tr class="even">
+                    <td>51</td><td>551: T-Cubed (BYU Hawaii)</td><td class="center">4</td><td class="right">634</td><td class="yes">1/173</td><td class="center">0/--</td><td class="yes">1/223</td><td class="yes">1/47</td><td class="yes">1/191</td><td class="no">2/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>6/4</td>
+                </tr>
+                <tr class="odd">
+                    <td>52</td><td>465: Humboldt Team 1 (Humboldt)</td><td class="center">4</td><td class="right">760</td><td class="yes">2/91</td><td class="yes">4/196</td><td class="no">1/--</td><td class="yes">1/186</td><td class="yes">1/207</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">4/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>13/4</td>
+                </tr>
+                <tr class="even">
+                    <td>53</td><td>159: UVic-Eagle (UVic)</td><td class="center">3</td><td class="right">148</td><td class="yes">1/27</td><td class="no">1/--</td><td class="center">0/--</td><td class="yes">1/39</td><td class="yes">1/82</td><td class="no">2/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>6/3</td>
+                </tr>
+                <tr class="odd">
+                    <td>54</td><td>463: BOT (De Anza)</td><td class="center">3</td><td class="right">155</td><td class="yes">3/29</td><td class="no">2/--</td><td class="no">3/--</td><td class="yes">1/21</td><td class="yes">1/65</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>11/3</td>
+                </tr>
+                <tr class="even">
+                    <td>55</td><td>252: Lute2 (PLU)</td><td class="center">3</td><td class="right">164</td><td class="yes">1/44</td><td class="no">1/--</td><td class="no">1/--</td><td class="yes">1/55</td><td class="yes">1/65</td><td class="no">2/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>7/3</td>
+                </tr>
+                <tr class="odd">
+                    <td>56</td><td>357: 6div2 (WSU)</td><td class="center">3</td><td class="right">193</td><td class="yes">1/27</td><td class="no">9/--</td><td class="no">3/--</td><td class="yes">1/78</td><td class="yes">1/88</td><td class="no">6/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>21/3</td>
+                </tr>
+                <tr class="even">
+                    <td>57</td><td>152: Robux (Trinity Western)</td><td class="center">3</td><td class="right">215</td><td class="yes">1/126</td><td class="no">4/--</td><td class="no">3/--</td><td class="yes">1/31</td><td class="yes">1/58</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>10/3</td>
+                </tr>
+                <tr class="odd">
+                    <td>58</td><td>556: Amos and the Avengers (BYU Hawaii)</td><td class="center">3</td><td class="right">221</td><td class="yes">1/112</td><td class="no">7/--</td><td class="no">5/--</td><td class="yes">2/32</td><td class="yes">1/57</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>16/3</td>
+                </tr>
+                <tr class="even">
+                    <td>59</td><td>454: pi (San Jose SU)</td><td class="center">3</td><td class="right">222</td><td class="yes">1/50</td><td class="no">1/--</td><td class="no">1/--</td><td class="yes">1/88</td><td class="yes">1/84</td><td class="no">2/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>8/3</td>
+                </tr>
+                <tr class="odd">
+                    <td>60</td><td>154: Ctrl+Alt+Elite (Trinity Western)</td><td class="center">3</td><td class="right">280</td><td class="yes">1/194</td><td class="no">4/--</td><td class="center">0/--</td><td class="yes">2/15</td><td class="yes">1/51</td><td class="no">3/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>12/3</td>
+                </tr>
+                <tr class="even">
+                    <td>61</td><td>552: The Infinite Loop (BYU Hawaii)</td><td class="center">3</td><td class="right">311</td><td class="yes">1/81</td><td class="center">0/--</td><td class="no">3/--</td><td class="yes">1/30</td><td class="yes">1/200</td><td class="no">3/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>9/3</td>
+                </tr>
+                <tr class="odd">
+                    <td>62</td><td>358: Bob the Builders (George Fox)</td><td class="center">3</td><td class="right">321</td><td class="yes">1/27</td><td class="no">1/--</td><td class="no">5/--</td><td class="yes">1/53</td><td class="no">5/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/241</td><td class="center">0/--</td><td class="center">0/--</td><td>14/3</td>
+                </tr>
+                <tr class="even">
+                    <td>63</td><td>156: Brute force (Trinity Western)</td><td class="center">3</td><td class="right">325</td><td class="yes">1/96</td><td class="no">2/--</td><td class="yes">1/215</td><td class="yes">1/14</td><td class="no">4/--</td><td class="no">3/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>12/3</td>
+                </tr>
+                <tr class="odd">
+                    <td>64</td><td>263: Team DNA (UW Tacoma)</td><td class="center">3</td><td class="right">387</td><td class="yes">2/232</td><td class="no">4/--</td><td class="no">5/--</td><td class="yes">1/9</td><td class="yes">1/126</td><td class="no">3/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>16/3</td>
+                </tr>
+                <tr class="even">
+                    <td>65</td><td>277: The Ginyu Force (Whitworth)</td><td class="center">3</td><td class="right">450</td><td class="yes">1/73</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/175</td><td class="yes">1/202</td><td class="no">2/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>5/3</td>
+                </tr>
+                <tr class="odd">
+                    <td>66</td><td>269: LeCoders (UW Tacoma)</td><td class="center">3</td><td class="right">508</td><td class="yes">1/65</td><td class="no">3/--</td><td class="no">1/--</td><td class="yes">1/213</td><td class="yes">1/230</td><td class="no">2/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>9/3</td>
+                </tr>
+                <tr class="even">
+                    <td>67</td><td>153: Shark Byte (Trinity Western)</td><td class="center">3</td><td class="right">532</td><td class="yes">1/66</td><td class="center">0/--</td><td class="no">2/--</td><td class="yes">1/29</td><td class="yes">8/297</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>13/3</td>
+                </tr>
+                <tr class="odd">
+                    <td>68</td><td>264: KAT (UW Tacoma)</td><td class="center">3</td><td class="right">993</td><td class="yes">5/182</td><td class="yes">13/276</td><td class="no">3/--</td><td class="yes">8/75</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>30/3</td>
+                </tr>
+                <tr class="even">
+                    <td>69</td><td>276: Exhausted Search (Whitworth)</td><td class="center">2</td><td class="right">104</td><td class="yes">1/87</td><td class="center">0/--</td><td class="no">4/--</td><td class="yes">1/17</td><td class="no">6/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>14/2</td>
+                </tr>
+                <tr class="odd">
+                    <td>70</td><td>254: Cardinal-- (NIC)</td><td class="center">2</td><td class="right">117</td><td class="yes">1/81</td><td class="no">3/--</td><td class="no">4/--</td><td class="yes">1/36</td><td class="no">4/--</td><td class="no">3/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>16/2</td>
+                </tr>
+                <tr class="even">
+                    <td>71</td><td>158: MemoryStacker (Trinity Western)</td><td class="center">2</td><td class="right">269</td><td class="center">0/--</td><td class="no">2/--</td><td class="yes">1/242</td><td class="yes">1/27</td><td class="no">3/--</td><td class="no">4/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>11/2</td>
+                </tr>
+                <tr class="odd">
+                    <td>72</td><td>262: Coding Commanders (UW Tacoma)</td><td class="center">2</td><td class="right">271</td><td class="yes">1/159</td><td class="no">2/--</td><td class="center">0/--</td><td class="yes">1/112</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>4/2</td>
+                </tr>
+                <tr class="even">
+                    <td>73</td><td>460: Linux Programmers (Sierra)</td><td class="center">2</td><td class="right">377</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">2/176</td><td class="yes">1/181</td><td class="no">2/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>5/2</td>
+                </tr>
+                <tr class="odd">
+                    <td>74</td><td>554: #00FFFF (HPU)</td><td class="center">1</td><td class="right">82</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/82</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>1/1</td>
+                </tr>
+                <tr>
+                    <td></td><td>Submitted/1st Yes/Total Yes</td><td></td><td></td><td class="center">86/9/71</td><td class="center">201/18/45</td><td class="center">134/13/50</td><td class="center">93/4/74</td><td class="center">109/9/66</td><td class="center">248/58/32</td><td class="center">1/--/0</td><td class="center">34/126/2</td><td class="center">9/--/0</td><td class="center">56/107/2</td><td class="center">31/99/4</td><td class="center">33/209/1</td><td class="center">2/277/1</td><td>1037/348</td>
+                </tr>
+            </TABLE>
+        </center>
+        <TABLE>
+            <tr>
+                <th><strong><u>Legend</u></strong></th>
+            </tr>
+            <tr>
+                <td class="yes">Solved</td>
+            </tr>
+            <tr>
+                <td class="firstYes">First to Solve</td>
+            </tr>
+            <tr>
+                <td class="pending">Pending</td>
+            </tr>
+            <tr>
+                <td class="no">Wrong</td>
+            </tr>
+        </TABLE>
+        <div class="tail">
+            <span class="right"><A HREF="https://pc2ccs.github.io/">PC^2 Homepage</A>
+                <br>
+                					CSS by Tomas Cerny and Ray Holder
+				</span>
+				Created by <A HREF="https://pc2ccs.github.io/">CSUS PC^2</A> version 
+				9.11build 20261023 build 8271
+            <br>
+            				Last updated
+				Sun Nov 15 08:27:30 PST 2026
+        </div>
+    </BODY>
+</HTML>

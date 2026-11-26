@@ -1,0 +1,385 @@
+<HTML>
+    <HEAD>
+        <META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <TITLE>The 2026 ICPC East Division Regional Contest</TITLE>
+        <link rel="stylesheet" type="text/css" href="standings.css">
+        <script type="text/javascript">
+        
+          function rgbStringToArray(str) {
+            // Remove 'rgb(' and ')' and split by comma
+            return str
+              .replace(/[^\d,]/g, '') // Remove non-digits and non-commas
+              .split(',')
+              .map(Number);           // Convert each to a number
+          }
+          function getLuminance(rgb) {
+            function channel(c) {
+              var v = c / 255;
+              return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4);
+            }
+            return 0.2126 * channel(rgb[0]) + 0.7152 * channel(rgb[1]) + 0.0722 * channel(rgb[2]);
+          }
+          function getBestTextColor(rgb) {
+            return getLuminance(rgb) > 0.179 ? 'black' : 'white';
+          }
+          window.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('th[style] a.problem-link-auto').forEach(function(a) {
+              var th = a.closest('th');
+              if (th && th.style.background) {
+                var rgb = rgbStringToArray(th.style.background);
+                a.style.color = getBestTextColor(rgb);
+              }
+            });
+          });
+        
+      </script>
+        <META HTTP-EQUIV="REFRESH" CONTENT="60;">
+        <META HTTP-EQUIV="EXPIRES" CONTENT="0">
+        <META HTTP-EQUIV="CACHE-CONTROL" CONTENT="NO-CACHE">
+        <META HTTP-EQUIV="PRAGMA" CONTENT="NO-CACHE">
+    </HEAD>
+    <BODY>
+        <font face="verdana, arial, helvetica" align="right">
+            <center>
+                <IMG width="60%" SRC="header.svg" align="center">
+                <h2>The 2026 ICPC East Division Regional Contest</h2>
+                          &nbsp;
+          
+          
+                <br>
+                Final Scoreboard
+                <br>
+                          Generated: Mon Nov 09 21:17:01 UTC 2026
+                <br>
+                              The contest has ended
+            
+                <br>
+                <h3>Northeast NA Standings</h3>
+                <a href="index.html">Full Contest Standings</a>
+                <p></p>
+                <table class="standings-grid-table">
+                    <tr><td><a href="index_Dalhousie University.html">Dalhousie University Site Standings</a></td><td><a href="index_East Central NA.html">East Central NA Region Standings</a></td><td><a href="index_Grand Valley Site.html">Grand Valley Site Standings</a></td><td><a href="index_Greater New York.html">Greater New York Region Standings</a></td><td><a href="index_McGill University.html">McGill University Site Standings</a></td></tr><tr><td><a href="index_Memorial University of Newfoundland.html">Memorial University of Newfoundland Site Standings</a></td><td><a href="index_Northeastern University.html">Northeastern University Site Standings</a></td><td><span style="background-color: #d4edda; color: #155724; padding: 4px 8px; border-radius: 4px; font-weight: bold; display: inline-block;">Northeast NA Region Standings</span></td><td><a href="index_Purdue Site.html">Purdue Site Standings</a></td><td><a href="index_Rensselaer Polytechnic Institute.html">Rensselaer Polytechnic Institute Site Standings</a></td></tr><tr><td><a href="index_Rochester Institute of Technology.html">Rochester Institute of Technology Site Standings</a></td><td><a href="index_Touro University.html">Touro University Site Standings</a></td><td><a href="index_University of Massachusetts Amherst.html">University of Massachusetts Amherst Site Standings</a></td><td><a href="index_University of Moncton.html">University of Moncton Site Standings</a></td><td><a href="index_Windsor Site.html">Windsor Site Standings</a></td></tr><tr><td><a href="index_Youngstown Site.html">Youngstown Site Standings</a></td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+                </table>
+                <br>
+                <br>
+            </center>
+        </font>
+        <center>
+            <TABLE>
+                <tr>
+                    <th><strong><u>Rank</u></strong></th><th><strong><u>Name</u></strong></th><th><strong><u>Solved</u></strong></th><th><strong><u>Time</u></strong></th><th style="background: #FFA500"><a href="problems/A.pdf" target="_blank" class="problem-link-auto">A</a></th><th style="background: #000000"><a href="problems/B.pdf" target="_blank" class="problem-link-auto">B</a></th><th style="background: #FF0000"><a href="problems/C.pdf" target="_blank" class="problem-link-auto">C</a></th><th style="background: #FAAFBA"><a href="problems/D.pdf" target="_blank" class="problem-link-auto">D</a></th><th style="background: #FFFFFF"><a href="problems/E.pdf" target="_blank" class="problem-link-auto">E</a></th><th style="background: #008000"><a href="problems/F.pdf" target="_blank" class="problem-link-auto">F</a></th><th style="background: #800080"><a href="problems/G.pdf" target="_blank" class="problem-link-auto">G</a></th><th style="background: #FFFF00"><a href="problems/H.pdf" target="_blank" class="problem-link-auto">H</a></th><th style="background: #654321"><a href="problems/I.pdf" target="_blank" class="problem-link-auto">I</a></th><th style="background: #82CAFF"><a href="problems/J.pdf" target="_blank" class="problem-link-auto">J</a></th><th style="background: #00ff00"><a href="problems/K.pdf" target="_blank" class="problem-link-auto">K</a></th><th style="background: #0000FF"><a href="problems/L.pdf" target="_blank" class="problem-link-auto">L</a></th><th style="background: #FFFFC0"><a href="problems/M.pdf" target="_blank" class="problem-link-auto">M</a></th><th style="background: #C0FFC0"><a href="problems/N.pdf" target="_blank" class="problem-link-auto">N</a></th><th>Total att/solv</th>
+                </tr>
+                <tr class="even">
+                    <td>1</td><td>3517: Hype Boys (MIT)</td><td class="center">14</td><td class="right">1366</td><td class="yes">1/24</td><td class="firstYes">1/144</td><td class="firstYes">1/213</td><td class="yes">1/24</td><td class="yes">1/77</td><td class="yes">2/46</td><td class="yes">2/106</td><td class="yes">1/120</td><td class="yes">2/90</td><td class="yes">1/55</td><td class="firstYes">2/254</td><td class="yes">1/24</td><td class="yes">2/65</td><td class="yes">1/24</td><td>19/14</td>
+                </tr>
+                <tr class="odd">
+                    <td>2</td><td>3514: Yes (MIT)</td><td class="center">12</td><td class="right">1084</td><td class="yes">1/19</td><td class="center">0/--</td><td class="yes">1/247</td><td class="yes">1/42</td><td class="yes">1/69</td><td class="yes">2/38</td><td class="yes">1/116</td><td class="yes">1/187</td><td class="yes">1/97</td><td class="yes">1/45</td><td class="center">0/--</td><td class="yes">1/18</td><td class="yes">3/121</td><td class="yes">1/25</td><td>15/12</td>
+                </tr>
+                <tr class="even">
+                    <td>3</td><td>3515: Money Is Time (MIT)</td><td class="center">12</td><td class="right">1120</td><td class="yes">1/15</td><td class="yes">6/287</td><td class="center">0/--</td><td class="yes">1/35</td><td class="yes">1/76</td><td class="yes">1/15</td><td class="firstYes">3/94</td><td class="yes">1/109</td><td class="yes">3/157</td><td class="yes">1/30</td><td class="center">0/--</td><td class="yes">1/20</td><td class="yes">2/64</td><td class="yes">1/18</td><td>22/12</td>
+                </tr>
+                <tr class="odd">
+                    <td>4</td><td>3419: McGill Phoenix (McGill U)</td><td class="center">12</td><td class="right">1241</td><td class="yes">1/15</td><td class="yes">3/286</td><td class="no">1/--</td><td class="yes">1/48</td><td class="yes">2/162</td><td class="yes">2/28</td><td class="yes">1/96</td><td class="yes">2/212</td><td class="yes">1/124</td><td class="yes">1/45</td><td class="no">2/--</td><td class="yes">2/19</td><td class="yes">1/71</td><td class="yes">1/15</td><td>21/12</td>
+                </tr>
+                <tr class="even">
+                    <td>5</td><td>3519: Harvard C Cubed (Harvard)</td><td class="center">10</td><td class="right">1312</td><td class="yes">1/18</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">2/42</td><td class="yes">5/281</td><td class="yes">1/122</td><td class="yes">3/207</td><td class="yes">1/256</td><td class="no">1/--</td><td class="yes">1/37</td><td class="center">0/--</td><td class="yes">1/30</td><td class="yes">1/161</td><td class="yes">1/18</td><td>18/10</td>
+                </tr>
+                <tr class="odd">
+                    <td>6</td><td>3511: Northeastern Red (NEU)</td><td class="center">10</td><td class="right">1376</td><td class="yes">2/34</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">2/58</td><td class="yes">2/184</td><td class="yes">3/80</td><td class="yes">1/276</td><td class="center">0/--</td><td class="yes">1/193</td><td class="yes">2/138</td><td class="center">0/--</td><td class="yes">2/27</td><td class="yes">3/167</td><td class="yes">1/39</td><td>19/10</td>
+                </tr>
+                <tr class="even">
+                    <td>7</td><td>3501: Brown Team 3 (Brown CS)</td><td class="center">10</td><td class="right">1489</td><td class="yes">1/21</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/169</td><td class="yes">1/199</td><td class="yes">1/80</td><td class="no">1/--</td><td class="yes">1/252</td><td class="yes">6/279</td><td class="yes">3/164</td><td class="center">0/--</td><td class="yes">1/27</td><td class="yes">3/97</td><td class="yes">1/21</td><td>20/10</td>
+                </tr>
+                <tr class="odd">
+                    <td>8</td><td>3413: Wrong Answer (McGill U)</td><td class="center">9</td><td class="right">861</td><td class="yes">2/25</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/42</td><td class="no">7/--</td><td class="yes">1/65</td><td class="yes">2/180</td><td class="center">0/--</td><td class="yes">1/221</td><td class="yes">1/101</td><td class="center">0/--</td><td class="yes">1/20</td><td class="yes">2/97</td><td class="yes">1/50</td><td>19/9</td>
+                </tr>
+                <tr class="even">
+                    <td>9</td><td>3701: SproutedPotatoes (UMass. Amherst)</td><td class="center">9</td><td class="right">863</td><td class="yes">2/23</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/73</td><td class="yes">2/64</td><td class="yes">4/76</td><td class="yes">1/195</td><td class="no">5/--</td><td class="center">0/--</td><td class="yes">2/110</td><td class="center">0/--</td><td class="yes">1/20</td><td class="yes">1/126</td><td class="yes">1/56</td><td>20/9</td>
+                </tr>
+                <tr class="odd">
+                    <td>10</td><td>3412: McMedLimitExceeded (McGill U)</td><td class="center">9</td><td class="right">933</td><td class="yes">1/24</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">2/114</td><td class="yes">2/189</td><td class="yes">2/71</td><td class="yes">2/199</td><td class="no">1/--</td><td class="no">2/--</td><td class="yes">1/89</td><td class="center">0/--</td><td class="yes">1/38</td><td class="yes">2/62</td><td class="yes">1/47</td><td>17/9</td>
+                </tr>
+                <tr class="even">
+                    <td>11</td><td>3415: Might be NP (McGill U)</td><td class="center">9</td><td class="right">957</td><td class="yes">1/23</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/55</td><td class="yes">1/192</td><td class="yes">3/67</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">5/273</td><td class="yes">1/37</td><td class="center">0/--</td><td class="yes">2/26</td><td class="yes">2/90</td><td class="yes">1/34</td><td>17/9</td>
+                </tr>
+                <tr class="odd">
+                    <td>12</td><td>3705: Triads (UMass. Amherst)</td><td class="center">9</td><td class="right">1212</td><td class="yes">4/64</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/48</td><td class="yes">5/285</td><td class="yes">1/40</td><td class="yes">1/267</td><td class="center">0/--</td><td class="no">2/--</td><td class="yes">2/78</td><td class="center">0/--</td><td class="yes">1/22</td><td class="yes">5/146</td><td class="yes">1/22</td><td>23/9</td>
+                </tr>
+                <tr class="even">
+                    <td>13</td><td>3409: Penultimate Stress (McGill U)</td><td class="center">9</td><td class="right">1530</td><td class="yes">1/22</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/102</td><td class="yes">9/227</td><td class="yes">5/71</td><td class="yes">3/238</td><td class="center">0/--</td><td class="no">3/--</td><td class="yes">6/156</td><td class="center">0/--</td><td class="yes">1/44</td><td class="yes">4/110</td><td class="yes">1/120</td><td>34/9</td>
+                </tr>
+                <tr class="odd">
+                    <td>14</td><td>3709: Harvard 1 (Harvard)</td><td class="center">8</td><td class="right">711</td><td class="yes">1/19</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/23</td><td class="yes">2/218</td><td class="yes">1/55</td><td class="no">3/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="yes">4/73</td><td class="center">0/--</td><td class="yes">1/20</td><td class="yes">3/163</td><td class="yes">1/20</td><td>18/8</td>
+                </tr>
+                <tr class="even">
+                    <td>15</td><td>3704: ForcedToCode (UMass. Amherst)</td><td class="center">8</td><td class="right">796</td><td class="yes">1/19</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/131</td><td class="yes">1/201</td><td class="yes">1/81</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">2/70</td><td class="center">0/--</td><td class="yes">1/53</td><td class="yes">4/112</td><td class="yes">2/29</td><td>13/8</td>
+                </tr>
+                <tr class="odd">
+                    <td>16</td><td>3700: 201WPM (UMass. Amherst)</td><td class="center">8</td><td class="right">1025</td><td class="yes">1/18</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/71</td><td class="no">1/--</td><td class="yes">3/171</td><td class="yes">2/298</td><td class="center">0/--</td><td class="no">1/--</td><td class="yes">1/141</td><td class="center">0/--</td><td class="yes">1/22</td><td class="yes">3/125</td><td class="yes">2/59</td><td>16/8</td>
+                </tr>
+                <tr class="even">
+                    <td>17</td><td>3605: The Encore (Dal)</td><td class="center">8</td><td class="right">1147</td><td class="yes">2/39</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/148</td><td class="no">4/--</td><td class="yes">1/105</td><td class="yes">1/290</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">3/175</td><td class="center">0/--</td><td class="yes">1/58</td><td class="yes">1/112</td><td class="yes">1/160</td><td>15/8</td>
+                </tr>
+                <tr class="odd">
+                    <td>18</td><td>3504: Brown Team 1 (Brown CS)</td><td class="center">8</td><td class="right">1331</td><td class="yes">4/136</td><td class="yes">1/197</td><td class="center">0/--</td><td class="yes">1/84</td><td class="no">5/--</td><td class="yes">1/165</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">3/150</td><td class="center">0/--</td><td class="yes">3/147</td><td class="yes">2/97</td><td class="yes">6/95</td><td>26/8</td>
+                </tr>
+                <tr class="even">
+                    <td>19</td><td>3004: The Johnsons (Rochester IT)</td><td class="center">8</td><td class="right">1715</td><td class="yes">4/66</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/167</td><td class="yes">1/257</td><td class="yes">6/288</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">2/202</td><td class="center">0/--</td><td class="yes">1/91</td><td class="yes">3/296</td><td class="yes">2/108</td><td>20/8</td>
+                </tr>
+                <tr class="odd">
+                    <td>20</td><td>3417: :D (McGill U)</td><td class="center">7</td><td class="right">665</td><td class="yes">1/20</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/122</td><td class="no">3/--</td><td class="yes">1/46</td><td class="no">3/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="yes">4/45</td><td class="center">0/--</td><td class="yes">2/50</td><td class="yes">5/158</td><td class="yes">1/64</td><td>22/7</td>
+                </tr>
+                <tr class="even">
+                    <td>21</td><td>3414: MGUG (McGill U)</td><td class="center">7</td><td class="right">765</td><td class="yes">1/19</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/101</td><td class="center">0/--</td><td class="yes">2/206</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">2/98</td><td class="center">0/--</td><td class="yes">1/27</td><td class="yes">3/197</td><td class="yes">1/37</td><td>12/7</td>
+                </tr>
+                <tr class="odd">
+                    <td>22</td><td>3505: Brown Team 2 (Brown CS)</td><td class="center">7</td><td class="right">926</td><td class="yes">3/43</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">2/79</td><td class="no">3/--</td><td class="yes">2/112</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">3/256</td><td class="center">0/--</td><td class="yes">2/40</td><td class="yes">3/159</td><td class="yes">1/57</td><td>19/7</td>
+                </tr>
+                <tr class="even">
+                    <td>23</td><td>3001: Ghosts of Puerto Rican Michael Jackson Impersonator (Rochester IT)</td><td class="center">7</td><td class="right">928</td><td class="yes">1/23</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/33</td><td class="center">0/--</td><td class="yes">4/278</td><td class="no">3/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="yes">1/87</td><td class="center">0/--</td><td class="yes">1/32</td><td class="yes">3/210</td><td class="yes">1/165</td><td>16/7</td>
+                </tr>
+                <tr class="odd">
+                    <td>24</td><td>3707: SegTee_Mammoths_Mafia (Amherst)</td><td class="center">7</td><td class="right">1016</td><td class="yes">1/19</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/79</td><td class="no">1/--</td><td class="yes">1/221</td><td class="no">3/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">5/197</td><td class="center">0/--</td><td class="yes">1/29</td><td class="yes">4/259</td><td class="yes">3/32</td><td>20/7</td>
+                </tr>
+                <tr class="even">
+                    <td>25</td><td>3509: The Sirs Berus (BU)</td><td class="center">7</td><td class="right">1024</td><td class="yes">1/23</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">5/288</td><td class="no">4/--</td><td class="yes">2/298</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">3/--</td><td class="yes">1/132</td><td class="center">0/--</td><td class="yes">1/23</td><td class="yes">1/106</td><td class="yes">1/54</td><td>19/7</td>
+                </tr>
+                <tr class="odd">
+                    <td>26</td><td>3521: Bentley1 (BentleyU)</td><td class="center">7</td><td class="right">1054</td><td class="yes">1/66</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/111</td><td class="center">0/--</td><td class="yes">1/231</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/163</td><td class="center">0/--</td><td class="yes">1/91</td><td class="yes">3/214</td><td class="yes">1/138</td><td>10/7</td>
+                </tr>
+                <tr class="even">
+                    <td>27</td><td>3000: Le Minions (U Rochester)</td><td class="center">7</td><td class="right">1266</td><td class="yes">1/20</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/207</td><td class="no">8/--</td><td class="yes">7/159</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">8/230</td><td class="center">0/--</td><td class="yes">1/83</td><td class="yes">1/219</td><td class="yes">2/68</td><td>29/7</td>
+                </tr>
+                <tr class="odd">
+                    <td>28</td><td>3005: RIT 2 (Rochester IT)</td><td class="center">6</td><td class="right">723</td><td class="yes">1/20</td><td class="no">1/--</td><td class="center">0/--</td><td class="yes">1/144</td><td class="no">1/--</td><td class="yes">1/176</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/114</td><td class="yes">1/71</td><td class="yes">2/178</td><td>10/6</td>
+                </tr>
+                <tr class="even">
+                    <td>29</td><td>3503: Linearizability (BU)</td><td class="center">6</td><td class="right">858</td><td class="yes">2/69</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">2/119</td><td class="yes">2/254</td><td class="no">4/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">2/243</td><td class="center">0/--</td><td class="yes">1/34</td><td class="no">3/--</td><td class="yes">1/59</td><td>17/6</td>
+                </tr>
+                <tr class="odd">
+                    <td>30</td><td>3303: MTA Polymorphic Pandas (Mount Allison)</td><td class="center">6</td><td class="right">899</td><td class="yes">1/36</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/281</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">3/84</td><td class="center">0/--</td><td class="yes">1/45</td><td class="yes">3/149</td><td class="yes">3/184</td><td>12/6</td>
+                </tr>
+                <tr class="even">
+                    <td>31</td><td>3403: Concordia Stabilizer (Concordia)</td><td class="center">6</td><td class="right">973</td><td class="yes">2/21</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/202</td><td class="no">4/--</td><td class="yes">8/297</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">2/183</td><td class="center">0/--</td><td class="yes">1/42</td><td class="no">7/--</td><td class="yes">1/48</td><td>26/6</td>
+                </tr>
+                <tr class="odd">
+                    <td>32</td><td>3102: FNAF (Union College)</td><td class="center">6</td><td class="right">979</td><td class="yes">1/21</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/110</td><td class="no">2/--</td><td class="no">10/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="yes">4/152</td><td class="center">0/--</td><td class="yes">1/32</td><td class="yes">12/296</td><td class="yes">2/68</td><td>34/6</td>
+                </tr>
+                <tr class="even">
+                    <td>33</td><td>3512: Northeastern White (NEU)</td><td class="center">6</td><td class="right">983</td><td class="yes">1/27</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">2/79</td><td class="center">0/--</td><td class="yes">2/278</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">5/--</td><td class="center">0/--</td><td class="yes">1/21</td><td class="yes">5/290</td><td class="yes">2/148</td><td>18/6</td>
+                </tr>
+                <tr class="odd">
+                    <td>34</td><td>3418: Unpaid Interns (McGill U)</td><td class="center">6</td><td class="right">1027</td><td class="yes">3/58</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">2/33</td><td class="no">2/--</td><td class="yes">5/250</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">5/--</td><td class="center">0/--</td><td class="yes">1/85</td><td class="yes">5/194</td><td class="yes">3/147</td><td>26/6</td>
+                </tr>
+                <tr class="even">
+                    <td>35</td><td>3406: McGill20 (McGill U)</td><td class="center">5</td><td class="right">505</td><td class="yes">2/58</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">5/192</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">3/--</td><td class="center">0/--</td><td class="yes">1/32</td><td class="yes">1/52</td><td class="yes">1/71</td><td>14/5</td>
+                </tr>
+                <tr class="odd">
+                    <td>36</td><td>3703: The V's Last Dance (UMass. Amherst)</td><td class="center">5</td><td class="right">571</td><td class="yes">1/19</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/249</td><td class="no">8/--</td><td class="no">7/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">3/--</td><td class="center">0/--</td><td class="yes">2/35</td><td class="yes">1/201</td><td class="yes">1/47</td><td>24/5</td>
+                </tr>
+                <tr class="even">
+                    <td>37</td><td>3606: TRIUMPH (Dal)</td><td class="center">5</td><td class="right">836</td><td class="yes">1/53</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">4/271</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="yes">1/69</td><td class="yes">2/231</td><td class="yes">1/132</td><td>10/5</td>
+                </tr>
+                <tr class="odd">
+                    <td>38</td><td>3421: McGill8 (McGill U)</td><td class="center">5</td><td class="right">842</td><td class="yes">1/19</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/106</td><td class="center">0/--</td><td class="no">10/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">10/279</td><td class="center">0/--</td><td class="yes">1/84</td><td class="no">5/--</td><td class="yes">1/174</td><td>29/5</td>
+                </tr>
+                <tr class="even">
+                    <td>39</td><td>3508: Olin Team 1 (Olin College)</td><td class="center">5</td><td class="right">850</td><td class="yes">1/37</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">2/232</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">3/182</td><td class="center">0/--</td><td class="yes">3/106</td><td class="no">2/--</td><td class="yes">2/173</td><td>14/5</td>
+                </tr>
+                <tr class="odd">
+                    <td>40</td><td>3410: McGill7 (McGill U)</td><td class="center">5</td><td class="right">916</td><td class="yes">1/36</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">3/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">8/230</td><td class="center">0/--</td><td class="yes">1/55</td><td class="yes">4/252</td><td class="yes">1/143</td><td>20/5</td>
+                </tr>
+                <tr class="even">
+                    <td>41</td><td>3510: Northeastern Black (NEU)</td><td class="center">4</td><td class="right">392</td><td class="yes">1/27</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">3/89</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">4/--</td><td class="center">0/--</td><td class="yes">1/100</td><td class="no">2/--</td><td class="yes">1/136</td><td>12/4</td>
+                </tr>
+                <tr class="odd">
+                    <td>42</td><td>3423: Zoltrak (McGill U)</td><td class="center">4</td><td class="right">399</td><td class="yes">2/43</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/69</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">6/--</td><td class="center">0/--</td><td class="yes">1/51</td><td class="no">1/--</td><td class="yes">3/176</td><td>15/4</td>
+                </tr>
+                <tr class="even">
+                    <td>43</td><td>3401: SurrogateKey[0] (Ottawa U)</td><td class="center">4</td><td class="right">475</td><td class="yes">1/23</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/157</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">3/--</td><td class="center">0/--</td><td class="yes">1/43</td><td class="yes">2/232</td><td class="no">4/--</td><td>12/4</td>
+                </tr>
+                <tr class="odd">
+                    <td>44</td><td>3006: High Voltage (Rochester IT)</td><td class="center">4</td><td class="right">481</td><td class="yes">1/31</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/138</td><td class="no">3/--</td><td class="center">0/--</td><td class="no">3/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/17</td><td class="no">1/--</td><td class="yes">8/155</td><td>18/4</td>
+                </tr>
+                <tr class="even">
+                    <td>45</td><td>3424: McGill14 (McGill U)</td><td class="center">4</td><td class="right">486</td><td class="yes">2/22</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">3/148</td><td class="no">4/--</td><td class="center">0/--</td><td class="no">10/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="yes">1/35</td><td class="no">13/--</td><td class="yes">1/221</td><td>35/4</td>
+                </tr>
+                <tr class="odd">
+                    <td>46</td><td>3502: Jina-ric Algorithms (BU)</td><td class="center">4</td><td class="right">543</td><td class="yes">1/26</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/167</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/67</td><td class="yes">1/283</td><td class="center">0/--</td><td>4/4</td>
+                </tr>
+                <tr class="even">
+                    <td>47</td><td>3604: Golden &amp; Original Oreos (Dal)</td><td class="center">4</td><td class="right">565</td><td class="yes">1/20</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/135</td><td class="center">0/--</td><td class="no">6/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/83</td><td class="no">5/--</td><td class="yes">3/287</td><td>17/4</td>
+                </tr>
+                <tr class="odd">
+                    <td>48</td><td>3507: Brown Team 4 (Brown CS)</td><td class="center">4</td><td class="right">583</td><td class="yes">1/27</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">2/132</td><td class="center">0/--</td><td class="yes">1/54</td><td class="yes">5/270</td><td class="no">2/--</td><td>15/4</td>
+                </tr>
+                <tr class="even">
+                    <td>49</td><td>3416: Divide By 0 (McGill U)</td><td class="center">4</td><td class="right">595</td><td class="yes">2/22</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">5/--</td><td class="center">0/--</td><td class="yes">2/72</td><td class="yes">1/115</td><td class="yes">4/286</td><td>15/4</td>
+                </tr>
+                <tr class="odd">
+                    <td>50</td><td>3105: 0xDB (RPI)</td><td class="center">4</td><td class="right">664</td><td class="yes">1/30</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="yes">1/153</td><td class="yes">2/244</td><td class="yes">2/197</td><td>8/4</td>
+                </tr>
+                <tr class="even">
+                    <td>51</td><td>3402: SurrogateKey[1] (Ottawa U)</td><td class="center">4</td><td class="right">673</td><td class="yes">1/55</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">2/289</td><td class="center">0/--</td><td class="yes">1/72</td><td class="center">0/--</td><td class="yes">2/217</td><td>6/4</td>
+                </tr>
+                <tr class="odd">
+                    <td>52</td><td>3300: Syscalls are bloat (U de Moncton)</td><td class="center">4</td><td class="right">801</td><td class="yes">3/26</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">5/228</td><td class="center">0/--</td><td class="yes">1/45</td><td class="yes">6/282</td><td class="no">2/--</td><td>18/4</td>
+                </tr>
+                <tr class="even">
+                    <td>53</td><td>3518: git happens (Wellesley)</td><td class="center">4</td><td class="right">882</td><td class="yes">4/90</td><td class="no">1/--</td><td class="center">0/--</td><td class="yes">4/289</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">3/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="yes">1/190</td><td class="yes">2/173</td><td class="no">3/--</td><td>20/4</td>
+                </tr>
+                <tr class="odd">
+                    <td>54</td><td>3407: Dynamic Programmers (McGill U)</td><td class="center">4</td><td class="right">1262</td><td class="yes">6/187</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">3/--</td><td class="no">4/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">5/209</td><td class="yes">7/259</td><td class="yes">2/287</td><td>27/4</td>
+                </tr>
+                <tr class="even">
+                    <td>55</td><td>3506: Penguin's going to win like we're peng-win (BU)</td><td class="center">3</td><td class="right">131</td><td class="yes">1/21</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/92</td><td class="no">6/--</td><td class="no">5/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/18</td><td class="no">4/--</td><td class="no">4/--</td><td>23/3</td>
+                </tr>
+                <tr class="odd">
+                    <td>56</td><td>3420: McGill16 (McGill U)</td><td class="center">3</td><td class="right">209</td><td class="yes">1/18</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">5/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="yes">1/32</td><td class="no">5/--</td><td class="yes">3/119</td><td>17/3</td>
+                </tr>
+                <tr class="even">
+                    <td>57</td><td>3500: Olin Team 2 (Olin College)</td><td class="center">3</td><td class="right">229</td><td class="yes">1/27</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/164</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/38</td><td class="center">0/--</td><td class="no">1/--</td><td>4/3</td>
+                </tr>
+                <tr class="odd">
+                    <td>58</td><td>3400: UDEM (UdeM)</td><td class="center">3</td><td class="right">231</td><td class="yes">1/30</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="no">4/--</td><td class="center">0/--</td><td class="yes">1/39</td><td class="yes">1/162</td><td class="center">0/--</td><td>8/3</td>
+                </tr>
+                <tr class="even">
+                    <td>59</td><td>3702: Williams 1 (Williams College)</td><td class="center">3</td><td class="right">266</td><td class="yes">1/19</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">2/111</td><td class="no">1/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="yes">1/116</td><td class="no">1/--</td><td class="no">3/--</td><td>13/3</td>
+                </tr>
+                <tr class="odd">
+                    <td>60</td><td>3308: Tomato (UNB Saint John)</td><td class="center">3</td><td class="right">280</td><td class="yes">2/29</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">3/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="yes">1/36</td><td class="yes">3/155</td><td class="no">1/--</td><td>12/3</td>
+                </tr>
+                <tr class="even">
+                    <td>61</td><td>3411: McGill19 (McGill U)</td><td class="center">3</td><td class="right">299</td><td class="yes">3/28</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/130</td><td class="no">2/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">2/81</td><td class="no">5/--</td><td class="no">4/--</td><td>18/3</td>
+                </tr>
+                <tr class="odd">
+                    <td>62</td><td>3603: SMUskies (Saint Mary's U)</td><td class="center">3</td><td class="right">320</td><td class="yes">1/17</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">5/--</td><td class="center">0/--</td><td class="yes">1/46</td><td class="yes">3/217</td><td class="center">0/--</td><td>10/3</td>
+                </tr>
+                <tr class="even">
+                    <td>63</td><td>3305: UPEI Panthers Rust (UPEI)</td><td class="center">3</td><td class="right">324</td><td class="yes">3/36</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">3/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="yes">1/154</td><td class="no">3/--</td><td class="yes">1/94</td><td>16/3</td>
+                </tr>
+                <tr class="odd">
+                    <td>64</td><td>3002: RIT 7 (Rochester IT)</td><td class="center">3</td><td class="right">328</td><td class="yes">1/21</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/273</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/34</td><td class="no">9/--</td><td class="no">5/--</td><td>17/3</td>
+                </tr>
+                <tr class="even">
+                    <td>65</td><td>3404: Concordia Orbit (Concordia)</td><td class="center">3</td><td class="right">329</td><td class="yes">2/21</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/222</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/66</td><td class="center">0/--</td><td class="no">4/--</td><td>8/3</td>
+                </tr>
+                <tr class="odd">
+                    <td>66</td><td>3513: Olin Team 3 (Olin College)</td><td class="center">3</td><td class="right">331</td><td class="yes">3/34</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/44</td><td class="yes">2/193</td><td class="center">0/--</td><td>6/3</td>
+                </tr>
+                <tr class="even">
+                    <td>67</td><td>3007: 0x0212CAFE (Rochester IT)</td><td class="center">3</td><td class="right">350</td><td class="yes">1/27</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="no">10/--</td><td class="center">0/--</td><td class="yes">4/75</td><td class="yes">4/128</td><td class="no">3/--</td><td>25/3</td>
+                </tr>
+                <tr class="odd">
+                    <td>68</td><td>3104: Siena Green (Siena)</td><td class="center">3</td><td class="right">384</td><td class="yes">1/62</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">2/199</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/103</td><td class="no">5/--</td><td class="no">3/--</td><td>12/3</td>
+                </tr>
+                <tr class="even">
+                    <td>69</td><td>3201: MUN Team 2 (MUN)</td><td class="center">3</td><td class="right">538</td><td class="yes">1/23</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">4/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">6/--</td><td class="center">0/--</td><td class="yes">1/92</td><td class="yes">10/243</td><td class="no">1/--</td><td>24/3</td>
+                </tr>
+                <tr class="odd">
+                    <td>70</td><td>3422: McGill10 (McGill U)</td><td class="center">3</td><td class="right">652</td><td class="yes">6/62</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">8/--</td><td class="center">0/--</td><td class="yes">1/32</td><td class="yes">11/258</td><td class="no">1/--</td><td>27/3</td>
+                </tr>
+                <tr class="even">
+                    <td>71</td><td>3106: Team 1 Name (Middlebury)</td><td class="center">3</td><td class="right">673</td><td class="yes">1/16</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">4/182</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">9/255</td><td class="center">0/--</td><td class="no">3/--</td><td>18/3</td>
+                </tr>
+                <tr class="odd">
+                    <td>72</td><td>3706: Leetcoder pro Max 20x (UMass. Amherst)</td><td class="center">3</td><td class="right">786</td><td class="yes">7/107</td><td class="no">6/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">3/253</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">3/--</td><td class="center">0/--</td><td class="yes">1/266</td><td class="center">0/--</td><td class="center">0/--</td><td>21/3</td>
+                </tr>
+                <tr class="even">
+                    <td>73</td><td>3103: Siena Gold (Siena)</td><td class="center">3</td><td class="right">795</td><td class="yes">5/98</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">7/257</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">4/--</td><td class="center">0/--</td><td class="yes">3/200</td><td class="center">0/--</td><td class="center">0/--</td><td>19/3</td>
+                </tr>
+                <tr class="odd">
+                    <td>74</td><td>3408: McGill15 (McGill U)</td><td class="center">2</td><td class="right">64</td><td class="yes">1/19</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/45</td><td class="center">0/--</td><td class="no">5/--</td><td>10/2</td>
+                </tr>
+                <tr class="even">
+                    <td>75</td><td>3008: RIT 1 (Rochester IT)</td><td class="center">2</td><td class="right">108</td><td class="yes">1/51</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">3/--</td><td class="center">0/--</td><td class="yes">1/57</td><td class="no">6/--</td><td class="no">1/--</td><td>12/2</td>
+                </tr>
+                <tr class="odd">
+                    <td>76</td><td>3301: Triple Ninjas (U de Moncton)</td><td class="center">2</td><td class="right">116</td><td class="yes">1/34</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">8/--</td><td class="center">0/--</td><td class="yes">1/82</td><td class="center">0/--</td><td class="no">2/--</td><td>12/2</td>
+                </tr>
+                <tr class="even">
+                    <td>77</td><td>3520: noinput (Wellesley)</td><td class="center">2</td><td class="right">118</td><td class="yes">2/35</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">4/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">9/--</td><td class="center">0/--</td><td class="yes">1/63</td><td class="center">0/--</td><td class="no">3/--</td><td>19/2</td>
+                </tr>
+                <tr class="odd">
+                    <td>78</td><td>3307: MTA Ctrl+Alt+Elite (Mount Allison)</td><td class="center">2</td><td class="right">141</td><td class="yes">1/17</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">7/--</td><td class="center">0/--</td><td class="yes">4/64</td><td class="center">0/--</td><td class="center">0/--</td><td>14/2</td>
+                </tr>
+                <tr class="even">
+                    <td>79</td><td>3602: Vector (Saint Mary's U)</td><td class="center">2</td><td class="right">156</td><td class="yes">1/44</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="yes">2/92</td><td class="no">6/--</td><td class="center">0/--</td><td>10/2</td>
+                </tr>
+                <tr class="odd">
+                    <td>80</td><td>3306: MTA Gandalf's C den (Mount Allison)</td><td class="center">2</td><td class="right">244</td><td class="yes">1/55</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="yes">1/189</td><td class="no">3/--</td><td class="center">0/--</td><td>8/2</td>
+                </tr>
+                <tr class="even">
+                    <td>81</td><td>3100: Binary 10 (Union College)</td><td class="center">2</td><td class="right">257</td><td class="yes">1/20</td><td class="no">5/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">5/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="yes">2/217</td><td class="no">2/--</td><td class="center">0/--</td><td>17/2</td>
+                </tr>
+                <tr class="odd">
+                    <td>82</td><td>3101: UnderDOGS (Union College)</td><td class="center">2</td><td class="right">266</td><td class="yes">4/50</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">5/--</td><td class="no">4/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="yes">1/156</td><td class="no">6/--</td><td class="center">0/--</td><td>22/2</td>
+                </tr>
+                <tr class="even">
+                    <td>83</td><td>3200: Logic Coders (MUN)</td><td class="center">2</td><td class="right">267</td><td class="yes">6/76</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/91</td><td class="center">0/--</td><td class="center">0/--</td><td>7/2</td>
+                </tr>
+                <tr class="odd">
+                    <td>84</td><td>3601: SMUsters (Saint Mary's U)</td><td class="center">2</td><td class="right">289</td><td class="yes">5/40</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="yes">4/109</td><td class="center">0/--</td><td class="center">0/--</td><td>10/2</td>
+                </tr>
+                <tr class="even">
+                    <td>85</td><td>3202: Chaos Computer Coyotes (MUN)</td><td class="center">2</td><td class="right">337</td><td class="yes">5/82</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">2/155</td><td class="center">0/--</td><td class="no">3/--</td><td>10/2</td>
+                </tr>
+                <tr class="odd">
+                    <td>86</td><td>3708: AZOV (Harvard)</td><td class="center">2</td><td class="right">371</td><td class="yes">2/63</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="yes">7/168</td><td class="no">7/--</td><td class="no">1/--</td><td>21/2</td>
+                </tr>
+                <tr class="even">
+                    <td>87</td><td>3304: UPEI Panthers Green (UPEI)</td><td class="center">1</td><td class="right">50</td><td class="yes">2/30</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="center">0/--</td><td>10/1</td>
+                </tr>
+                <tr class="odd">
+                    <td>88</td><td>3523: Bentley2 (BentleyU)</td><td class="center">1</td><td class="right">125</td><td class="yes">3/85</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>3/1</td>
+                </tr>
+                <tr class="even">
+                    <td>89</td><td>3107: Mama Happy (RPI)</td><td class="center">1</td><td class="right">146</td><td class="yes">4/86</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td>5/1</td>
+                </tr>
+                <tr class="odd">
+                    <td>90</td><td>3003: Oswego Gold (SUNY Oswego)</td><td class="center">1</td><td class="right">236</td><td class="yes">6/136</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">9/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>16/1</td>
+                </tr>
+                <tr class="even">
+                    <td>91</td><td>3516: Goose Overflow (Wellesley)</td><td class="center">0</td><td class="right">0</td><td class="no">8/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">8/--</td><td class="center">0/--</td><td class="no">12/--</td><td class="center">0/--</td><td class="center">0/--</td><td>30/0</td>
+                </tr>
+                <tr class="odd">
+                    <td>91</td><td>3524: Stonehill College Recursion (Stonehill College)</td><td class="center">0</td><td class="right">0</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>0/0</td>
+                </tr>
+                <tr class="even">
+                    <td>91</td><td>3405: UDEM2 (UdeM)</td><td class="center">0</td><td class="right">0</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>0/0</td>
+                </tr>
+                <tr class="odd">
+                    <td>91</td><td>3302: UNB - Saint John (UNB Saint John)</td><td class="center">0</td><td class="right">0</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>0/0</td>
+                </tr>
+                <tr>
+                    <td></td><td>Submitted/1st Yes/Total Yes</td><td></td><td></td><td class="center">183/15/90</td><td class="center">26/144/4</td><td class="center">3/213/2</td><td class="center">111/23/55</td><td class="center">141/64/16</td><td class="center">144/15/33</td><td class="center">60/94/13</td><td class="center">15/109/6</td><td class="center">38/90/8</td><td class="center">246/30/37</td><td class="center">4/254/1</td><td class="center">145/17/86</td><td class="center">265/52/51</td><td class="center">148/15/51</td><td>1529/453</td>
+                </tr>
+            </TABLE>
+        </center>
+        <TABLE>
+            <tr>
+                <th><strong><u>Legend</u></strong></th>
+            </tr>
+            <tr>
+                <td class="yes">Solved</td>
+            </tr>
+            <tr>
+                <td class="firstYes">First to Solve</td>
+            </tr>
+            <tr>
+                <td class="pending">Pending</td>
+            </tr>
+            <tr>
+                <td class="no">Wrong</td>
+            </tr>
+        </TABLE>
+        <div class="tail">
+            <span class="right"><A HREF="https://pc2ccs.github.io/">PC^2 Homepage</A></span>
+        Created by <A HREF="https://pc2ccs.github.io/">CSUS PC^2</A> version 
+        9.11build 20261023 build 8271
+            <br>
+                    Last updated
+        Mon Nov 09 21:17:01 UTC 2026
+        </div>
+    </BODY>
+</HTML>

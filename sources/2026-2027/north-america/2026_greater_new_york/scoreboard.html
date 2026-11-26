@@ -1,0 +1,301 @@
+<HTML>
+    <HEAD>
+        <META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <TITLE>The 2026 ICPC East Division Regional Contest</TITLE>
+        <link rel="stylesheet" type="text/css" href="standings.css">
+        <script type="text/javascript">
+        
+          function rgbStringToArray(str) {
+            // Remove 'rgb(' and ')' and split by comma
+            return str
+              .replace(/[^\d,]/g, '') // Remove non-digits and non-commas
+              .split(',')
+              .map(Number);           // Convert each to a number
+          }
+          function getLuminance(rgb) {
+            function channel(c) {
+              var v = c / 255;
+              return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4);
+            }
+            return 0.2126 * channel(rgb[0]) + 0.7152 * channel(rgb[1]) + 0.0722 * channel(rgb[2]);
+          }
+          function getBestTextColor(rgb) {
+            return getLuminance(rgb) > 0.179 ? 'black' : 'white';
+          }
+          window.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('th[style] a.problem-link-auto').forEach(function(a) {
+              var th = a.closest('th');
+              if (th && th.style.background) {
+                var rgb = rgbStringToArray(th.style.background);
+                a.style.color = getBestTextColor(rgb);
+              }
+            });
+          });
+        
+      </script>
+        <META HTTP-EQUIV="REFRESH" CONTENT="60;">
+        <META HTTP-EQUIV="EXPIRES" CONTENT="0">
+        <META HTTP-EQUIV="CACHE-CONTROL" CONTENT="NO-CACHE">
+        <META HTTP-EQUIV="PRAGMA" CONTENT="NO-CACHE">
+    </HEAD>
+    <BODY>
+        <font face="verdana, arial, helvetica" align="right">
+            <center>
+                <IMG width="60%" SRC="header.svg" align="center">
+                <h2>The 2026 ICPC East Division Regional Contest</h2>
+                          &nbsp;
+          
+          
+                <br>
+                Final Scoreboard
+                <br>
+                          Generated: Mon Nov 09 21:17:00 UTC 2026
+                <br>
+                              The contest has ended
+            
+                <br>
+                <h3>Greater New York Standings</h3>
+                <a href="index.html">Full Contest Standings</a>
+                <p></p>
+                <table class="standings-grid-table">
+                    <tr><td><a href="index_Dalhousie University.html">Dalhousie University Site Standings</a></td><td><a href="index_East Central NA.html">East Central NA Region Standings</a></td><td><a href="index_Grand Valley Site.html">Grand Valley Site Standings</a></td><td><span style="background-color: #d4edda; color: #155724; padding: 4px 8px; border-radius: 4px; font-weight: bold; display: inline-block;">Greater New York Region Standings</span></td><td><a href="index_McGill University.html">McGill University Site Standings</a></td></tr><tr><td><a href="index_Memorial University of Newfoundland.html">Memorial University of Newfoundland Site Standings</a></td><td><a href="index_Northeastern University.html">Northeastern University Site Standings</a></td><td><a href="index_Northeast NA.html">Northeast NA Region Standings</a></td><td><a href="index_Purdue Site.html">Purdue Site Standings</a></td><td><a href="index_Rensselaer Polytechnic Institute.html">Rensselaer Polytechnic Institute Site Standings</a></td></tr><tr><td><a href="index_Rochester Institute of Technology.html">Rochester Institute of Technology Site Standings</a></td><td><a href="index_Touro University.html">Touro University Site Standings</a></td><td><a href="index_University of Massachusetts Amherst.html">University of Massachusetts Amherst Site Standings</a></td><td><a href="index_University of Moncton.html">University of Moncton Site Standings</a></td><td><a href="index_Windsor Site.html">Windsor Site Standings</a></td></tr><tr><td><a href="index_Youngstown Site.html">Youngstown Site Standings</a></td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+                </table>
+                <br>
+                <br>
+            </center>
+        </font>
+        <center>
+            <TABLE>
+                <tr>
+                    <th><strong><u>Rank</u></strong></th><th><strong><u>Name</u></strong></th><th><strong><u>Solved</u></strong></th><th><strong><u>Time</u></strong></th><th style="background: #FFA500"><a href="problems/A.pdf" target="_blank" class="problem-link-auto">A</a></th><th style="background: #000000"><a href="problems/B.pdf" target="_blank" class="problem-link-auto">B</a></th><th style="background: #FF0000"><a href="problems/C.pdf" target="_blank" class="problem-link-auto">C</a></th><th style="background: #FAAFBA"><a href="problems/D.pdf" target="_blank" class="problem-link-auto">D</a></th><th style="background: #FFFFFF"><a href="problems/E.pdf" target="_blank" class="problem-link-auto">E</a></th><th style="background: #008000"><a href="problems/F.pdf" target="_blank" class="problem-link-auto">F</a></th><th style="background: #800080"><a href="problems/G.pdf" target="_blank" class="problem-link-auto">G</a></th><th style="background: #FFFF00"><a href="problems/H.pdf" target="_blank" class="problem-link-auto">H</a></th><th style="background: #654321"><a href="problems/I.pdf" target="_blank" class="problem-link-auto">I</a></th><th style="background: #82CAFF"><a href="problems/J.pdf" target="_blank" class="problem-link-auto">J</a></th><th style="background: #00ff00"><a href="problems/K.pdf" target="_blank" class="problem-link-auto">K</a></th><th style="background: #0000FF"><a href="problems/L.pdf" target="_blank" class="problem-link-auto">L</a></th><th style="background: #FFFFC0"><a href="problems/M.pdf" target="_blank" class="problem-link-auto">M</a></th><th style="background: #C0FFC0"><a href="problems/N.pdf" target="_blank" class="problem-link-auto">N</a></th><th>Total att/solv</th>
+                </tr>
+                <tr class="even">
+                    <td>1</td><td>1013: Rutgers-Trivial in Yokohama (Rutgers Uni.)</td><td class="center">12</td><td class="right">1043</td><td class="yes">1/16</td><td class="yes">2/188</td><td class="center">0/--</td><td class="yes">1/29</td><td class="yes">2/65</td><td class="yes">1/16</td><td class="yes">2/122</td><td class="yes">1/137</td><td class="yes">5/240</td><td class="yes">1/32</td><td class="center">0/--</td><td class="yes">1/16</td><td class="firstYes">1/19</td><td class="yes">1/23</td><td>19/12</td>
+                </tr>
+                <tr class="odd">
+                    <td>2</td><td>1004: Yale-DFS (Yale)</td><td class="center">12</td><td class="right">1237</td><td class="yes">2/19</td><td class="yes">1/248</td><td class="center">0/--</td><td class="firstYes">1/18</td><td class="yes">3/102</td><td class="yes">1/45</td><td class="yes">2/177</td><td class="yes">1/205</td><td class="yes">1/131</td><td class="yes">1/56</td><td class="center">0/--</td><td class="yes">1/22</td><td class="yes">3/59</td><td class="yes">1/35</td><td>18/12</td>
+                </tr>
+                <tr class="even">
+                    <td>3</td><td>1027: NYU-Tralalero Tralalality (NYU)</td><td class="center">12</td><td class="right">1379</td><td class="yes">1/18</td><td class="yes">2/270</td><td class="center">0/--</td><td class="yes">1/59</td><td class="yes">4/175</td><td class="yes">3/55</td><td class="yes">2/136</td><td class="yes">1/197</td><td class="yes">1/207</td><td class="yes">1/46</td><td class="center">0/--</td><td class="yes">1/18</td><td class="yes">1/40</td><td class="yes">1/18</td><td>19/12</td>
+                </tr>
+                <tr class="odd">
+                    <td>4</td><td>1045: Columbia-0 (Columbia U)</td><td class="center">11</td><td class="right">946</td><td class="yes">1/14</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/50</td><td class="yes">1/112</td><td class="yes">1/45</td><td class="yes">1/176</td><td class="yes">1/242</td><td class="yes">1/122</td><td class="yes">1/38</td><td class="center">0/--</td><td class="yes">1/24</td><td class="yes">2/89</td><td class="yes">1/14</td><td>12/11</td>
+                </tr>
+                <tr class="even">
+                    <td>5</td><td>1026: Cornell-Gates Hall Lobby (Cornell)</td><td class="center">11</td><td class="right">1193</td><td class="yes">1/14</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/54</td><td class="yes">7/187</td><td class="yes">2/54</td><td class="yes">1/116</td><td class="yes">1/242</td><td class="yes">3/167</td><td class="yes">1/45</td><td class="center">0/--</td><td class="yes">1/23</td><td class="yes">1/92</td><td class="yes">1/19</td><td>20/11</td>
+                </tr>
+                <tr class="odd">
+                    <td>6</td><td>1017: Yale-Zimbru (Yale)</td><td class="center">11</td><td class="right">1205</td><td class="yes">2/30</td><td class="no">1/--</td><td class="center">0/--</td><td class="yes">1/43</td><td class="yes">3/142</td><td class="yes">1/50</td><td class="yes">2/155</td><td class="yes">3/229</td><td class="yes">2/221</td><td class="yes">1/21</td><td class="no">1/--</td><td class="yes">3/30</td><td class="yes">1/66</td><td class="yes">1/38</td><td>22/11</td>
+                </tr>
+                <tr class="even">
+                    <td>7</td><td>1001: Yale-WLB (Yale)</td><td class="center">11</td><td class="right">1258</td><td class="yes">1/26</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/40</td><td class="yes">2/106</td><td class="yes">2/71</td><td class="yes">2/195</td><td class="yes">1/132</td><td class="yes">1/242</td><td class="yes">1/95</td><td class="center">0/--</td><td class="yes">1/26</td><td class="yes">5/148</td><td class="yes">1/37</td><td>18/11</td>
+                </tr>
+                <tr class="odd">
+                    <td>8</td><td>1015: Rutgers-John Buhck Legends (Rutgers Uni.)</td><td class="center">10</td><td class="right">828</td><td class="yes">2/17</td><td class="no">3/--</td><td class="center">0/--</td><td class="yes">1/54</td><td class="yes">2/100</td><td class="yes">2/68</td><td class="yes">3/169</td><td class="center">0/--</td><td class="yes">1/155</td><td class="firstYes">2/21</td><td class="center">0/--</td><td class="yes">1/24</td><td class="yes">2/65</td><td class="yes">1/15</td><td>20/10</td>
+                </tr>
+                <tr class="even">
+                    <td>9</td><td>1040: Princeton 1 (Princeton)</td><td class="center">10</td><td class="right">832</td><td class="yes">1/19</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">2/45</td><td class="yes">2/130</td><td class="yes">1/25</td><td class="yes">1/156</td><td class="center">0/--</td><td class="yes">1/241</td><td class="yes">1/58</td><td class="center">0/--</td><td class="yes">1/19</td><td class="yes">1/70</td><td class="yes">1/29</td><td>12/10</td>
+                </tr>
+                <tr class="odd">
+                    <td>10</td><td>1038: NYU-Oriental Pearl (NYU)</td><td class="center">10</td><td class="right">1094</td><td class="yes">1/19</td><td class="no">1/--</td><td class="center">0/--</td><td class="yes">1/22</td><td class="yes">2/137</td><td class="yes">2/44</td><td class="yes">9/285</td><td class="no">1/--</td><td class="yes">1/147</td><td class="yes">2/65</td><td class="center">0/--</td><td class="yes">1/20</td><td class="yes">2/87</td><td class="yes">1/28</td><td>24/10</td>
+                </tr>
+                <tr class="even">
+                    <td>11</td><td>1036: NYU-Euphoria (NYU)</td><td class="center">10</td><td class="right">1127</td><td class="yes">1/18</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/45</td><td class="yes">2/187</td><td class="yes">1/60</td><td class="yes">4/230</td><td class="center">0/--</td><td class="yes">1/287</td><td class="yes">1/81</td><td class="center">0/--</td><td class="yes">1/19</td><td class="yes">1/93</td><td class="yes">1/27</td><td>14/10</td>
+                </tr>
+                <tr class="odd">
+                    <td>12</td><td>1021: SBU-Team-A (SUNY Stony Brook)</td><td class="center">9</td><td class="right">971</td><td class="yes">1/18</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/26</td><td class="yes">4/299</td><td class="yes">1/66</td><td class="yes">1/158</td><td class="center">0/--</td><td class="no">4/--</td><td class="yes">3/109</td><td class="center">0/--</td><td class="yes">1/23</td><td class="yes">1/116</td><td class="yes">1/56</td><td>18/9</td>
+                </tr>
+                <tr class="even">
+                    <td>13</td><td>1030: Cornell-6657Machine (Cornell)</td><td class="center">9</td><td class="right">1215</td><td class="yes">2/22</td><td class="no">2/--</td><td class="center">0/--</td><td class="yes">1/19</td><td class="yes">4/193</td><td class="yes">1/75</td><td class="no">2/--</td><td class="center">0/--</td><td class="yes">2/218</td><td class="yes">2/234</td><td class="center">0/--</td><td class="yes">1/94</td><td class="yes">2/155</td><td class="yes">2/45</td><td>21/9</td>
+                </tr>
+                <tr class="odd">
+                    <td>14</td><td>1020: SBU-Team-B-Gym-Bros (SUNY Stony Brook)</td><td class="center">9</td><td class="right">1265</td><td class="yes">1/13</td><td class="no">8/--</td><td class="center">0/--</td><td class="yes">2/46</td><td class="yes">5/222</td><td class="yes">6/70</td><td class="yes">1/273</td><td class="center">0/--</td><td class="no">3/--</td><td class="yes">6/153</td><td class="center">0/--</td><td class="yes">2/16</td><td class="yes">2/112</td><td class="yes">1/20</td><td>37/9</td>
+                </tr>
+                <tr class="even">
+                    <td>15</td><td>1031: Cornell-Okenshields (Cornell)</td><td class="center">8</td><td class="right">594</td><td class="yes">1/19</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/34</td><td class="yes">3/192</td><td class="yes">1/40</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">3/--</td><td class="yes">1/91</td><td class="center">0/--</td><td class="yes">1/43</td><td class="yes">2/88</td><td class="yes">1/27</td><td>14/8</td>
+                </tr>
+                <tr class="odd">
+                    <td>16</td><td>1053: Princeton 2 (Princeton)</td><td class="center">8</td><td class="right">1481</td><td class="yes">1/26</td><td class="no">1/--</td><td class="center">0/--</td><td class="yes">1/88</td><td class="yes">4/295</td><td class="yes">3/201</td><td class="no">3/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/248</td><td class="center">0/--</td><td class="yes">1/215</td><td class="yes">2/142</td><td class="yes">1/146</td><td>18/8</td>
+                </tr>
+                <tr class="even">
+                    <td>17</td><td>1010: Rutgers-Farmer John Buck (Rutgers Uni.)</td><td class="center">7</td><td class="right">716</td><td class="yes">1/14</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/27</td><td class="no">3/--</td><td class="yes">5/89</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">3/210</td><td class="center">0/--</td><td class="yes">1/44</td><td class="yes">2/113</td><td class="yes">1/79</td><td>17/7</td>
+                </tr>
+                <tr class="odd">
+                    <td>18</td><td>1025: NYU-Falsity (NYU)</td><td class="center">7</td><td class="right">773</td><td class="yes">1/24</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/193</td><td class="no">10/--</td><td class="yes">1/174</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">2/126</td><td class="center">0/--</td><td class="yes">1/20</td><td class="yes">2/116</td><td class="yes">2/60</td><td>20/7</td>
+                </tr>
+                <tr class="even">
+                    <td>19</td><td>1003: Yale-AWE (Yale)</td><td class="center">7</td><td class="right">780</td><td class="yes">1/20</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/31</td><td class="no">3/--</td><td class="yes">7/163</td><td class="no">5/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="yes">3/246</td><td class="center">0/--</td><td class="yes">1/20</td><td class="yes">2/100</td><td class="yes">1/20</td><td>26/7</td>
+                </tr>
+                <tr class="odd">
+                    <td>20</td><td>1023: NJIT-foo (NJIT)</td><td class="center">7</td><td class="right">821</td><td class="yes">1/18</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">2/99</td><td class="no">4/--</td><td class="yes">3/84</td><td class="no">11/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">4/172</td><td class="center">0/--</td><td class="yes">2/46</td><td class="yes">1/117</td><td class="yes">2/125</td><td>30/7</td>
+                </tr>
+                <tr class="even">
+                    <td>21</td><td>1046: Columbia-2 (Columbia U)</td><td class="center">7</td><td class="right">830</td><td class="yes">2/32</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/27</td><td class="yes">1/189</td><td class="no">7/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/63</td><td class="center">0/--</td><td class="yes">1/74</td><td class="yes">5/256</td><td class="yes">1/89</td><td>19/7</td>
+                </tr>
+                <tr class="odd">
+                    <td>22</td><td>1006: Rutgers-Segment Tree (Rutgers Uni.)</td><td class="center">7</td><td class="right">1036</td><td class="yes">1/14</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/53</td><td class="no">1/--</td><td class="yes">5/180</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">3/268</td><td class="yes">3/297</td><td class="center">0/--</td><td class="yes">1/14</td><td class="center">0/--</td><td class="yes">1/50</td><td>16/7</td>
+                </tr>
+                <tr class="even">
+                    <td>23</td><td>1056: Columbia-3 (Columbia U)</td><td class="center">7</td><td class="right">1096</td><td class="yes">1/23</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/29</td><td class="center">0/--</td><td class="no">3/--</td><td class="yes">4/287</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/91</td><td class="center">0/--</td><td class="yes">5/70</td><td class="yes">5/276</td><td class="yes">2/80</td><td>22/7</td>
+                </tr>
+                <tr class="odd">
+                    <td>24</td><td>1035: Cornell-Altruistic Algorithm (Cornell)</td><td class="center">7</td><td class="right">1099</td><td class="yes">1/18</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">2/35</td><td class="yes">2/244</td><td class="yes">10/298</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">9/--</td><td class="center">0/--</td><td class="yes">1/19</td><td class="yes">3/65</td><td class="yes">3/120</td><td>31/7</td>
+                </tr>
+                <tr class="even">
+                    <td>25</td><td>1005: Rutgers-we are john buck (Rutgers Uni.)</td><td class="center">6</td><td class="right">737</td><td class="yes">1/21</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/220</td><td class="no">10/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">5/199</td><td class="center">0/--</td><td class="yes">1/19</td><td class="yes">1/124</td><td class="yes">1/74</td><td>20/6</td>
+                </tr>
+                <tr class="odd">
+                    <td>26</td><td>1034: NYU-Poly4 (NYU)</td><td class="center">6</td><td class="right">1005</td><td class="yes">1/27</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">2/101</td><td class="no">8/--</td><td class="yes">6/162</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/140</td><td class="yes">1/185</td><td class="yes">1/270</td><td>20/6</td>
+                </tr>
+                <tr class="even">
+                    <td>27</td><td>1052: Princeton 3 (Princeton)</td><td class="center">6</td><td class="right">1030</td><td class="yes">2/24</td><td class="no">5/--</td><td class="center">0/--</td><td class="no">3/--</td><td class="center">0/--</td><td class="yes">1/213</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">2/253</td><td class="center">0/--</td><td class="yes">1/85</td><td class="yes">3/271</td><td class="yes">1/104</td><td>18/6</td>
+                </tr>
+                <tr class="odd">
+                    <td>28</td><td>1019: NJIT-bar (NJIT)</td><td class="center">6</td><td class="right">1246</td><td class="yes">1/23</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">2/217</td><td class="center">0/--</td><td class="yes">3/271</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="yes">1/96</td><td class="yes">6/286</td><td class="yes">1/193</td><td>16/6</td>
+                </tr>
+                <tr class="even">
+                    <td>29</td><td>1062: Cooper B (Cooper Union)</td><td class="center">5</td><td class="right">498</td><td class="yes">1/25</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/105</td><td class="center">0/--</td><td class="no">2/--</td><td class="no">5/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="yes">3/138</td><td class="center">0/--</td><td class="yes">2/51</td><td class="no">9/--</td><td class="yes">2/99</td><td>27/5</td>
+                </tr>
+                <tr class="odd">
+                    <td>30</td><td>1033: NYU-Bobst-First Search (NYU)</td><td class="center">5</td><td class="right">541</td><td class="yes">1/26</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/64</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/18</td><td class="yes">7/274</td><td class="yes">1/39</td><td>13/5</td>
+                </tr>
+                <tr class="even">
+                    <td>31</td><td>1061: Cooper A (Cooper Union)</td><td class="center">5</td><td class="right">587</td><td class="yes">2/24</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/76</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">4/--</td><td class="center">0/--</td><td class="yes">1/45</td><td class="yes">1/206</td><td class="yes">4/156</td><td>13/5</td>
+                </tr>
+                <tr class="odd">
+                    <td>32</td><td>1055: Columbia-1 (Columbia U)</td><td class="center">5</td><td class="right">610</td><td class="yes">1/20</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">2/100</td><td class="no">3/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">5/--</td><td class="center">0/--</td><td class="yes">1/73</td><td class="yes">2/196</td><td class="yes">3/141</td><td>17/5</td>
+                </tr>
+                <tr class="even">
+                    <td>33</td><td>1029: NYU-Poly2 (NYU)</td><td class="center">5</td><td class="right">773</td><td class="yes">2/24</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/245</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">2/212</td><td class="center">0/--</td><td class="yes">1/119</td><td class="no">4/--</td><td class="yes">1/133</td><td>12/5</td>
+                </tr>
+                <tr class="odd">
+                    <td>34</td><td>1028: NYU-Poly5 (NYU)</td><td class="center">5</td><td class="right">801</td><td class="yes">1/32</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/28</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">8/285</td><td class="center">0/--</td><td class="yes">1/44</td><td class="no">2/--</td><td class="yes">1/272</td><td>15/5</td>
+                </tr>
+                <tr class="even">
+                    <td>35</td><td>1050: Princeton 4 (Princeton)</td><td class="center">5</td><td class="right">840</td><td class="yes">1/35</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/293</td><td class="no">2/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="yes">2/265</td><td class="center">0/--</td><td class="yes">2/62</td><td class="center">0/--</td><td class="yes">1/145</td><td>11/5</td>
+                </tr>
+                <tr class="odd">
+                    <td>36</td><td>1058: Columbia-5 (Columbia U)</td><td class="center">5</td><td class="right">1080</td><td class="yes">1/154</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/216</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">3/171</td><td class="yes">2/234</td><td class="yes">1/245</td><td>10/5</td>
+                </tr>
+                <tr class="even">
+                    <td>37</td><td>1037: NYU-ATY (NYU)</td><td class="center">4</td><td class="right">412</td><td class="yes">1/19</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/195</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">4/--</td><td class="center">0/--</td><td class="yes">1/37</td><td class="center">0/--</td><td class="yes">1/161</td><td>9/4</td>
+                </tr>
+                <tr class="odd">
+                    <td>38</td><td>1042: Princeton 5 (Princeton)</td><td class="center">4</td><td class="right">625</td><td class="yes">1/111</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">3/139</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">3/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/112</td><td class="no">4/--</td><td class="yes">2/203</td><td>14/4</td>
+                </tr>
+                <tr class="even">
+                    <td>39</td><td>1022: NJIT-baz (NJIT)</td><td class="center">4</td><td class="right">665</td><td class="yes">3/48</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">3/273</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/65</td><td class="center">0/--</td><td class="yes">1/199</td><td>9/4</td>
+                </tr>
+                <tr class="odd">
+                    <td>40</td><td>1044: Columbia-9 (Columbia U)</td><td class="center">4</td><td class="right">667</td><td class="yes">1/53</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/69</td><td class="no">1/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">3/--</td><td class="center">0/--</td><td class="yes">2/178</td><td class="no">8/--</td><td class="yes">6/247</td><td>23/4</td>
+                </tr>
+                <tr class="even">
+                    <td>41</td><td>1009: Rutgers-buckran paneerselvam (Rutgers Uni.)</td><td class="center">4</td><td class="right">683</td><td class="yes">4/64</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/167</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">2/129</td><td class="no">5/--</td><td class="yes">1/243</td><td>13/4</td>
+                </tr>
+                <tr class="odd">
+                    <td>42</td><td>1018: SBU-Team-C (SUNY Stony Brook)</td><td class="center">3</td><td class="right">133</td><td class="yes">2/21</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/39</td><td class="no">1/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">3/--</td><td class="center">0/--</td><td class="yes">1/53</td><td class="center">0/--</td><td class="no">2/--</td><td>11/3</td>
+                </tr>
+                <tr class="even">
+                    <td>43</td><td>1032: NYU-Poly1 (NYU)</td><td class="center">3</td><td class="right">216</td><td class="yes">1/28</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/124</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">9/--</td><td class="center">0/--</td><td class="yes">1/64</td><td class="center">0/--</td><td class="no">3/--</td><td>15/3</td>
+                </tr>
+                <tr class="odd">
+                    <td>44</td><td>1007: Rutgers-one johnillion bucks (Rutgers Uni.)</td><td class="center">3</td><td class="right">280</td><td class="yes">1/39</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="no">3/--</td><td class="center">0/--</td><td class="yes">1/88</td><td class="no">1/--</td><td class="yes">1/153</td><td>10/3</td>
+                </tr>
+                <tr class="even">
+                    <td>45</td><td>1016: Rutgers-The Big Bucks (Rutgers Uni.)</td><td class="center">3</td><td class="right">305</td><td class="yes">2/39</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">3/136</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="yes">1/70</td><td class="center">0/--</td><td class="no">1/--</td><td>8/3</td>
+                </tr>
+                <tr class="odd">
+                    <td>46</td><td>1060: NJIT-razz (NJIT)</td><td class="center">3</td><td class="right">319</td><td class="yes">2/25</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="yes">1/184</td><td class="no">4/--</td><td class="yes">2/70</td><td>10/3</td>
+                </tr>
+                <tr class="even">
+                    <td>47</td><td>1024: SBU-Team-D (SUNY Stony Brook)</td><td class="center">3</td><td class="right">434</td><td class="yes">3/26</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">5/227</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">3/--</td><td class="center">0/--</td><td class="yes">1/61</td><td class="no">1/--</td><td class="no">2/--</td><td>15/3</td>
+                </tr>
+                <tr class="odd">
+                    <td>48</td><td>1054: QC-1 (Queens)</td><td class="center">3</td><td class="right">455</td><td class="yes">2/22</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">3/284</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="yes">2/69</td><td class="center">0/--</td><td class="no">3/--</td><td>12/3</td>
+                </tr>
+                <tr class="even">
+                    <td>49</td><td>1047: NCC-RuntimeErrors (NCC)</td><td class="center">2</td><td class="right">120</td><td class="yes">1/25</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">6/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/95</td><td class="center">0/--</td><td class="no">7/--</td><td>15/2</td>
+                </tr>
+                <tr class="odd">
+                    <td>50</td><td>1051: Columbia-8 (Columbia U)</td><td class="center">2</td><td class="right">121</td><td class="yes">1/50</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/71</td><td class="center">0/--</td><td class="center">0/--</td><td>2/2</td>
+                </tr>
+                <tr class="even">
+                    <td>51</td><td>1008: Touro W 2 (Touro University)</td><td class="center">2</td><td class="right">152</td><td class="yes">1/64</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">8/--</td><td class="center">0/--</td><td class="yes">1/88</td><td class="center">0/--</td><td class="center">0/--</td><td>10/2</td>
+                </tr>
+                <tr class="odd">
+                    <td>52</td><td>1002: Touro M Wolves (Touro University)</td><td class="center">2</td><td class="right">185</td><td class="yes">2/34</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">6/--</td><td class="center">0/--</td><td class="yes">1/131</td><td class="center">0/--</td><td class="center">0/--</td><td>10/2</td>
+                </tr>
+                <tr class="even">
+                    <td>53</td><td>1014: Rutgers-John DeBuck (Rutgers Uni.)</td><td class="center">2</td><td class="right">186</td><td class="yes">1/45</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/141</td><td class="center">0/--</td><td class="center">0/--</td><td>3/2</td>
+                </tr>
+                <tr class="odd">
+                    <td>54</td><td>1011: Rockefeller First Year PhDs (Rockefeller)</td><td class="center">2</td><td class="right">187</td><td class="yes">5/75</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="yes">1/32</td><td class="center">0/--</td><td class="no">1/--</td><td>10/2</td>
+                </tr>
+                <tr class="even">
+                    <td>55</td><td>1043: QC-2 (Queens)</td><td class="center">2</td><td class="right">297</td><td class="yes">1/21</td><td class="no">2/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="yes">3/236</td><td class="center">0/--</td><td class="no">2/--</td><td>10/2</td>
+                </tr>
+                <tr class="odd">
+                    <td>56</td><td>1039: NYU-Poly3 (NYU)</td><td class="center">2</td><td class="right">313</td><td class="yes">3/44</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">10/--</td><td class="center">0/--</td><td class="yes">4/169</td><td class="no">7/--</td><td class="no">5/--</td><td>29/2</td>
+                </tr>
+                <tr class="even">
+                    <td>57</td><td>1012: Rutgers-theBucksters (Rutgers Uni.)</td><td class="center">2</td><td class="right">430</td><td class="yes">2/120</td><td class="no">2/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">2/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/290</td><td class="no">3/--</td><td class="center">0/--</td><td>10/2</td>
+                </tr>
+                <tr class="odd">
+                    <td>58</td><td>1063: NCC-VillainousScholars (NCC)</td><td class="center">2</td><td class="right">501</td><td class="yes">5/173</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">1/248</td><td class="center">0/--</td><td class="center">0/--</td><td>6/2</td>
+                </tr>
+                <tr class="even">
+                    <td>59</td><td>1000: Touro W Ladybugs (Touro University)</td><td class="center">1</td><td class="right">42</td><td class="yes">1/42</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">3/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>4/1</td>
+                </tr>
+                <tr class="odd">
+                    <td>60</td><td>1064: Columbia-12 (Columbia U)</td><td class="center">1</td><td class="right">201</td><td class="yes">1/201</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="no">1/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>2/1</td>
+                </tr>
+                <tr class="even">
+                    <td>61</td><td>1041: NCC-ArrayOfSunshine (NCC)</td><td class="center">1</td><td class="right">296</td><td class="no">4/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="yes">2/276</td><td class="center">0/--</td><td class="center">0/--</td><td>6/1</td>
+                </tr>
+                <tr class="odd">
+                    <td>62</td><td>1049: Columbia-4 (Columbia U)</td><td class="center">0</td><td class="right">0</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>0/0</td>
+                </tr>
+                <tr class="even">
+                    <td>62</td><td>1057: Columbia-6 (Columbia U)</td><td class="center">0</td><td class="right">0</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>0/0</td>
+                </tr>
+                <tr class="odd">
+                    <td>62</td><td>1048: Columbia-7 (Columbia U)</td><td class="center">0</td><td class="right">0</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>0/0</td>
+                </tr>
+                <tr class="even">
+                    <td>62</td><td>1059: Columbia-10 (Columbia U)</td><td class="center">0</td><td class="right">0</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>0/0</td>
+                </tr>
+                <tr class="odd">
+                    <td>62</td><td>1065: Columbia-11 (Columbia U)</td><td class="center">0</td><td class="right">0</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td class="center">0/--</td><td>0/0</td>
+                </tr>
+                <tr>
+                    <td></td><td>Submitted/1st Yes/Total Yes</td><td></td><td></td><td class="center">95/13/60</td><td class="center">30/188/3</td><td class="center">0/--/0</td><td class="center">73/18/44</td><td class="center">109/65/18</td><td class="center">87/16/26</td><td class="center">63/116/14</td><td class="center">10/132/7</td><td class="center">44/122/13</td><td class="center">145/21/29</td><td class="center">1/--/0</td><td class="center">80/14/59</td><td class="center">120/19/31</td><td class="center">88/14/43</td><td>945/347</td>
+                </tr>
+            </TABLE>
+        </center>
+        <TABLE>
+            <tr>
+                <th><strong><u>Legend</u></strong></th>
+            </tr>
+            <tr>
+                <td class="yes">Solved</td>
+            </tr>
+            <tr>
+                <td class="firstYes">First to Solve</td>
+            </tr>
+            <tr>
+                <td class="pending">Pending</td>
+            </tr>
+            <tr>
+                <td class="no">Wrong</td>
+            </tr>
+        </TABLE>
+        <div class="tail">
+            <span class="right"><A HREF="https://pc2ccs.github.io/">PC^2 Homepage</A></span>
+        Created by <A HREF="https://pc2ccs.github.io/">CSUS PC^2</A> version 
+        9.11build 20261023 build 8271
+            <br>
+                    Last updated
+        Mon Nov 09 21:17:00 UTC 2026
+        </div>
+    </BODY>
+</HTML>

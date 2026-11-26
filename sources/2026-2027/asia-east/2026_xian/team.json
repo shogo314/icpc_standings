@@ -1,0 +1,5859 @@
+[
+  {
+    "id": "Team001",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "距离27考研还有65天",
+        "en": "65 days to the 2027 postgraduate exam"
+      }
+    },
+    "organization_id": "INST-037",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team002",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "一场3AC，智宇AK套路深",
+        "en": "A 3AC match, Zhiyu AK has deep tricks"
+      }
+    },
+    "organization_id": "INST-151",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team003",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "no,commander",
+        "en": "no,commander"
+      }
+    },
+    "organization_id": "INST-074",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team004",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "我vibe队友coding",
+        "en": "I vibe teammates coding"
+      }
+    },
+    "organization_id": "INST-011",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team005",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Code Ascending Unlimited",
+        "en": "Code Ascending Unlimited"
+      }
+    },
+    "organization_id": "INST-023",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team006",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "中山大学-什么",
+        "en": "SYSU_what"
+      }
+    },
+    "organization_id": "INST-031",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team007",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "来只奶龙",
+        "en": "need a milk dragon"
+      }
+    },
+    "organization_id": "INST-029",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team008",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "奶龙 998244343 丽",
+        "en": "nailong 998244353 li"
+      }
+    },
+    "organization_id": "INST-009",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team009",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "哇塞竟然是区域赛",
+        "en": "Parallelism Limit Exceeded"
+      }
+    },
+    "organization_id": "INST-211",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team010",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "云雾夜",
+        "en": "yokiCloud"
+      }
+    },
+    "organization_id": "INST-007",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team011",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Hacking to the Gate",
+        "en": "Hacking to the Gate"
+      }
+    },
+    "organization_id": "INST-118",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team012",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "文本",
+        "en": "Text"
+      }
+    },
+    "organization_id": "INST-038",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team013",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Sample Passed = Accepted",
+        "en": "Sample Passed = Accepted"
+      }
+    },
+    "organization_id": "INST-071",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team014",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "又是迷人的一天",
+        "en": "Another Charming Day"
+      }
+    },
+    "organization_id": "INST-039",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team015",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Follow Taffy Meow follow Taffy, thanks meow",
+        "en": "Follow Taffy Meow follow Taffy, thanks meow"
+      }
+    },
+    "organization_id": "INST-157",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team016",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "薇欧拉是好女孩",
+        "en": "Good Girl Viola"
+      }
+    },
+    "organization_id": "INST-166",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team017",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "不要辜负自己那颗不服输的心啊！",
+        "en": "Reborn for Xi'an Regional"
+      }
+    },
+    "organization_id": "INST-120",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team018",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "我沒意見",
+        "en": "No Problem"
+      }
+    },
+    "organization_id": "INST-127",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team019",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Hegemon",
+        "en": "Hegemon"
+      }
+    },
+    "organization_id": "INST-218",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team020",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Any team name suggestions",
+        "en": "Any team name suggestions"
+      }
+    },
+    "organization_id": "INST-085",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team021",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "拉文克劳之鹰",
+        "en": "Hawks from Ravenclaw"
+      }
+    },
+    "organization_id": "INST-179",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team022",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "mjmj",
+        "en": "mjmj"
+      }
+    },
+    "organization_id": "INST-177",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team023",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "KFC大队",
+        "en": "KFC Team"
+      }
+    },
+    "organization_id": "INST-092",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team024",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "慶曆四年春",
+        "en": "DeluluMaxxing"
+      }
+    },
+    "organization_id": "INST-234",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team025",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "X?L",
+        "en": "X?L"
+      }
+    },
+    "organization_id": "INST-067",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team026",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "CF拒绝评分",
+        "en": "CF reject rating"
+      }
+    },
+    "organization_id": "INST-061",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team027",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Mute On Hard",
+        "en": "Mute On Hard"
+      }
+    },
+    "organization_id": "INST-190",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team028",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "鹰号",
+        "en": "SKD 956"
+      }
+    },
+    "organization_id": "INST-104",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team029",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "劳大我发现网络流是O1的",
+        "en": "Mamba O(1) Flow"
+      }
+    },
+    "organization_id": "INST-082",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team030",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "耳畔虹蓝梦",
+        "en": "Earcsapphire Dreamtide"
+      }
+    },
+    "organization_id": "INST-041",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team031",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "水族馆章鱼堆叠，花园飞燕草丛生",
+        "en": "delta ten, delta ten"
+      }
+    },
+    "organization_id": "INST-049",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team032",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "朋友的队伍",
+        "en": "friend's ac"
+      }
+    },
+    "organization_id": "INST-076",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team033",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "mingchaonb",
+        "en": "mingchaonb"
+      }
+    },
+    "organization_id": "INST-148",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team034",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "青大梦之队",
+        "en": "QHU Dream Team"
+      }
+    },
+    "organization_id": "INST-231",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team035",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "热干面拌牛肉肉夹馍",
+        "en": "Hot Dry Noodles with Beef & Roujiamo"
+      }
+    },
+    "organization_id": "INST-221",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team036",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "UESTC_我的思路无懈可击",
+        "en": "UESTC_shuki"
+      }
+    },
+    "organization_id": "INST-180",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team037",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "一马当先",
+        "en": "NULL"
+      }
+    },
+    "organization_id": "INST-087",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team038",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "我的青春算竞物语果然有问题",
+        "en": "My Teen Algorithm Comp SNAFU"
+      }
+    },
+    "organization_id": "INST-050",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team039",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "醉星河",
+        "en": "Drunken Starlight"
+      }
+    },
+    "organization_id": "INST-078",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team040",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "richdown.oi",
+        "en": "richdown.oi"
+      }
+    },
+    "organization_id": "INST-026",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team041",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "good team name,plz",
+        "en": "good team name,plz"
+      }
+    },
+    "organization_id": "INST-066",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team042",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "津辉恋曲三重奏",
+        "en": "TJU Loveriche"
+      }
+    },
+    "organization_id": "INST-092",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team043",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "What do you do when an ACMer who got a big fat zero can only meow?",
+        "en": "What do you do when an ACMer who got a big fat zero can only meow?"
+      }
+    },
+    "organization_id": "INST-133",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team044",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Should I Play Too",
+        "en": "Should I Play Too"
+      }
+    },
+    "organization_id": "INST-141",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team045",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "奇特山羊",
+        "en": "G.O.A.T."
+      }
+    },
+    "organization_id": "INST-075",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team046",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "前湖曼巴",
+        "en": "Mambas in Qianhu"
+      }
+    },
+    "organization_id": "INST-070",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team047",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "AC不要停",
+        "en": "while(true){AC++}"
+      }
+    },
+    "organization_id": "INST-016",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team048",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "***",
+        "en": "***"
+      }
+    },
+    "organization_id": "INST-198",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team049",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "miao~",
+        "en": "miao~"
+      }
+    },
+    "organization_id": "INST-160",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team050",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "这题不会，d一下",
+        "en": "BrainEmpty"
+      }
+    },
+    "organization_id": "INST-033",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team051",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "UPC2025",
+        "en": "UPC2025"
+      }
+    },
+    "organization_id": "INST-025",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team052",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "auto ac  ^_^",
+        "en": "auto ac  ^_^"
+      }
+    },
+    "organization_id": "INST-097",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team053",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Guillemet",
+        "en": "Guillemet"
+      }
+    },
+    "organization_id": "INST-069",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team054",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "一个名额三年功，ACM一场空！",
+        "en": "Jia Hao"
+      }
+    },
+    "organization_id": "INST-147",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team055",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "君不见高堂评测悲全WA",
+        "en": "The review was all AC"
+      }
+    },
+    "organization_id": "INST-176",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team056",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "树下奶龙",
+        "en": "Nailong Under The Tree"
+      }
+    },
+    "organization_id": "INST-129",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team057",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "When Ruina Rmake Release?",
+        "en": "When Ruina Rmake Release?"
+      }
+    },
+    "organization_id": "INST-126",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team058",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Meet Chance Gain Glory",
+        "en": "Meet Chance Gain Glory"
+      }
+    },
+    "organization_id": "INST-118",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team059",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "百事狗",
+        "en": "Pepsi_Dog"
+      }
+    },
+    "organization_id": "INST-043",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team060",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Only Red",
+        "en": "Only Red"
+      }
+    },
+    "organization_id": "INST-149",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team061",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "obliviate",
+        "en": "obliviate"
+      }
+    },
+    "organization_id": "INST-067",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team062",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "WA自动机",
+        "en": "Wrong-Answer automation"
+      }
+    },
+    "organization_id": "INST-093",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team063",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Agate",
+        "en": "Agate"
+      }
+    },
+    "organization_id": "INST-170",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team064",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "西湖long警",
+        "en": "Longlong Warning"
+      }
+    },
+    "organization_id": "INST-214",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team065",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "朱東後援會",
+        "en": "Pig East Fan Club"
+      }
+    },
+    "organization_id": "INST-234",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team066",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Barbarian Invasion",
+        "en": "Barbarian Invasion"
+      }
+    },
+    "organization_id": "INST-225",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team067",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "SWU-PC",
+        "en": "SWU-PC"
+      }
+    },
+    "organization_id": "INST-195",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team068",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "魔仙堡",
+        "en": "byte witch"
+      }
+    },
+    "organization_id": "INST-228",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team069",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Rocket Undefeated",
+        "en": "Rocket Undefeated"
+      }
+    },
+    "organization_id": "INST-144",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team070",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "仍存一线生机于是发动最後攻勢",
+        "en": "Use That Passion For Our Final Assault"
+      }
+    },
+    "organization_id": "INST-080",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team071",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "晚安玛卡巴卡",
+        "en": "Night, Makka Pakka"
+      }
+    },
+    "organization_id": "INST-028",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team072",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "福音摇滚",
+        "en": "Gospel_rock"
+      }
+    },
+    "organization_id": "INST-014",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team073",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "冰冷鼠鼠",
+        "en": "Coldy Mouse"
+      }
+    },
+    "organization_id": "INST-117",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team074",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "不对也队",
+        "en": "WA XOR WC = AC"
+      }
+    },
+    "organization_id": "INST-022",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team075",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "哦齁齁齁",
+        "en": "Ohhh"
+      }
+    },
+    "organization_id": "INST-159",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team076",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "(un)retired",
+        "en": "(un)retired"
+      }
+    },
+    "organization_id": "INST-235",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team077",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "My Computer",
+        "en": "My Computer"
+      }
+    },
+    "organization_id": "INST-099",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team078",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Healthy Organic Veggies Hold W for Creative AC",
+        "en": "Healthy Organic Veggies Hold W for Creative AC"
+      }
+    },
+    "organization_id": "INST-095",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team079",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Xaleid scopiX RE:MASTER 理論值",
+        "en": "Xaleid scopiX RE:MASTER 101.0000%"
+      }
+    },
+    "organization_id": "INST-211",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team080",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "峰城大学算法竞赛同好会",
+        "en": "Hojo University Programming Contest Club"
+      }
+    },
+    "organization_id": "INST-162",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team081",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Mon3tr",
+        "en": "Mon3tr"
+      }
+    },
+    "organization_id": "INST-128",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team082",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Three Wrong Answerers Hiding in the Lab",
+        "en": "Three Wrong Answerers Hiding in the Lab"
+      }
+    },
+    "organization_id": "INST-150",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team083",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "惊觉往事历历历历已经年",
+        "en": "Ephemeral Eternity: Fleeting"
+      }
+    },
+    "organization_id": "INST-167",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team084",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "想想双一流该怎么做",
+        "en": "Think about how Double First-Class universities would respond"
+      }
+    },
+    "organization_id": "INST-155",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team085",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "今年秋招怎么这么难",
+        "en": "ACM is a scam"
+      }
+    },
+    "organization_id": "INST-187",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team086",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "DAYDAYhappy",
+        "en": "DAYDAYhappy"
+      }
+    },
+    "organization_id": "INST-003",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team087",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "摇椅和棉花娃娃",
+        "en": "Homura with Madoka"
+      }
+    },
+    "organization_id": "INST-088",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team088",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "秘术「快速傅里叶变换」",
+        "en": "Secret Art 「FFT」"
+      }
+    },
+    "organization_id": "INST-081",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team089",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "中山大学-[二阶堂希罗-又UB了]",
+        "en": "SYSU_No More UB"
+      }
+    },
+    "organization_id": "INST-031",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team090",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "家园火锅点特辣",
+        "en": "hotpot.chili++"
+      }
+    },
+    "organization_id": "INST-041",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team091",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "东北大学_到达胜利前无法回头",
+        "en": "NEU_while(!AC)"
+      }
+    },
+    "organization_id": "INST-001",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team092",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "清华北大钢老三",
+        "en": "THUPKUSTB"
+      }
+    },
+    "organization_id": "INST-048",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team093",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "别催了在调了",
+        "en": "theUnsolved"
+      }
+    },
+    "organization_id": "INST-042",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team094",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "bloom into you",
+        "en": "bloom into you"
+      }
+    },
+    "organization_id": "INST-068",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team095",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "终将成为你",
+        "en": "Bloom Into You"
+      }
+    },
+    "organization_id": "INST-152",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team096",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "我把整个IOI都删掉了",
+        "en": "I AK IOI"
+      }
+    },
+    "organization_id": "INST-154",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team097",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "任什么时候来",
+        "en": "When Ren Here"
+      }
+    },
+    "organization_id": "INST-088",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team098",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "黎卡今天吃什么",
+        "en": "What will Whalica eat today"
+      }
+    },
+    "organization_id": "INST-019",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team099",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "猫猫虫小队",
+        "en": "Team Capoo"
+      }
+    },
+    "organization_id": "INST-090",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team100",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "QwQ-orz",
+        "en": "QwQ-orz"
+      }
+    },
+    "organization_id": "INST-040",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team101",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "菲比啾比",
+        "en": "Feiba Choubi"
+      }
+    },
+    "organization_id": "INST-011",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team102",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "锦筝叹",
+        "en": "Zither Chant"
+      }
+    },
+    "organization_id": "INST-201",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team103",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "落花辞树",
+        "en": "Let it go"
+      }
+    },
+    "organization_id": "INST-056",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team104",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "ournote",
+        "en": "ournote"
+      }
+    },
+    "organization_id": "INST-148",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team105",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "教练我想拿牌子",
+        "en": "Coach, I want to win a medal"
+      }
+    },
+    "organization_id": "INST-004",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team106",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "飞鸿踏雪",
+        "en": "To be or not to be"
+      }
+    },
+    "organization_id": "INST-078",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team107",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "沉默懦弱错过成长生命幸福无垠无尽无央",
+        "en": "A loser with infinite happiness"
+      }
+    },
+    "organization_id": "INST-059",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team108",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "阿卡纳伊甸",
+        "en": "Arcana Eden"
+      }
+    },
+    "organization_id": "INST-028",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team109",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "你们都调不队",
+        "en": "make zzu great again"
+      }
+    },
+    "organization_id": "INST-216",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team110",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "ZJUT4",
+        "en": "ZJUT4"
+      }
+    },
+    "organization_id": "INST-155",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team111",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "凌空摘星",
+        "en": "Reach for the Stars"
+      }
+    },
+    "organization_id": "INST-173",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team112",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "The strongest born AC",
+        "en": "The strongest born AC"
+      }
+    },
+    "organization_id": "INST-003",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team113",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Hard Bronze Team Loves Silver and Gold",
+        "en": "Hard Bronze Team Loves Silver and Gold"
+      }
+    },
+    "organization_id": "INST-073",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team114",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "时光时光曼些巴",
+        "en": "Time Limit Mamba"
+      }
+    },
+    "organization_id": "INST-083",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team115",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "这是一个很重要的问题",
+        "en": "Very Important Problem"
+      }
+    },
+    "organization_id": "INST-127",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team116",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "WA的一声哭出来",
+        "en": "WA Weeps"
+      }
+    },
+    "organization_id": "INST-153",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team117",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "爱抖露码斯塔",
+        "en": "idol code master"
+      }
+    },
+    "organization_id": "INST-129",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team118",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "走地鸡的幻想乡",
+        "en": "SCUTChickenGensokyo"
+      }
+    },
+    "organization_id": "INST-060",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team119",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "再AC14题就好",
+        "en": "AC AC big shout"
+      }
+    },
+    "organization_id": "INST-024",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team120",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "罗德岛驻基沃托斯冒险家协会",
+        "en": "RhodesIslandAdventurers'GuildInKivotos"
+      }
+    },
+    "organization_id": "INST-049",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team121",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "AC自动机不会自动AC",
+        "en": "AC Automaton won't auto‑AC"
+      }
+    },
+    "organization_id": "INST-018",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team122",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Older Ginger Is Spicier",
+        "en": "Older Ginger Is Spicier"
+      }
+    },
+    "organization_id": "INST-157",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team123",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "做AK梦",
+        "en": "AK dreams"
+      }
+    },
+    "organization_id": "INST-064",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team124",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "凭什么遗憾留给我",
+        "en": "Echoes of Unjust Regrets"
+      }
+    },
+    "organization_id": "INST-055",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team125",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "如果转身后退就能回到那个夏天",
+        "en": "Summer Is Just Behind"
+      }
+    },
+    "organization_id": "INST-091",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team126",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "木叶三忍",
+        "en": "nnninja"
+      }
+    },
+    "organization_id": "INST-046",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team127",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "巴巴博弈论",
+        "en": "BBBoy theory"
+      }
+    },
+    "organization_id": "INST-123",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team128",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "因为教练催队名导致全员困难选择症",
+        "en": "The Coach-Rushed Name"
+      }
+    },
+    "organization_id": "INST-124",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team129",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "来自瓦纳海姆",
+        "en": "From Vanaheim"
+      }
+    },
+    "organization_id": "INST-047",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team130",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "四氧化三铁",
+        "en": "Fe3O4"
+      }
+    },
+    "organization_id": "INST-139",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team131",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Still Fighting",
+        "en": "Still Fighting"
+      }
+    },
+    "organization_id": "INST-136",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team132",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "world.execute(me);",
+        "en": "world.execute(me);"
+      }
+    },
+    "organization_id": "INST-214",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team133",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "挂科梭哈学长和旮旯高手加上原神手子将会摧毁算法竞赛",
+        "en": "Fail & All-in Genshin Galagame Ruin"
+      }
+    },
+    "organization_id": "INST-162",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team134",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Aim Climb",
+        "en": "Aim Climb"
+      }
+    },
+    "organization_id": "INST-209",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team135",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "旮旯给木领域大蛇",
+        "en": "God of Galgame"
+      }
+    },
+    "organization_id": "INST-137",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team136",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "老师我送的是挂历",
+        "en": "Teacher, I gave you a wall calendar."
+      }
+    },
+    "organization_id": "INST-131",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team137",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "夜航星",
+        "en": "YEHANGXING"
+      }
+    },
+    "organization_id": "INST-102",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team138",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "2026杭电7队",
+        "en": "2026HDU-T07"
+      }
+    },
+    "organization_id": "INST-125",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team139",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "triple pigs",
+        "en": "triple pigs"
+      }
+    },
+    "organization_id": "INST-063",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team140",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "cat wants cat get",
+        "en": "cat wants cat get"
+      }
+    },
+    "organization_id": "INST-094",
+    "group": [
+      "official",
+      "girl"
+    ]
+  },
+  {
+    "id": "Team141",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "同余方程组",
+        "en": "GDUT_CRT Crew"
+      }
+    },
+    "organization_id": "INST-108",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team142",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "CSM",
+        "en": "CSM"
+      }
+    },
+    "organization_id": "INST-012",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team143",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "拿到属于我们的一切",
+        "en": "Get everything that belongs to us"
+      }
+    },
+    "organization_id": "INST-106",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team144",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "击中月亮",
+        "en": "hit the moon"
+      }
+    },
+    "organization_id": "INST-167",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team145",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "渡鸦号",
+        "en": "SKD 32450"
+      }
+    },
+    "organization_id": "INST-104",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team146",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "啊对对队",
+        "en": "aVVV"
+      }
+    },
+    "organization_id": "INST-029",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team147",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Why Am I Sitting Here",
+        "en": "Why Am I Sitting Here"
+      }
+    },
+    "organization_id": "INST-051",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team148",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "西安邀请铁能否在区域赛找回一切",
+        "en": "Can the Xi’an Invitational iron be redeemed at regionals"
+      }
+    },
+    "organization_id": "INST-107",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team149",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Eternal stars of day and night rest at every window, forever and always",
+        "en": "Eternal stars of day and night rest at every window, forever and always"
+      }
+    },
+    "organization_id": "INST-226",
+    "group": [
+      "official",
+      "girl"
+    ]
+  },
+  {
+    "id": "Team150",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "AAA罚时批发",
+        "en": "AAAPenalitySupply"
+      }
+    },
+    "organization_id": "INST-011",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team151",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "CQU Flames",
+        "en": "CQU Flames"
+      }
+    },
+    "organization_id": "INST-218",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team152",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Wheat Waits For Me",
+        "en": "Wheat Waits For Me"
+      }
+    },
+    "organization_id": "INST-143",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team153",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "猫没有通过图灵测试",
+        "en": "Cat cannot pass turing test"
+      }
+    },
+    "organization_id": "INST-154",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team154",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "hfutxc001",
+        "en": "hfutxc001"
+      }
+    },
+    "organization_id": "INST-077",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team155",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "很弱的低手",
+        "en": "Legendary Grand Newbie"
+      }
+    },
+    "organization_id": "INST-127",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team156",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "以后",
+        "en": "After Us"
+      }
+    },
+    "organization_id": "INST-068",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team157",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "HanokoQWQ",
+        "en": "HanokoQWQ"
+      }
+    },
+    "organization_id": "INST-040",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team158",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "派蒙",
+        "en": "Paimon"
+      }
+    },
+    "organization_id": "INST-053",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team159",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "just mine",
+        "en": "just mine"
+      }
+    },
+    "organization_id": "INST-026",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team160",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "中山大学-奶人捧腹大校新生一队",
+        "en": "SYSU_NaiLongHaHaHa"
+      }
+    },
+    "organization_id": "INST-031",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team161",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Rebirth in 32 when friends forever 16",
+        "en": "Rebirth in 32 when friends forever 16"
+      }
+    },
+    "organization_id": "INST-056",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team162",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "在子渊桥邂逅麻衣学姐是否搞错了什么",
+        "en": "Did I get something wrong about meeting Senior Ma Yi at Ziyuan Bridge?"
+      }
+    },
+    "organization_id": "INST-124",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team163",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "SDCQ",
+        "en": "SDCQ"
+      }
+    },
+    "organization_id": "INST-005",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team164",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "旮旯小屋",
+        "en": "Galhome"
+      }
+    },
+    "organization_id": "INST-052",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team165",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "wsz",
+        "en": "wsz"
+      }
+    },
+    "organization_id": "INST-130",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team166",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "WHiZard",
+        "en": "WHiZard"
+      }
+    },
+    "organization_id": "INST-067",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team167",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "遥不可及",
+        "en": "Distant Dream"
+      }
+    },
+    "organization_id": "INST-167",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team168",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "哥布林之家",
+        "en": "goblin house"
+      }
+    },
+    "organization_id": "INST-110",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team169",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "无限喵喵",
+        "en": "Infinite Meows"
+      }
+    },
+    "organization_id": "INST-119",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team170",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "窝这一生如绿豆冰",
+        "en": "Kono Subarashii Green Bean Ice ni Shukufuku o!"
+      }
+    },
+    "organization_id": "INST-156",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team171",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Defy doom while alive",
+        "en": "Defy doom while alive"
+      }
+    },
+    "organization_id": "INST-157",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team172",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "打铁很爽",
+        "en": "Like Fe"
+      }
+    },
+    "organization_id": "INST-037",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team173",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "UESTC_且到夜之城",
+        "en": "UESTC_To_The_Night_City"
+      }
+    },
+    "organization_id": "INST-180",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team174",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "EDG",
+        "en": "EDG"
+      }
+    },
+    "organization_id": "INST-223",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team175",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "［中國翻譯］（C2026）超時喵限",
+        "en": "Meow Limit Exceed"
+      }
+    },
+    "organization_id": "INST-089",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team176",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "想做奶龙不容易",
+        "en": "Tough being Nai-Long"
+      }
+    },
+    "organization_id": "INST-062",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team177",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "我有罪",
+        "en": "forgive me"
+      }
+    },
+    "organization_id": "INST-197",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team178",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "zipmo",
+        "en": "zipmo"
+      }
+    },
+    "organization_id": "INST-161",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team179",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "千鳥",
+        "en": "Chidori"
+      }
+    },
+    "organization_id": "INST-183",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team180",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "又去打ICPC了，但她还会回来吗？",
+        "en": "ICPC·Awaiting Her"
+      }
+    },
+    "organization_id": "INST-145",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team181",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "某科学的ACM掌握",
+        "en": "Algorithm Out"
+      }
+    },
+    "organization_id": "INST-028",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team182",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "过往的画面全都是我不对",
+        "en": "The penalties were all on me"
+      }
+    },
+    "organization_id": "INST-201",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team183",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "循序渐进",
+        "en": "GDUT_BitByBit"
+      }
+    },
+    "organization_id": "INST-108",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team184",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Super laker king",
+        "en": "Super laker king"
+      }
+    },
+    "organization_id": "INST-003",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team185",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "纪中坑u分部",
+        "en": "sysmss_hku"
+      }
+    },
+    "organization_id": "INST-235",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team186",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "世中逢尔 雨中逢花",
+        "en": "blooms in rain"
+      }
+    },
+    "organization_id": "INST-220",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team187",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "tmp",
+        "en": "tmp"
+      }
+    },
+    "organization_id": "INST-191",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team188",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "我现在要做的事有三件：1喵2喵喵3喵喵喵",
+        "en": "meow meow meow"
+      }
+    },
+    "organization_id": "INST-006",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team189",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "我当时睡得可香了",
+        "en": "0d000721"
+      }
+    },
+    "organization_id": "INST-096",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team190",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "会赢的",
+        "en": "we will win"
+      }
+    },
+    "organization_id": "INST-172",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team191",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "上面金牌号丢了换这个号",
+        "en": "Same for silver."
+      }
+    },
+    "organization_id": "INST-035",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team192",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Flame Thieves",
+        "en": "Flame Thieves"
+      }
+    },
+    "organization_id": "INST-027",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team193",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "迎风向前",
+        "en": "against the wind"
+      }
+    },
+    "organization_id": "INST-072",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team194",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "gRey2b1Ack",
+        "en": "gRey2b1Ack"
+      }
+    },
+    "organization_id": "INST-150",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team195",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "飘向北方",
+        "en": "Sailing North"
+      }
+    },
+    "organization_id": "INST-102",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team196",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "是啊吃什么",
+        "en": "What to eat tonight"
+      }
+    },
+    "organization_id": "INST-088",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team197",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Set & Tree",
+        "en": "Set & Tree"
+      }
+    },
+    "organization_id": "INST-237",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team198",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "AC Maker",
+        "en": "AC Maker"
+      }
+    },
+    "organization_id": "INST-105",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team199",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "The Adventures of Gugu Gaga",
+        "en": "The Adventures of Gugu Gaga"
+      }
+    },
+    "organization_id": "INST-115",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team200",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "#include \"maimai.dx\"",
+        "en": "#include \"maimai.dx\""
+      }
+    },
+    "organization_id": "INST-165",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team201",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Greedy Cat Head",
+        "en": "Greedy Cat Head"
+      }
+    },
+    "organization_id": "INST-066",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team202",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "最后一发",
+        "en": "Last Submission"
+      }
+    },
+    "organization_id": "INST-090",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team203",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Alba",
+        "en": "Alba"
+      }
+    },
+    "organization_id": "INST-002",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team204",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "职业炼铜术士",
+        "en": "professional copper‑smelting warlock"
+      }
+    },
+    "organization_id": "INST-202",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team205",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "这是一个正经的队名",
+        "en": "heiheihei"
+      }
+    },
+    "organization_id": "INST-147",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team206",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "三核单线程",
+        "en": "3 Cores 1 Thread"
+      }
+    },
+    "organization_id": "INST-155",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team207",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "2026杭电4队",
+        "en": "2026HDU-T04"
+      }
+    },
+    "organization_id": "INST-125",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team208",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "路边大狗疯狂撕咬",
+        "en": "Wild Dog ferociously bite and tear"
+      }
+    },
+    "organization_id": "INST-083",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team209",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "东北大学_花吹雪",
+        "en": "NEU_HanaFubuki"
+      }
+    },
+    "organization_id": "INST-001",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team210",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "一只猪",
+        "en": "A pig"
+      }
+    },
+    "organization_id": "INST-041",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team211",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "杨桃星球 V",
+        "en": "Starfruit Supernova V"
+      }
+    },
+    "organization_id": "INST-154",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team212",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "三只企鹅",
+        "en": "GuGuGaGa"
+      }
+    },
+    "organization_id": "INST-050",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team213",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "邪恶柚子鸡",
+        "en": "English name"
+      }
+    },
+    "organization_id": "INST-058",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team214",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "共享大脑未连接",
+        "en": "SharedBrainOffline"
+      }
+    },
+    "organization_id": "INST-103",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team215",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "最后一舞",
+        "en": "Burn Myself"
+      }
+    },
+    "organization_id": "INST-098",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team216",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "不为人知的XCPC童谣",
+        "en": "Unknown XCPC"
+      }
+    },
+    "organization_id": "INST-201",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team217",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "枫落潮声起",
+        "en": "Maples fall with the tide awakes"
+      }
+    },
+    "organization_id": "INST-022",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team219",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Sylvan",
+        "en": "Sylvan"
+      }
+    },
+    "organization_id": "INST-013",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team220",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "WA加CE等于AC",
+        "en": "WA plus CE equals AC"
+      }
+    },
+    "organization_id": "INST-068",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team221",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "日上三竿，鱼水之欢，终获满滩，见着皆酸",
+        "en": "more eku"
+      }
+    },
+    "organization_id": "INST-132",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team222",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "转人机",
+        "en": "non-human"
+      }
+    },
+    "organization_id": "INST-049",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team223",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "UPC1145",
+        "en": "UPC1145"
+      }
+    },
+    "organization_id": "INST-025",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team224",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Fractured Iridescence",
+        "en": "Fractured Iridescence"
+      }
+    },
+    "organization_id": "INST-220",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team225",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "神秘",
+        "en": "Mystery"
+      }
+    },
+    "organization_id": "INST-146",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team226",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "无足鸟",
+        "en": "martlet"
+      }
+    },
+    "organization_id": "INST-114",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team227",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "happy ending",
+        "en": "happy ending"
+      }
+    },
+    "organization_id": "INST-144",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team228",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "218105633,HEX",
+        "en": "218105633,HEX"
+      }
+    },
+    "organization_id": "INST-063",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team229",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "可乐狗",
+        "en": "Cola_Dog"
+      }
+    },
+    "organization_id": "INST-043",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team230",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "砂糖橘看日出",
+        "en": "Citrus Greeting the Dawn"
+      }
+    },
+    "organization_id": "INST-137",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team231",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "今天必须取个队名",
+        "en": "Team name ddl today"
+      }
+    },
+    "organization_id": "INST-235",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team233",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "东北大学_钻石百合",
+        "en": "NEU_diamond lily"
+      }
+    },
+    "organization_id": "INST-001",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team234",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "一发就队",
+        "en": "Hit With Precision"
+      }
+    },
+    "organization_id": "INST-178",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team235",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "赛时总有神秘优化",
+        "en": "sixsixsix!?ac?!"
+      }
+    },
+    "organization_id": "INST-181",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team236",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "中山大学-真的菜队",
+        "en": "SYSU_Really vegetable"
+      }
+    },
+    "organization_id": "INST-031",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team237",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "AAA土豆批发钢壳厂",
+        "en": "Useless System and Tech (GZ)"
+      }
+    },
+    "organization_id": "INST-238",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team238",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "算法小区",
+        "en": "Algo Complexe"
+      }
+    },
+    "organization_id": "INST-219",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team239",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "卧室奶龙",
+        "en": "WashRooM Nailoong"
+      }
+    },
+    "organization_id": "INST-171",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team240",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "喝杯咖啡猪",
+        "en": "He Brew Coffee Pig"
+      }
+    },
+    "organization_id": "INST-020",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team241",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Easy sleep",
+        "en": "Easy sleep"
+      }
+    },
+    "organization_id": "INST-217",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team242",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "define int long long",
+        "en": "define int long long"
+      }
+    },
+    "organization_id": "INST-191",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team243",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "UESTC_凹歪西_饭克拉布",
+        "en": "UESTC_lyc_fans_club"
+      }
+    },
+    "organization_id": "INST-180",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team244",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Flawed_Jade",
+        "en": "Flawed_Jade"
+      }
+    },
+    "organization_id": "INST-138",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team245",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "swollen kskbl",
+        "en": "swollen kskbl"
+      }
+    },
+    "organization_id": "INST-199",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team246",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "AC or Delta Force",
+        "en": "AC or Delta Force"
+      }
+    },
+    "organization_id": "INST-100",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team247",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "WE MADE IT",
+        "en": "WE MADE IT"
+      }
+    },
+    "organization_id": "INST-086",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team248",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "不可视境界线",
+        "en": "Invisible Boundary"
+      }
+    },
+    "organization_id": "INST-014",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team249",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "漆黑的噬龙者",
+        "en": "Black Dragon Eater"
+      }
+    },
+    "organization_id": "INST-196",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team250",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Fashi-nashi AC-ari",
+        "en": "Fashi-nashi AC-ari"
+      }
+    },
+    "organization_id": "INST-054",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team251",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "中国人能飞",
+        "en": "Chinese can fly (CCF)"
+      }
+    },
+    "organization_id": "INST-042",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team252",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "师承Aori师姐",
+        "en": "Mentored by Senior Aori."
+      }
+    },
+    "organization_id": "INST-057",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team253",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "暮云书简",
+        "en": "Duskcloud Scroll"
+      }
+    },
+    "organization_id": "INST-097",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team254",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "全村最强的mt19937能AC吗",
+        "en": "mt19937"
+      }
+    },
+    "organization_id": "INST-174",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team255",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "队名长度对21（一个合数）取模",
+        "en": "Output the length modulo 41 (a prime)"
+      }
+    },
+    "organization_id": "INST-049",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team256",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "螺旋飞升",
+        "en": "GDUT_LuoxuanSOAR"
+      }
+    },
+    "organization_id": "INST-108",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team257",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "复制粘贴",
+        "en": "Ctrl_C+Ctrl_V"
+      }
+    },
+    "organization_id": "INST-116",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team258",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "HIEU ZhaoLiuYu Restaurant",
+        "en": "HIEU ZhaoLiuYu Restaurant"
+      }
+    },
+    "organization_id": "INST-175",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team259",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "紧闭的恋之瞳",
+        "en": "Perfect Mind Control"
+      }
+    },
+    "organization_id": "INST-207",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team260",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "我累铜泥丸",
+        "en": "woleitongniwan"
+      }
+    },
+    "organization_id": "INST-171",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team261",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "不许欺负小奶蛙",
+        "en": "Don’t Bully The Little Milky Frog"
+      }
+    },
+    "organization_id": "INST-034",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team262",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "UTG",
+        "en": "UTG"
+      }
+    },
+    "organization_id": "INST-041",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team263",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "回实验室的诱惑",
+        "en": "Temptation To Lab Team"
+      }
+    },
+    "organization_id": "INST-153",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team264",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "终帆",
+        "en": "The Last Voyage"
+      }
+    },
+    "organization_id": "INST-056",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team266",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "新王朝",
+        "en": "Untitled"
+      }
+    },
+    "organization_id": "INST-196",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team267",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "鸡鸡鸡鸡鸡鸡鸡",
+        "en": "JJJJJJJJJJJJJJ"
+      }
+    },
+    "organization_id": "INST-210",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team268",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "十余年玩游戏创未来",
+        "en": "synwyxcwl"
+      }
+    },
+    "organization_id": "INST-163",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team269",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "魔法少女猛男",
+        "en": "Magical Girl Mengnan"
+      }
+    },
+    "organization_id": "INST-109",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team270",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "SZTU_我不是蔡神",
+        "en": "SZTU_IAmNotCaiShen"
+      }
+    },
+    "organization_id": "INST-164",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team271",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "重生之厂里打A",
+        "en": "Rebirth: ACM at CSUST"
+      }
+    },
+    "organization_id": "INST-224",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team272",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "豆包，你累铜题丸",
+        "en": "PlayWithT"
+      }
+    },
+    "organization_id": "INST-009",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team273",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "奶long long",
+        "en": "Milk i64"
+      }
+    },
+    "organization_id": "INST-093",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team274",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "哈德曼的妖怪少女",
+        "en": "Harutoman no Youkai Shoujo"
+      }
+    },
+    "organization_id": "INST-081",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team275",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Last_dance",
+        "en": "Last_dance"
+      }
+    },
+    "organization_id": "INST-030",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team276",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "渡川",
+        "en": "Cross the river"
+      }
+    },
+    "organization_id": "INST-085",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team277",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Rolling Girl",
+        "en": "Rolling Girl"
+      }
+    },
+    "organization_id": "INST-099",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team278",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "2026杭电11队",
+        "en": "2026HDU-T11"
+      }
+    },
+    "organization_id": "INST-125",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team279",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "飞出迷楼",
+        "en": "Out of the Labyrinth"
+      }
+    },
+    "organization_id": "INST-122",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team280",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "银河星峰",
+        "en": "Galactic Star Peak"
+      }
+    },
+    "organization_id": "INST-087",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team281",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "M&M&M",
+        "en": "M&M&M"
+      }
+    },
+    "organization_id": "INST-236",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team282",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "涅槃涅槃涅槃",
+        "en": "Ph0en1x"
+      }
+    },
+    "organization_id": "INST-074",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team283",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "I have no idea.",
+        "en": "I have no idea."
+      }
+    },
+    "organization_id": "INST-138",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team284",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "词元跳动",
+        "en": "TokenDance"
+      }
+    },
+    "organization_id": "INST-080",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team285",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "查无此径",
+        "en": "No Such Path"
+      }
+    },
+    "organization_id": "INST-237",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team286",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "疑似mygo",
+        "en": "It's mygo"
+      }
+    },
+    "organization_id": "INST-050",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team287",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "队名WA2了",
+        "en": "Team Name Wa 2"
+      }
+    },
+    "organization_id": "INST-113",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team288",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Penalty Enjoyers",
+        "en": "Penalty Enjoyers"
+      }
+    },
+    "organization_id": "INST-158",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team289",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "AAA Xi'an bu da tie",
+        "en": "AAA Xi'an bu da tie"
+      }
+    },
+    "organization_id": "INST-190",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team290",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "四重奏",
+        "en": "Team Of Four"
+      }
+    },
+    "organization_id": "INST-121",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team291",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "可是雾月真的好可爱",
+        "en": "Bully a Cat?"
+      }
+    },
+    "organization_id": "INST-233",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team292",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "东北大学_甲乙丙丁戊己庚辛壬癸",
+        "en": "NEU_0123456789"
+      }
+    },
+    "organization_id": "INST-001",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team293",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "公费进西工大？真的假的 ？",
+        "en": "NPU for free？really？"
+      }
+    },
+    "organization_id": "INST-134",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team294",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "可燃冰红茶",
+        "en": "combustible ice black tea"
+      }
+    },
+    "organization_id": "INST-142",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team295",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "WeShowSpeed",
+        "en": "WeShowSpeed"
+      }
+    },
+    "organization_id": "INST-235",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team296",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "375points",
+        "en": "375points"
+      }
+    },
+    "organization_id": "INST-110",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team297",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "悲怆",
+        "en": "Pathetique"
+      }
+    },
+    "organization_id": "INST-078",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team298",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "不需要 ap 和 aj，需要 ac",
+        "en": "Dont'need ap and aj, need ac."
+      }
+    },
+    "organization_id": "INST-140",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team299",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "大明湖水怪",
+        "en": "The Monster in Daming Lake"
+      }
+    },
+    "organization_id": "INST-101",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team300",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "ACM里的不油腻大学生",
+        "en": "Nongrease"
+      }
+    },
+    "organization_id": "INST-080",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team301",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "南山猪咪队",
+        "en": "NS PIGS"
+      }
+    },
+    "organization_id": "INST-219",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team302",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "魔丸S暴力炸",
+        "en": "Magic Pill S Violent Explosion"
+      }
+    },
+    "organization_id": "INST-079",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team303",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "iPlayGenshin",
+        "en": "iPlayGenshin"
+      }
+    },
+    "organization_id": "INST-067",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team304",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Inline Qpow",
+        "en": "Inline Qpow"
+      }
+    },
+    "organization_id": "INST-085",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team305",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "? ! ! qvvp! ! ?",
+        "en": "? ! ! qvvp! ! ?"
+      }
+    },
+    "organization_id": "INST-218",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team306",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "前湖奶龙",
+        "en": "Nailoong in Qianhu"
+      }
+    },
+    "organization_id": "INST-070",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team307",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "关于我们本来以为读研就能戒掉网瘾这件事",
+        "en": "Be addiction to"
+      }
+    },
+    "organization_id": "INST-053",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team308",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "你是我的梦幻之AC",
+        "en": "You are my dream AC."
+      }
+    },
+    "organization_id": "INST-113",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team309",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "我WA故我在",
+        "en": "iWAthereforeIam"
+      }
+    },
+    "organization_id": "INST-060",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team310",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "重生之我在信大",
+        "en": "Reborn: My Life in IEU"
+      }
+    },
+    "organization_id": "INST-021",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team311",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "这一发AC",
+        "en": "Accepted, this one!"
+      }
+    },
+    "organization_id": "INST-215",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team312",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Creative AC",
+        "en": "Creative AC"
+      }
+    },
+    "organization_id": "INST-003",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team313",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "求你们了快选一个",
+        "en": "No more dilly"
+      }
+    },
+    "organization_id": "INST-211",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team314",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "nwafu1",
+        "en": "nwafu1"
+      }
+    },
+    "organization_id": "INST-189",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team319",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "主人的命令罢了",
+        "en": "master's command"
+      }
+    },
+    "organization_id": "INST-123",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team330",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "拿杯好戏2",
+        "en": "hold a cup2"
+      }
+    },
+    "organization_id": "INST-156",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team332",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "I went from college to university.",
+        "en": "I went from college to university."
+      }
+    },
+    "organization_id": "INST-143",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team333",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "1mp20v3 my531f",
+        "en": "1mp20v3 my531f"
+      }
+    },
+    "organization_id": "INST-069",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team334",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "ZZZ",
+        "en": "ZZZ"
+      }
+    },
+    "organization_id": "INST-102",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team335",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "200g 金牌和铁牌哪个更重",
+        "en": "Which heavier, the 200g gold or the 200g iron medal?"
+      }
+    },
+    "organization_id": "INST-139",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team336",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "队名难起？！？起难名队",
+        "en": "!?Hard nameman draH?!"
+      }
+    },
+    "organization_id": "INST-060",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team337",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "跃迁",
+        "en": "LeapGrad"
+      }
+    },
+    "organization_id": "INST-184",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team338",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "我的刀盾",
+        "en": "What the dog doing?"
+      }
+    },
+    "organization_id": "INST-036",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team339",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Y.Y.Y",
+        "en": "Y.Y.Y"
+      }
+    },
+    "organization_id": "INST-217",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team340",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "三航",
+        "en": "aaa"
+      }
+    },
+    "organization_id": "INST-191",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team341",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Lucky",
+        "en": "Lucky"
+      }
+    },
+    "organization_id": "INST-209",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team342",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Whatever",
+        "en": "Whatever"
+      }
+    },
+    "organization_id": "INST-032",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team343",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "我在ACM圈就像Deepseek直接干掉Chatgpt",
+        "en": "ACM lanlao"
+      }
+    },
+    "organization_id": "INST-099",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team344",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "十二奇策",
+        "en": "Tweleve Stratagems"
+      }
+    },
+    "organization_id": "INST-037",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team345",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "区区区",
+        "en": "QUQUQUQ"
+      }
+    },
+    "organization_id": "INST-189",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team346",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "北极星",
+        "en": "Polaris"
+      }
+    },
+    "organization_id": "INST-090",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team347",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "已婚奶龙学长在线退役",
+        "en": "Married Milk Dragon Senior Retires Online"
+      }
+    },
+    "organization_id": "INST-010",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team348",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "山高狐狸野",
+        "en": "High Peak Wild Foxes"
+      }
+    },
+    "organization_id": "INST-127",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team349",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "已被标记为牛弊",
+        "en": "SZU_O∧O"
+      }
+    },
+    "organization_id": "INST-163",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team350",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Ironman",
+        "en": "Ironman"
+      }
+    },
+    "organization_id": "INST-112",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team351",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "诺格号",
+        "en": "SKD 32507"
+      }
+    },
+    "organization_id": "INST-104",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team352",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "gugugaga",
+        "en": "gugugaga"
+      }
+    },
+    "organization_id": "INST-182",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team353",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "心如止水",
+        "en": "Be Water My Friend"
+      }
+    },
+    "organization_id": "INST-078",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team354",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "没绷住",
+        "en": "Beng"
+      }
+    },
+    "organization_id": "INST-186",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team355",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "在梯度为 upstream filled 的地方",
+        "en": "where gradient was in Account Suspended"
+      }
+    },
+    "organization_id": "INST-008",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team356",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "WA学弟",
+        "en": "OvO"
+      }
+    },
+    "organization_id": "INST-044",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team357",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "贷款也要打XCPC",
+        "en": "Loaning for XCPC"
+      }
+    },
+    "organization_id": "INST-046",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team358",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "总湿摇篮",
+        "en": "No Water and Power Unity"
+      }
+    },
+    "organization_id": "INST-191",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team359",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "H God Sauce Flavor Big Chicken",
+        "en": "H God Sauce Flavor Big Chicken"
+      }
+    },
+    "organization_id": "INST-073",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team360",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "这队名真难取",
+        "en": "404NOTFOUND"
+      }
+    },
+    "organization_id": "INST-020",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team361",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Aurora Ember · Everpeace",
+        "en": "Aurora Ember · Everpeace"
+      }
+    },
+    "organization_id": "INST-229",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team362",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Still Southwind",
+        "en": "Still Southwind"
+      }
+    },
+    "organization_id": "INST-193",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team363",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "God rewards the diligent",
+        "en": "God rewards the diligent"
+      }
+    },
+    "organization_id": "INST-222",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team364",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "天津ag超狼队",
+        "en": "Tianjin aowuaowu"
+      }
+    },
+    "organization_id": "INST-092",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team365",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "DeepSleep",
+        "en": "DeepSleep"
+      }
+    },
+    "organization_id": "INST-150",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team366",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Fragrant Dreams and Flourishing Flowers",
+        "en": "Fragrant Dreams and Flourishing Flowers"
+      }
+    },
+    "organization_id": "INST-177",
+    "group": [
+      "unofficial"
+    ]
+  },
+  {
+    "id": "Team367",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "温大一队",
+        "en": "WZU Team 1"
+      }
+    },
+    "organization_id": "INST-169",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team368",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "五虎仅剩一人，谁可担北伐先锋",
+        "en": "Five tiger only one, who can do"
+      }
+    },
+    "organization_id": "INST-065",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team369",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "The Heart of Genshin",
+        "en": "The Heart of Genshin"
+      }
+    },
+    "organization_id": "INST-201",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team370",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "NBU ZOO",
+        "en": "NBU ZOO"
+      }
+    },
+    "organization_id": "INST-095",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team371",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "The best algorithms under 1000 lines of code",
+        "en": "The best algorithms under 1000 lines of code"
+      }
+    },
+    "organization_id": "INST-188",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team372",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "天糖制造",
+        "en": "Made in Sugar"
+      }
+    },
+    "organization_id": "INST-055",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team373",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "玫瑰常开警告常在",
+        "en": "Rose"
+      }
+    },
+    "organization_id": "INST-232",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team374",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "三英荟寝室",
+        "en": "The Three Elites"
+      }
+    },
+    "organization_id": "INST-016",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team375",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "呼神护卫",
+        "en": "Expecto Patronum"
+      }
+    },
+    "organization_id": "INST-191",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team376",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "夜半钟声到客船",
+        "en": "QUT Freshman Team 3"
+      }
+    },
+    "organization_id": "INST-230",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team377",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "蕾缪乐不洗脚让我口腔溃疡",
+        "en": "Remyure's Unwashed Feet Gave Me Mouth Ulcers"
+      }
+    },
+    "organization_id": "INST-198",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team378",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Orz",
+        "en": "Orz"
+      }
+    },
+    "organization_id": "INST-158",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team379",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "东北大学_女生-1队",
+        "en": "NEU_girl-1team"
+      }
+    },
+    "organization_id": "INST-001",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team380",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "临兵斗者皆阵列在前",
+        "en": "Confront the soldiers Battle the warriors"
+      }
+    },
+    "organization_id": "INST-129",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team381",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "帝企鹅",
+        "en": "Emperor Penguins"
+      }
+    },
+    "organization_id": "INST-117",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team382",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "逆转未来",
+        "en": "GDUT El K4r0v"
+      }
+    },
+    "organization_id": "INST-108",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team383",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "奶龙们的第一次ICPC",
+        "en": "The Milkdragons' First ICPC"
+      }
+    },
+    "organization_id": "INST-194",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team384",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Let's Go, Hutai No.8",
+        "en": "Let's Go, Hutai No.8"
+      }
+    },
+    "organization_id": "INST-084",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team385",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "终不似，ACMer游",
+        "en": "As when we roamed as ACMers, young and few"
+      }
+    },
+    "organization_id": "INST-224",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team386",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "世界翻转",
+        "en": "Flip the World"
+      }
+    },
+    "organization_id": "INST-183",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team387",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "做就队",
+        "en": "AC"
+      }
+    },
+    "organization_id": "INST-135",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team388",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "灌注塔菲喵",
+        "en": "Follow Ace Taffy, meow~"
+      }
+    },
+    "organization_id": "INST-015",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team389",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "2026杭电2队",
+        "en": "2026HDU-T02"
+      }
+    },
+    "organization_id": "INST-125",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team390",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "红石蔷薇",
+        "en": "Ruby Rose"
+      }
+    },
+    "organization_id": "INST-059",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team391",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "请问您今天要来点牌子吗？？",
+        "en": "Is the Order a Medal??"
+      }
+    },
+    "organization_id": "INST-185",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team392",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "取名真是麻烦",
+        "en": "Naming is a hassle"
+      }
+    },
+    "organization_id": "INST-210",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team393",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "SZTU_躲在超市后门玩原神的三人",
+        "en": "SZTU_Night Genshin Impact"
+      }
+    },
+    "organization_id": "INST-164",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team394",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "10101100",
+        "en": "10101100"
+      }
+    },
+    "organization_id": "INST-028",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team395",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "machizo",
+        "en": "machizo"
+      }
+    },
+    "organization_id": "INST-199",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team396",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Electronic Ptilopsis",
+        "en": "Electronic Ptilopsis"
+      }
+    },
+    "organization_id": "INST-056",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team397",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Not Another Team Name of Void",
+        "en": "Not Another Team Name of Void"
+      }
+    },
+    "organization_id": "INST-051",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team398",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "线下面麻3q1来就打",
+        "en": "4m game waiting 1"
+      }
+    },
+    "organization_id": "INST-074",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team399",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "就叫这个吧",
+        "en": "Call it that"
+      }
+    },
+    "organization_id": "INST-238",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team400",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "无条件相信峰神",
+        "en": "Let the Wind Tell You"
+      }
+    },
+    "organization_id": "INST-111",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team401",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Sleeping on the WA tree",
+        "en": "Sleeping on the WA tree"
+      }
+    },
+    "organization_id": "INST-206",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team402",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "11408",
+        "en": "11408"
+      }
+    },
+    "organization_id": "INST-040",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team403",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "黎明曦光",
+        "en": "Dawnbreak Glow"
+      }
+    },
+    "organization_id": "INST-142",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team404",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "HORTUS DE ESCAPISMO",
+        "en": "HORTUS DE ESCAPISMO"
+      }
+    },
+    "organization_id": "INST-063",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team405",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "见习炼金术士",
+        "en": "Apprentice Alchemist"
+      }
+    },
+    "organization_id": "INST-202",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team406",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "任意门",
+        "en": "Anywhere Door"
+      }
+    },
+    "organization_id": "INST-072",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team407",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "阿梓喵",
+        "en": "Azu nyan"
+      }
+    },
+    "organization_id": "INST-018",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team408",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "领航者",
+        "en": "Navigator"
+      }
+    },
+    "organization_id": "INST-137",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team409",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "巴普特儿童乐园",
+        "en": "Bupt playground"
+      }
+    },
+    "organization_id": "INST-050",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team410",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "铜芯",
+        "en": "CuMate"
+      }
+    },
+    "organization_id": "INST-178",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team411",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "先生，这得花不少token",
+        "en": "Sir,a fortune in tokens!"
+      }
+    },
+    "organization_id": "INST-082",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team412",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "Who has extra token",
+        "en": "Who has extra token"
+      }
+    },
+    "organization_id": "INST-138",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team413",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "叽里呱啦说啥呢我是学文科的",
+        "en": "Liberal Arts Fellows"
+      }
+    },
+    "organization_id": "INST-022",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team414",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "UESTC_深度睡眠",
+        "en": "UESTC_DeepSleep"
+      }
+    },
+    "organization_id": "INST-180",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team415",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "别ban我豆包",
+        "en": "Don't ban Doubao"
+      }
+    },
+    "organization_id": "INST-017",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team416",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "队友说拿银就cos六花",
+        "en": "My teammate would cosplay Rikka if we got silver"
+      }
+    },
+    "organization_id": "INST-058",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team417",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "天山雄鹰队",
+        "en": "Tianshan Eagle"
+      }
+    },
+    "organization_id": "INST-122",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team418",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "是啊，开什么？",
+        "en": "Well，which to start？"
+      }
+    },
+    "organization_id": "INST-083",
+    "group": [
+      "official"
+    ]
+  },
+  {
+    "id": "Team218",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "啦啦队",
+        "en": "Lalalala"
+      }
+    },
+    "organization_id": "INST-012",
+    "group": [
+      "official",
+      "girl"
+    ]
+  },
+  {
+    "id": "Team232",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "无球六不改名",
+        "en": "BallSix"
+      }
+    },
+    "organization_id": "INST-123",
+    "group": [
+      "official",
+      "girl"
+    ]
+  },
+  {
+    "id": "Team265",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "无法查找",
+        "en": "not found"
+      }
+    },
+    "organization_id": "INST-186",
+    "group": [
+      "official",
+      "girl"
+    ]
+  },
+  {
+    "id": "Team315",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "葫芦娃救爷爷",
+        "en": "Pixel Time"
+      }
+    },
+    "organization_id": "INST-204",
+    "group": [
+      "unofficial"
+    ]
+  },
+  {
+    "id": "Team316",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "注意力大赛注意力战队",
+        "en": "Attention is all you need"
+      }
+    },
+    "organization_id": "INST-192",
+    "group": [
+      "unofficial"
+    ]
+  },
+  {
+    "id": "Team317",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "海底小纵队",
+        "en": "The Otonauts"
+      }
+    },
+    "organization_id": "INST-227",
+    "group": [
+      "unofficial"
+    ]
+  },
+  {
+    "id": "Team318",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "向着星辰与深渊",
+        "en": "Genshin"
+      }
+    },
+    "organization_id": "INST-203",
+    "group": [
+      "unofficial"
+    ]
+  },
+  {
+    "id": "Team320",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "常常一等",
+        "en": "CC1="
+      }
+    },
+    "organization_id": "INST-168",
+    "group": [
+      "unofficial"
+    ]
+  },
+  {
+    "id": "Team321",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "梦熊信奥-D 类参赛",
+        "en": "MengXiong_Unofficial"
+      }
+    },
+    "organization_id": "INST-045",
+    "group": [
+      "unofficial"
+    ]
+  },
+  {
+    "id": "Team322",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "不知道",
+        "en": "lmx sniper"
+      }
+    },
+    "organization_id": "INST-200",
+    "group": [
+      "unofficial"
+    ]
+  },
+  {
+    "id": "Team323",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "照输君",
+        "en": "Lord of Losses"
+      }
+    },
+    "organization_id": "INST-208",
+    "group": [
+      "unofficial"
+    ]
+  },
+  {
+    "id": "Team324",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "突然的陀螺",
+        "en": "TES Band: Making New International History"
+      }
+    },
+    "organization_id": "INST-192",
+    "group": [
+      "unofficial"
+    ]
+  },
+  {
+    "id": "Team325",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "信竞少女の廻天",
+        "en": "return mahou_otokonoko;"
+      }
+    },
+    "organization_id": "INST-204",
+    "group": [
+      "unofficial"
+    ]
+  },
+  {
+    "id": "Team326",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "西河谷底的发条公主",
+        "en": "Westriver Valleybottom's Clockwork Princess"
+      }
+    },
+    "organization_id": "INST-205",
+    "group": [
+      "unofficial"
+    ]
+  },
+  {
+    "id": "Team327",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "动态仙人掌批发",
+        "en": "(display (not (= P NP)))"
+      }
+    },
+    "organization_id": "INST-192",
+    "group": [
+      "unofficial"
+    ]
+  },
+  {
+    "id": "Team328",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "2026感受内训ACM组队",
+        "en": "Everyone feels"
+      }
+    },
+    "organization_id": "INST-213",
+    "group": [
+      "unofficial"
+    ]
+  },
+  {
+    "id": "Team329",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "没有赵哥的日子",
+        "en": "ICPC Without Saier"
+      }
+    },
+    "organization_id": "INST-205",
+    "group": [
+      "unofficial"
+    ]
+  },
+  {
+    "id": "Team331",
+    "name": {
+      "fallback_lang": "zh-CN",
+      "texts": {
+        "zh-CN": "梦熊-PKU-1",
+        "en": "MX-PKU-1"
+      }
+    },
+    "organization_id": "INST-045",
+    "group": [
+      "unofficial"
+    ]
+  }
+]

@@ -5,8 +5,9 @@ from string import ascii_uppercase
 
 
 def main():
-    IN = Path().joinpath("html", "ICPC 2025 Asia Taichung Regional.html")
-    OUT = Path().joinpath("json", "standings_2025_taichung.json")
+    root = Path(__file__).resolve().parent
+    IN = root / "sources" / "2025-2026" / "asia-pacific" / "2025_taichung" / "scoreboard.html"
+    OUT = root.joinpath("json", "standings_2025_taichung.json")
     with IN.open("r") as f:
         text = f.read()
     soup = BeautifulSoup(text, "html.parser")
