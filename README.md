@@ -98,3 +98,95 @@ python3 tools/convert_scoreboard.py moj sources/2026-2027/latin-america/2026_lat
 ```bash
 python3 tools/convert_xcpcio.py sources/2026-2027/asia-east/2026_xian json/standings_2026_xian.json
 ```
+
+## 今シーズンの追加大会・調査メモ
+
+2026年12月5日（日本時間）確認。対象は **2026–2027シーズン**。
+未追加候補を調査し、問題別の成績とチームごとの正解数・ペナルティを照合できた **15件（Division別）・延べ1066チーム** のJSONを追加しました。
+元データは `sources/2026-2027/<地域>/<大会ID>/`、変換結果は `json/standings_<大会ID>.json` に保存しています。
+取得日、出典URL、変換形式、本戦日・大会期間、保留理由は [imports.json](sources/2026-2027/imports.json) にも記録しています。
+世界全体の網羅リストではありません。日付は原則として現地日付です。
+
+### 追加済み
+
+| 地域 | 大会ID | 収録チーム | 本戦日または大会期間 | 出典 |
+| --- | --- | ---: | --- | --- |
+| asia-pacific | `2026_jakarta` | 80 | 2026-11-28〜2026-11-30（大会期間） | [順位表](https://competition.binus.ac.id/icpc2026/final/) |
+| europe | `2026_nwerc` | 139 | 2026-11-29 | [順位表](https://scoreboard.2026.nwerc.eu/) |
+| northern-eurasia | `2026_ural` | 68 | 2026-11-14 | [順位表](https://nerc.icpc.global/archive/2026/ural/standings.html) |
+| northern-eurasia | `2026_northwestern_russia` | 119 | 2026-11-14 | [順位表](https://nerc.itmo.ru/archive/2026/northern/standings.html) |
+| northern-eurasia | `2026_kazakhstan` | 170 | 2026-11-14 | [順位表](https://nerc.itmo.ru/archive/2026/kazakhstan/standings.html) |
+| northern-eurasia | `2026_belarus` | 60 | 11月14日 / 15日（要確認） | [順位表](https://acm.bsu.by/contests/300/standings/) |
+| northern-eurasia | `2026_southern_volga_russia` | 90 | 2026-11-08〜2026-11-10（大会期間） | [順位表](https://contest.sgu.ru/2026/standings/main.json) |
+| north-america | `2026_rocky_mountain_d1` | 38 | 2026-10-31 | [順位表](https://nacentral26.kattis.com/contests/nacentral26d1/standings/rocky-mountain/all) |
+| north-america | `2026_mid_central_d1` | 37 | 2026-10-31 | [順位表](https://nacentral26.kattis.com/contests/nacentral26d1/standings/mid-central/all) |
+| north-america | `2026_mid_atlantic_d1` | 64 | 2026-11-07 | [順位表](https://nasouth26.kattis.com/contests/nasouth26d1/standings/region/mid-atlantic-usa) |
+| north-america | `2026_south_central_d1` | 41 | 2026-11-07 | [順位表](https://nasouth26.kattis.com/contests/nasouth26d1/standings/region/scusa) |
+| north-america | `2026_southeast_d1` | 57 | 2026-11-07 | [順位表](https://nasouth26.kattis.com/contests/nasouth26d1/standings/region/southeast-usa) |
+| north-america | `2026_mid_atlantic_d2` | 53 | 2026-11-07 | [順位表](https://nasouth26.kattis.com/contests/nasouth26d2/standings/region/mid-atlantic-usa) |
+| north-america | `2026_south_central_d2` | 26 | 2026-11-07 | [順位表](https://nasouth26.kattis.com/contests/nasouth26d2/standings/region/scusa) |
+| north-america | `2026_southeast_d2` | 24 | 2026-11-07 | [順位表](https://nasouth26.kattis.com/contests/nasouth26d2/standings/region/southeast-usa) |
+
+JakartaとNWERCはDOMjudge形式の最終順位表です。カテゴリ表示をチーム名に含めず、順位欄が空白の同順位チームには直前の順位を引き継ぎます。
+チーム別の合計に加え、問題別の正解チーム数を原HTMLのサマリーと照合しています。
+Jakartaの会場はBINUS University Anggrek Campus、NWERCはKarlsruhe Institute of Technologyです。
+日付の根拠は [Jakarta公式日程](https://competition.binus.ac.id/icpc2026/index/importantdate) と [NWERC公式日程](https://2026.nwerc.eu/schedule) です。Jakartaは大会期間のみ確認済みです。
+
+北米はKattisの地域フィルターを使い、合同大会の全体表を複数地域として重複収録しないよう分けています。
+Mid-CentralとRocky MountainはCentral DivisionのD1、South Central・Southeast・Mid-AtlanticはSouth DivisionのD1・D2です。
+各JSONにはフィルター適用後の表示順位を保存しました。Central D1は計75チーム、South D1は計162チーム、South D2は計103チームです。
+South D2の大会登録数108チームとの差分5チームは、今回取得した3地域のフィルター表に含まれません。地域未確認のチームを推測して配分していません。
+開催日は [Mid-Central](https://mc.na.icpc.global/)、[Rocky Mountain](https://rm.na.icpc.global/)、[Southeast](https://se.na.icpc.global/) および [北米の開催案内](https://sas.codeforces.com/blog/entry/158366?mobile=true) によります。
+
+北ユーラシアのNERC順位表は正解時刻が「分:秒」なので、分未満を切り捨てて合計と照合しています。
+Ural・Kazakhstanの `*`、BelarusのGuest team、Southern and Volga Russiaの `unranked` は除外し、残したチームの原順位は保持しています（そのため順位に欠番があります）。
+NERC形式の末尾の `Accepted` 集計にはチーム別セルと差分があります（UralのH: セル25 / 集計26、Northwestern RussiaのD: 110 / 111、N: 114 / 116）。JSONはチーム別の確定セルを使い、全チームの正解数・ペナルティとの一致を検証しています。末尾集計を正解チーム数として代用していません。Kazakhstanの末尾集計はチーム別の正解数と一致します。
+Northwestern RussiaとKazakhstanは `nerc.icpc.global` で取得が途中停止したため、公式ページでも使われる `nerc.itmo.ru` の同じアーカイブから全HTMLを取得しました。
+Kazakhstanの原HTMLはWindows-1251で、そのまま保存し、変換時にHTMLの文字コード指定を読み取ります。
+
+開催情報は [Ural](https://nerc.icpc.global/subregions/ural.html)、[Northwestern Russia](https://nerc.icpc.global/subregions/northern.html)、[Kazakhstan](https://nerc.icpc.global/subregions/kazakhstan.html)、[Belarus](https://nerc.icpc.global/subregions/western.html)、[Southern and Volga Russia主催サイト](https://contest.sgu.ru/2026/) によります。
+Belarusは地域ページの11月14日と順位表ヘッダーの11月15日が食い違っており、本戦日の確定は保留しています。
+Southern and Volga Russiaは主催サイトの11月8–10日という大会期間を記録し、本戦日とは区別しています。
+
+### 再生成と検証
+
+北米は `tools/convert_scoreboard.py kattis`、それ以外は新しい `tools/convert_regional.py` を使います。
+DOMjudgeは `domjudge`、NERCは `nerc`、Belarusは `irunner`、Southern and Volga Russiaの順位表JSONは `sgu` を指定します。
+入力・出力の対応と形式は `imports.json` にあります。
+
+```bash
+python3 tools/convert_regional.py domjudge sources/2026-2027/asia-pacific/2026_jakarta/scoreboard.html json/standings_2026_jakarta.json
+python3 tools/convert_regional.py nerc sources/2026-2027/northern-eurasia/2026_ural/scoreboard.html json/standings_2026_ural.json
+python3 tools/convert_scoreboard.py kattis sources/2026-2027/north-america/2026_mid_central_d1/scoreboard.html json/standings_2026_mid_central_d1.json
+python3 -B tools/test_converters.py
+```
+
+検証では15件の再生成・原表とのチーム別集計照合、既存North Central形式との互換性、同順位、凍結・未確定セル・途中で切れたHTML・不完全なチーム行の拒否を確認します。
+Replayへの反映には、冒頭の手順どおりReplay側へのJSONコピーと大会登録が必要です。
+
+### 保留中
+
+| 大会 | 開催日（2026年） | 現状・追加に必要なもの |
+| --- | --- | --- |
+| Moscow / `2026_moscow` | 11月7日 | [全119チームの順位表](https://new.contest.yandex.ru/contests/102785/leaderboard?page=1&pageSize=200)を保存済み。正解時刻を分未満切り捨てで集計すると、1位は1396分となり公式1402分に一致しません。公式の時間集計方式を再現する対応が必要で、正解時刻や合計値を合わせるための補正はしていません。 |
+| Mid-Central D2 / `2026_mid_central_d2` | 10月31日 | [Kattis](https://nacentral26.kattis.com/contests/nacentral26d2/standings/)を保存済み。`Unfinalized results! / Scoreboard frozen`、終了前60分の凍結が残り、pendingが38セルあります。確定表が必要です。 |
+| Southern California / `2026_southern_california` | 11月7日 | [公式修正版最終順位表](https://scl.na.icpc.global/2026-2027-final-scoreboard/)は62チーム。順位・所属・正解数・時:分:秒の合計時間のみで問題別成績がないため、詳細表が必要です。 |
+| Indonesia National Contest / `2026_indonesia_national` | 10月24–25日（登録上の大会期間） | [ICPC公式順位](https://icpc.global/regionals/finder/Jakarta-National-2027/standings)は713件。問題別成績を確認できていないため保留。 |
+
+### 直近の再確認日程
+
+12月5日時点で本戦終了を確認できない大会は、上の追加候補に含めていません。
+
+| 大会 | 開催予定 | 出典・メモ |
+| --- | --- | --- |
+| Yokohama | 2026年12月5–6日、本戦は12月6日 | [公式日程](https://icpc.jp/2026/regional/)では12月6日のAsia Regional Contest枠は09:00–14:30（日本時間）。12月5日は練習。公式ページに観戦順位表・中継へのリンクあり。 |
+| Danang | 2026年12月10–11日 | [APAC公式の地域大会一覧](https://apac.icpc.global/regionals/) |
+| Yunlin | 2026年12月12–14日 | [APAC公式の地域大会一覧](https://apac.icpc.global/regionals/)。今年はTaichungではなくYunlin。 |
+| Northern Eurasia Finals | 2026年12月11–13日 | [公式地域大会日程](https://nerc.icpc.global/subregions/index.html)。各RegionalとFinalsは別大会。 |
+| SEERC | 2026年12月11–13日、本戦は12月13日 | [公式サイト](https://seerc.euc.icpc.global/)。Thessaloniki / Kyiv。[Thessaloniki会場の公式日程](https://seerc.euc.icpc.global/home-2026/schedule/)では本戦は12月13日10:00–15:00（ギリシャ時間）。 |
+| SWERC | 2026年12月18–20日、本戦は12月20日 | [Lyon会場の予定表](https://swerc.eu/2026/lyon/)（暫定日程）。 |
+| CERC 2026 | **2027年1月8–10日** | [公式サイト](https://cerc26.ii.uni.wroc.pl/)。Wrocław。大会名は2026だが開催は翌年、今シーズンに属する。 |
+
+Asia Eastは[XCPCIOの第51回データディレクトリ](https://github.com/xcpcio/board-data/tree/main/data/icpc/51st)も確認しました。
+確認時点で収録されているRegional本戦の5会場（西安・成都・武漢・南京・瀋陽）はすべて追加済みです。
+同階層の `*-warmup` と `*-invitational` はRegional本戦の未追加会場として数えていません。

@@ -1,0 +1,196 @@
+{
+  "season": "2026-2027",
+  "retrieved_on": "2026-12-05",
+  "notes": [
+    "held_onは本戦の現地日付。確定できないものはnull。event_datesは大会期間。",
+    "importedは当リポジトリのJSON生成済みを表す。ICPC Replayへのコピー・大会登録・公開状態は含まない。",
+    "NERC・Belarus・SGUは順位外の* / Guest / unrankedを除外し、残したチームの原順位を保持する。"
+  ],
+  "contests": [
+    {
+      "id": "2026_jakarta",
+      "name": "Asia Jakarta Regional",
+      "region": "asia-pacific",
+      "format": "domjudge",
+      "source_url": "https://competition.binus.ac.id/icpc2026/final/",
+      "held_on": null,
+      "event_dates": [
+        "2026-11-28",
+        "2026-11-30"
+      ],
+      "status": "imported",
+      "source_file": "asia-pacific/2026_jakarta/scoreboard.html",
+      "date_note": "大会期間のみ確認。本戦の現地日付は未設定。"
+    },
+    {
+      "id": "2026_nwerc",
+      "name": "Northwestern Europe Regional Contest",
+      "region": "europe",
+      "format": "domjudge",
+      "source_url": "https://scoreboard.2026.nwerc.eu/",
+      "held_on": "2026-11-29",
+      "event_dates": [
+        "2026-11-27",
+        "2026-11-29"
+      ],
+      "status": "imported",
+      "source_file": "europe/2026_nwerc/scoreboard.html"
+    },
+    {
+      "id": "2026_ural",
+      "name": "Ural Regional Contest",
+      "region": "northern-eurasia",
+      "format": "nerc",
+      "source_url": "https://nerc.icpc.global/archive/2026/ural/standings.html",
+      "held_on": "2026-11-14",
+      "status": "imported",
+      "source_file": "northern-eurasia/2026_ural/scoreboard.html"
+    },
+    {
+      "id": "2026_northwestern_russia",
+      "name": "Northwestern Russia Regional Contest",
+      "region": "northern-eurasia",
+      "format": "nerc",
+      "source_url": "https://nerc.itmo.ru/archive/2026/northern/standings.html",
+      "held_on": "2026-11-14",
+      "status": "imported",
+      "source_file": "northern-eurasia/2026_northwestern_russia/scoreboard.html"
+    },
+    {
+      "id": "2026_kazakhstan",
+      "name": "Kazakhstan Regional Contest",
+      "region": "northern-eurasia",
+      "format": "nerc",
+      "source_url": "https://nerc.itmo.ru/archive/2026/kazakhstan/standings.html",
+      "held_on": "2026-11-14",
+      "status": "imported",
+      "source_file": "northern-eurasia/2026_kazakhstan/scoreboard.html"
+    },
+    {
+      "id": "2026_belarus",
+      "name": "Belarus Regional Contest",
+      "region": "northern-eurasia",
+      "format": "irunner",
+      "source_url": "https://acm.bsu.by/contests/300/standings/",
+      "held_on": null,
+      "status": "imported",
+      "source_file": "northern-eurasia/2026_belarus/scoreboard.html",
+      "date_note": "公式地域ページは2026-11-14、順位表ヘッダーは2026-11-15。出典間の相違が未解決のためheld_onは未設定。"
+    },
+    {
+      "id": "2026_southern_volga_russia",
+      "name": "Southern and Volga Russia Regional Contest",
+      "region": "northern-eurasia",
+      "format": "sgu",
+      "source_url": "https://contest.sgu.ru/2026/standings/main.json",
+      "held_on": null,
+      "event_dates": [
+        "2026-11-08",
+        "2026-11-10"
+      ],
+      "status": "imported",
+      "source_file": "northern-eurasia/2026_southern_volga_russia/scoreboard.json",
+      "date_note": "主催サイトで大会期間を確認。本戦の現地日付は未設定。"
+    },
+    {
+      "id": "2026_rocky_mountain_d1",
+      "name": "rocky mountain d1",
+      "region": "north-america",
+      "format": "kattis",
+      "source_url": "https://nacentral26.kattis.com/contests/nacentral26d1/standings/rocky-mountain/all",
+      "held_on": "2026-10-31",
+      "status": "imported",
+      "source_file": "north-america/2026_rocky_mountain_d1/scoreboard.html"
+    },
+    {
+      "id": "2026_mid_central_d1",
+      "name": "mid central d1",
+      "region": "north-america",
+      "format": "kattis",
+      "source_url": "https://nacentral26.kattis.com/contests/nacentral26d1/standings/mid-central/all",
+      "held_on": "2026-10-31",
+      "status": "imported",
+      "source_file": "north-america/2026_mid_central_d1/scoreboard.html"
+    },
+    {
+      "id": "2026_mid_atlantic_d1",
+      "name": "mid atlantic d1",
+      "region": "north-america",
+      "format": "kattis",
+      "source_url": "https://nasouth26.kattis.com/contests/nasouth26d1/standings/region/mid-atlantic-usa",
+      "held_on": "2026-11-07",
+      "status": "imported",
+      "source_file": "north-america/2026_mid_atlantic_d1/scoreboard.html"
+    },
+    {
+      "id": "2026_south_central_d1",
+      "name": "south central d1",
+      "region": "north-america",
+      "format": "kattis",
+      "source_url": "https://nasouth26.kattis.com/contests/nasouth26d1/standings/region/scusa",
+      "held_on": "2026-11-07",
+      "status": "imported",
+      "source_file": "north-america/2026_south_central_d1/scoreboard.html"
+    },
+    {
+      "id": "2026_southeast_d1",
+      "name": "southeast d1",
+      "region": "north-america",
+      "format": "kattis",
+      "source_url": "https://nasouth26.kattis.com/contests/nasouth26d1/standings/region/southeast-usa",
+      "held_on": "2026-11-07",
+      "status": "imported",
+      "source_file": "north-america/2026_southeast_d1/scoreboard.html"
+    },
+    {
+      "id": "2026_mid_atlantic_d2",
+      "name": "mid atlantic d2",
+      "region": "north-america",
+      "format": "kattis",
+      "source_url": "https://nasouth26.kattis.com/contests/nasouth26d2/standings/region/mid-atlantic-usa",
+      "held_on": "2026-11-07",
+      "status": "imported",
+      "source_file": "north-america/2026_mid_atlantic_d2/scoreboard.html"
+    },
+    {
+      "id": "2026_south_central_d2",
+      "name": "south central d2",
+      "region": "north-america",
+      "format": "kattis",
+      "source_url": "https://nasouth26.kattis.com/contests/nasouth26d2/standings/region/scusa",
+      "held_on": "2026-11-07",
+      "status": "imported",
+      "source_file": "north-america/2026_south_central_d2/scoreboard.html"
+    },
+    {
+      "id": "2026_southeast_d2",
+      "name": "southeast d2",
+      "region": "north-america",
+      "format": "kattis",
+      "source_url": "https://nasouth26.kattis.com/contests/nasouth26d2/standings/region/southeast-usa",
+      "held_on": "2026-11-07",
+      "status": "imported",
+      "source_file": "north-america/2026_southeast_d2/scoreboard.html"
+    },
+    {
+      "id": "2026_moscow",
+      "name": "Moscow Regional Contest",
+      "region": "northern-eurasia",
+      "status": "held",
+      "held_on": "2026-11-07",
+      "source_url": "https://new.contest.yandex.ru/contests/102785/leaderboard?page=1&pageSize=200",
+      "source_file": "northern-eurasia/2026_moscow/scoreboard.html",
+      "reason": "全119チームの元データを保存。正解時刻を分未満切り捨てで集計すると公式ペナルティと一致しない（1位1396分対1402分）ため、現行形式への変換を保留。"
+    },
+    {
+      "id": "2026_mid_central_d2",
+      "name": "Mid-Central Division 2",
+      "region": "north-america",
+      "status": "held",
+      "held_on": "2026-10-31",
+      "source_url": "https://nacentral26.kattis.com/contests/nacentral26d2/standings/",
+      "source_file": "north-america/2026_mid_central_d2/scoreboard.html",
+      "reason": "Unfinalized results! / Scoreboard frozen。終了前60分が凍結されたまま、pendingが38セルあるため保留。"
+    }
+  ]
+}

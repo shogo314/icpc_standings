@@ -106,16 +106,24 @@ def kattis_cell(cell):
 
 
 def parse_kattis(soup):
+    if any(marker in text(soup) for marker in ("Unfinalized results!", "Scoreboard frozen")):
+        raise ValueError("Kattis順位表が未確定または凍結中です")
     table = soup.select_one("table.standings-table")
     header = table.select_one("thead tr").find_all("th", recursive=False)
-    problems = [text(cell) for cell in header[5:]]
+    # 保存済みの旧形式（国旗列なし）と、現行の地域旗列つきHTMLに対応する。
+    columns = {cell.get("data-name"): index for index, cell in enumerate(header)}
+    problem_start = columns.get("problem1", 5)
+    score_index = columns.get("solved", 3)
+    penalty_index = columns.get("penalty", 4)
+    logo_index = columns.get("logos", 2)
+    problems = [text(cell) for cell in header[problem_start:]]
     rows = {}
     for line, row in enumerate(table.select("tbody tr"), start=1):
         cells = row.find_all("td", recursive=False)
         rank, name = map(text, cells[:2])
-        university = cells[2].find("img")["alt"]
-        score, penalty = map(text, cells[3:5])
-        results = problem_results(problems, cells[5:], kattis_cell)
+        university = cells[logo_index].find("img")["alt"]
+        score, penalty = text(cells[score_index]), text(cells[penalty_index])
+        results = problem_results(problems, cells[problem_start:], kattis_cell)
         rows[str(line)] = team(rank, name, university, score, penalty, results)
     return problems, rows
 
