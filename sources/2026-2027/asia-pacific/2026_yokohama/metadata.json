@@ -1,0 +1,21 @@
+{
+  "id": "2026_yokohama",
+  "name": "ICPC 2026 Asia Yokohama Regional",
+  "season": "2026-2027",
+  "region": "asia-pacific",
+  "status": "prepared",
+  "held_on": "2026-12-06",
+  "timezone": "Asia/Tokyo",
+  "event_dates": ["2026-12-05", "2026-12-06"],
+  "schedule_source_url": "https://icpc.jp/2026/regional/",
+  "schedule_file": "schedule.html",
+  "standings_entry_url": "https://icpcsec.firebaseapp.com/",
+  "prepared_on": "2026-12-06",
+  "notes": [
+    "順位表入口は公式Regionalページから確認。順位表自体は未取得。",
+    "12月5日は練習。12月6日09:00–14:30は公式日程のAsia Regional Contest枠であり、実際の競技時間は取得時に確認する。",
+    "最終結果・凍結解除・全チーム表示を確認してからscoreboard.htmlとして保存する。",
+    "既存の横浜用変換はJavaScript描画後の2025年形式HTMLに対応。2026年の形式は未確認。",
+    "変換スクリプトの既定は競技300分・誤答20分。2026年の設定と一致するか確認してから使用する。"
+  ]
+}

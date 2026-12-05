@@ -1,12 +1,18 @@
 from pathlib import Path
+import argparse
 from bs4 import BeautifulSoup
 import json
 
 
 def main():
     root = Path(__file__).resolve().parents[1]
-    IN = root / "sources" / "2025-2026" / "asia-pacific" / "2025_yokohama" / "scoreboard.html"
-    OUT = root.joinpath("json", "standings_2025_yokohama.json")
+    parser = argparse.ArgumentParser(description="ブラウザで描画・保存した横浜順位表を変換する（2026年の形式は取得後に要確認）。")
+    parser.add_argument("--year", type=int, default=2025)
+    parser.add_argument("--input", type=Path)
+    parser.add_argument("--output", type=Path)
+    args = parser.parse_args()
+    IN = args.input or root / "sources" / f"{args.year}-{args.year + 1}" / "asia-pacific" / f"{args.year}_yokohama" / "scoreboard.html"
+    OUT = args.output or root / "json" / f"standings_{args.year}_yokohama.json"
     with IN.open("r") as f:
         text = f.read()
     soup = BeautifulSoup(text, "html.parser")

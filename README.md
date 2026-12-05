@@ -173,6 +173,28 @@ Replayへの反映には、冒頭の手順どおりReplay側へのJSONコピー�
 | Southern California / `2026_southern_california` | 11月7日 | [公式修正版最終順位表](https://scl.na.icpc.global/2026-2027-final-scoreboard/)は62チーム。順位・所属・正解数・時:分:秒の合計時間のみで問題別成績がないため、詳細表が必要です。 |
 | Indonesia National Contest / `2026_indonesia_national` | 10月24–25日（登録上の大会期間） | [ICPC公式順位](https://icpc.global/regionals/finder/Jakarta-National-2027/standings)は713件。問題別成績を確認できていないため保留。 |
 
+### 横浜2026：次回の取得準備
+
+準備のみ実施。順位表本体の取得・2026年JSONの生成・Replayへの登録はまだ行っていません。
+公式日程ページを `sources/2026-2027/asia-pacific/2026_yokohama/schedule.html` に保存し、
+開催日と出典・取得入口を同ディレクトリの [metadata.json](sources/2026-2027/asia-pacific/2026_yokohama/metadata.json) に記録しています。
+
+1. [公式Regionalページ](https://icpc.jp/2026/regional/)から[観戦順位表](https://icpcsec.firebaseapp.com/)を開き、**2026年12月6日の本戦**を選ぶ。12月5日の練習とは区別する。入口や大会の選択方法が変わっていれば、公式リンクをたどり直す。
+2. 本戦終了後、最終順位の公開・凍結解除・pending解消・全チーム表示を確認する。終了時刻を過ぎただけでは最終表と判断しない。
+3. 順位表の形式を確認する。既存スクリプトはブラウザで描画した2025年形式のHTML用なので、単純なcurlで取得した空のアプリHTMLは使わない。形式が同じなら描画後のHTMLを `sources/2026-2027/asia-pacific/2026_yokohama/scoreboard.html` に保存する。形式が変わっていれば、公開データと表示を確認して変換処理を更新する。
+4. 問題数・競技時間・誤答ペナルティを2026年の公式設定と照合する（スクリプトの既定は300分・20分）。そのうえで下記を実行し、全チームの正解数・ペナルティとの一致、件数・同順位・未正解セルを確認する。2026年形式への対応は未検証なので、エラーを無視して取り込まない。
+
+```bash
+python3 tools/yokohama.py --year 2026
+```
+
+成功時の出力先は `json/standings_2026_yokohama.json`。`--input PATH` / `--output PATH` でも指定できます。
+引数なしの既定は従来どおり2025年です。年度指定の追加後、2025年の保存済みHTMLから既存JSONを同一内容で再生成できることを確認しました。
+
+5. 検証後、`imports.json` とこのREADMEに出典・取得日・チーム数を追加する。
+6. Replay側の `public/json/` にコピーし、`app/standings_data.tsx` のインポート・`contest_data`・`json_data` に登録する。大会IDは `2026_yokohama`、シーズンは `2026–2027`、地域は `asia-pacific`、`heldOn` は **`2026-12-06`**。同順位の扱いは公式ルール・結果と照合して決める。
+7. Replayのビルドと並び順（横浜 → Jakarta → Seoul → South Pacific → 日本国内予選）を確認してからpushし、公開サイトで反映を確認する。
+
 ### 直近の再確認日程
 
 12月5日時点で本戦終了を確認できない大会は、上の追加候補に含めていません。
