@@ -13,14 +13,16 @@
       "region": "asia-pacific",
       "format": "domjudge",
       "source_url": "https://competition.binus.ac.id/icpc2026/final/",
-      "held_on": null,
+      "held_on": "2026-11-29",
       "event_dates": [
         "2026-11-28",
         "2026-11-30"
       ],
       "status": "imported",
       "source_file": "asia-pacific/2026_jakarta/scoreboard.html",
-      "date_note": "大会期間のみ確認。本戦の現地日付は未設定。"
+      "date_note": "公式Rundownで本戦は2026-11-29 10:00–15:00（GMT+7）と確認。大会期間とは区別する。",
+      "schedule_source_url": "https://competition.binus.ac.id/icpc2026/index/rundown",
+      "date_verified_on": "2026-12-06"
     },
     {
       "id": "2026_nwerc",

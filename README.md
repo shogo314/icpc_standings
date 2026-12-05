@@ -111,7 +111,7 @@ python3 tools/convert_xcpcio.py sources/2026-2027/asia-east/2026_xian json/stand
 
 | 地域 | 大会ID | 収録チーム | 本戦日または大会期間 | 出典 |
 | --- | --- | ---: | --- | --- |
-| asia-pacific | `2026_jakarta` | 80 | 2026-11-28〜2026-11-30（大会期間） | [順位表](https://competition.binus.ac.id/icpc2026/final/) |
+| asia-pacific | `2026_jakarta` | 80 | 2026-11-29（本戦） | [順位表](https://competition.binus.ac.id/icpc2026/final/) |
 | europe | `2026_nwerc` | 139 | 2026-11-29 | [順位表](https://scoreboard.2026.nwerc.eu/) |
 | northern-eurasia | `2026_ural` | 68 | 2026-11-14 | [順位表](https://nerc.icpc.global/archive/2026/ural/standings.html) |
 | northern-eurasia | `2026_northwestern_russia` | 119 | 2026-11-14 | [順位表](https://nerc.itmo.ru/archive/2026/northern/standings.html) |
@@ -130,7 +130,7 @@ python3 tools/convert_xcpcio.py sources/2026-2027/asia-east/2026_xian json/stand
 JakartaとNWERCはDOMjudge形式の最終順位表です。カテゴリ表示をチーム名に含めず、順位欄が空白の同順位チームには直前の順位を引き継ぎます。
 チーム別の合計に加え、問題別の正解チーム数を原HTMLのサマリーと照合しています。
 Jakartaの会場はBINUS University Anggrek Campus、NWERCはKarlsruhe Institute of Technologyです。
-日付の根拠は [Jakarta公式日程](https://competition.binus.ac.id/icpc2026/index/importantdate) と [NWERC公式日程](https://2026.nwerc.eu/schedule) です。Jakartaは大会期間のみ確認済みです。
+日付の根拠は [Jakarta公式Rundown](https://competition.binus.ac.id/icpc2026/index/rundown) と [NWERC公式日程](https://2026.nwerc.eu/schedule) です。2026年12月6日にJakartaの本戦を11月29日10:00–15:00（GMT+7）と確認しました。大会期間は11月28–30日です。
 
 北米はKattisの地域フィルターを使い、合同大会の全体表を複数地域として重複収録しないよう分けています。
 Mid-CentralとRocky MountainはCentral DivisionのD1、South Central・Southeast・Mid-AtlanticはSouth DivisionのD1・D2です。
