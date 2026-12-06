@@ -117,8 +117,8 @@ python3 tools/convert_xcpcio.py sources/2026-2027/asia-east/2026_xian json/stand
 | northern-eurasia | `2026_ural` | 68 | 2026-11-14 | [順位表](https://nerc.icpc.global/archive/2026/ural/standings.html) |
 | northern-eurasia | `2026_northwestern_russia` | 119 | 2026-11-14 | [順位表](https://nerc.itmo.ru/archive/2026/northern/standings.html) |
 | northern-eurasia | `2026_kazakhstan` | 170 | 2026-11-14 | [順位表](https://nerc.itmo.ru/archive/2026/kazakhstan/standings.html) |
-| northern-eurasia | `2026_belarus` | 60 | 11月14日 / 15日（要確認） | [順位表](https://acm.bsu.by/contests/300/standings/) |
-| northern-eurasia | `2026_southern_volga_russia` | 90 | 2026-11-08〜2026-11-10（大会期間） | [順位表](https://contest.sgu.ru/2026/standings/main.json) |
+| northern-eurasia | `2026_belarus` | 60 | 2026-11-15（本戦） | [順位表](https://acm.bsu.by/contests/300/standings/) |
+| northern-eurasia | `2026_southern_volga_russia` | 90 | 2026-11-10（本戦） | [順位表](https://contest.sgu.ru/2026/standings/main.json) |
 | north-america | `2026_rocky_mountain_d1` | 38 | 2026-10-31 | [順位表](https://nacentral26.kattis.com/contests/nacentral26d1/standings/rocky-mountain/all) |
 | north-america | `2026_mid_central_d1` | 37 | 2026-10-31 | [順位表](https://nacentral26.kattis.com/contests/nacentral26d1/standings/mid-central/all) |
 | north-america | `2026_mid_atlantic_d1` | 64 | 2026-11-07 | [順位表](https://nasouth26.kattis.com/contests/nasouth26d1/standings/region/mid-atlantic-usa) |
@@ -146,8 +146,8 @@ Northwestern RussiaとKazakhstanは `nerc.icpc.global` で取得が途中停止�
 Kazakhstanの原HTMLはWindows-1251で、そのまま保存し、変換時にHTMLの文字コード指定を読み取ります。
 
 開催情報は [Ural](https://nerc.icpc.global/subregions/ural.html)、[Northwestern Russia](https://nerc.icpc.global/subregions/northern.html)、[Kazakhstan](https://nerc.icpc.global/subregions/kazakhstan.html)、[Belarus](https://nerc.icpc.global/subregions/western.html)、[Southern and Volga Russia主催サイト](https://contest.sgu.ru/2026/) によります。
-Belarusは地域ページの11月14日と順位表ヘッダーの11月15日が食い違っており、本戦日の確定は保留しています。
-Southern and Volga Russiaは主催サイトの11月8–10日という大会期間を記録し、本戦日とは区別しています。
+2026年12月6日、Belarusの本戦日は[Codeforces Gym 106840の大会紹介](https://codeforces.com/gym/106840)で11月15日と確認しました。同ページのOfficial resultsは保存済みの公式順位表と同じURLを指し、順位表ヘッダーも11月15日です。地域一覧の11月14日よりこちらを採用します。Replayには公式参加60チームを既に収録しており、Gymでの練習・バーチャル参加の順位表を本戦結果として置き換えません。
+Southern and Volga Russiaは[サラトフ大の公式日程](https://contest.sgu.ru/2026/schedule)で11月10日の本戦（Основной тур соревнований）を確認しました。出典を同大会ディレクトリの `schedule.html` に保存しています。11月8–10日の大会期間とは区別し、Replayの開催日には11月10日を使います。
 
 ### 再生成と検証
 

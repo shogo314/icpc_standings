@@ -74,10 +74,12 @@
       "region": "northern-eurasia",
       "format": "irunner",
       "source_url": "https://acm.bsu.by/contests/300/standings/",
-      "held_on": null,
+      "held_on": "2026-11-15",
       "status": "imported",
       "source_file": "northern-eurasia/2026_belarus/scoreboard.html",
-      "date_note": "公式地域ページは2026-11-14、順位表ヘッダーは2026-11-15。出典間の相違が未解決のためheld_onは未設定。"
+      "date_note": "Codeforcesの大会紹介が本戦日を2026-11-15と明記し、Official resultsは保存済みの公式順位表を参照。順位表ヘッダーも11月15日。地域一覧の11月14日よりこちらを採用。",
+      "schedule_source_url": "https://codeforces.com/gym/106840",
+      "date_verified_on": "2026-12-06"
     },
     {
       "id": "2026_southern_volga_russia",
@@ -85,14 +87,16 @@
       "region": "northern-eurasia",
       "format": "sgu",
       "source_url": "https://contest.sgu.ru/2026/standings/main.json",
-      "held_on": null,
+      "held_on": "2026-11-10",
       "event_dates": [
         "2026-11-08",
         "2026-11-10"
       ],
       "status": "imported",
       "source_file": "northern-eurasia/2026_southern_volga_russia/scoreboard.json",
-      "date_note": "主催サイトで大会期間を確認。本戦の現地日付は未設定。"
+      "date_note": "サラトフ大の公式日程で2026-11-10のОсновной тур соревнований（本戦）を確認。大会期間とは区別する。",
+      "schedule_source_url": "https://contest.sgu.ru/2026/schedule",
+      "date_verified_on": "2026-12-06"
     },
     {
       "id": "2026_rocky_mountain_d1",
