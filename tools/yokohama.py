@@ -2,11 +2,12 @@ from pathlib import Path
 import argparse
 from bs4 import BeautifulSoup
 import json
+import re
 
 
 def main():
     root = Path(__file__).resolve().parents[1]
-    parser = argparse.ArgumentParser(description="ブラウザで描画・保存した横浜順位表を変換する（2026年の形式は取得後に要確認）。")
+    parser = argparse.ArgumentParser(description="ブラウザで描画・保存した横浜の終了後順位表を変換する（2025・2026年形式）。")
     parser.add_argument("--year", type=int, default=2025)
     parser.add_argument("--input", type=Path)
     parser.add_argument("--output", type=Path)
@@ -16,6 +17,9 @@ def main():
     with IN.open("r") as f:
         text = f.read()
     soup = BeautifulSoup(text, "html.parser")
+    clock = soup.select_one(".clock")
+    if clock is None or clock.get_text(strip=True) != "0:00:00":
+        parser.error("競技終了を確認できません。終了・凍結解除後のHTMLを保存してください。")
     standard_standings = (
         soup.find("body")
         .find("div", id="root")
@@ -105,6 +109,15 @@ def main():
         StandingsData.append(data)
         assert Penalty == Penalty_
         assert Score == Score_
+    assert StandingsData, "チーム行がありません"
+    assert len({row["TeamName"] for row in StandingsData}) == len(StandingsData), "チーム名が重複しています"
+    summary = standings[3].select(".team-problems .team-problem")
+    for label, cell in zip(TaskInfo, summary, strict=True):
+        match = re.fullmatch(r"(\d+) / (\d+) \((\d+)\)", cell.get_text(" ", strip=True))
+        assert match, f"サマリーが不明です: {label}"
+        solved = sum(row["TaskResults"].get(label, {}).get("Score", 0) for row in StandingsData)
+        attempted = sum(label in row["TaskResults"] for row in StandingsData)
+        assert (solved, attempted) == (int(match[1]), int(match[2])), f"問題別集計が不一致です: {label}"
     with OUT.open("w") as f:
         print(
             json.dumps(

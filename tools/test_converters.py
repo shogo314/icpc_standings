@@ -31,6 +31,7 @@ class ConverterTests(unittest.TestCase):
             "2026_mid_atlantic_d1": 64, "2026_mid_atlantic_d2": 53,
             "2026_south_central_d1": 41, "2026_south_central_d2": 26,
             "2026_southeast_d1": 57, "2026_southeast_d2": 24,
+            "2026_yokohama": 61,
         }
         seen = set()
         with tempfile.TemporaryDirectory() as directory:
@@ -41,10 +42,15 @@ class ConverterTests(unittest.TestCase):
                     seen.add(entry["id"])
                     script = "convert_scoreboard.py" if entry["format"] == "kattis" else "convert_regional.py"
                     output = Path(directory) / "standings.json"
-                    subprocess.run([
+                    command = [
                         sys.executable, "-B", str(ROOT / "tools" / script), entry["format"],
                         str(SOURCE / entry["source_file"]), str(output),
-                    ], check=True, capture_output=True)
+                    ]
+                    if entry["format"] == "yokohama":
+                        command = [sys.executable, "-B", str(ROOT / "tools/yokohama.py"),
+                                   "--year", "2026", "--input", str(SOURCE / entry["source_file"]),
+                                   "--output", str(output)]
+                    subprocess.run(command, check=True, capture_output=True)
                     actual = json.loads(output.read_text())
                     expected = json.loads((ROOT / "json" / f"standings_{entry['id']}.json").read_text())
                     self.assertEqual(expected, actual)
@@ -101,6 +107,17 @@ class ConverterTests(unittest.TestCase):
             ], capture_output=True, text=True)
             self.assertNotEqual(0, run.returncode)
             self.assertIn("途中で切れ", run.stderr)
+            self.assertFalse(output.exists())
+
+    def test_yokohama_frozen_snapshot_is_rejected(self):
+        frozen = SOURCE / "asia-pacific/2026_yokohama/snapshots/2026-12-06T042750Z/scoreboard.html"
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / "standings.json"
+            run = subprocess.run([
+                sys.executable, "-B", str(ROOT / "tools/yokohama.py"), "--year", "2026",
+                "--input", str(frozen), "--output", str(output),
+            ], capture_output=True, text=True)
+            self.assertNotEqual(0, run.returncode)
             self.assertFalse(output.exists())
 
 

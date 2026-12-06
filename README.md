@@ -101,8 +101,8 @@ python3 tools/convert_xcpcio.py sources/2026-2027/asia-east/2026_xian json/stand
 
 ## 今シーズンの追加大会・調査メモ
 
-2026年12月5日（日本時間）確認。対象は **2026–2027シーズン**。
-未追加候補を調査し、問題別の成績とチームごとの正解数・ペナルティを照合できた **15件（Division別）・延べ1066チーム** のJSONを追加しました。
+2026年12月6日（日本時間）更新。対象は **2026–2027シーズン**。
+未追加候補を調査し、問題別の成績とチームごとの正解数・ペナルティを照合できた **16件（Division別）・延べ1127チーム** のJSONを追加しました。
 元データは `sources/2026-2027/<地域>/<大会ID>/`、変換結果は `json/standings_<大会ID>.json` に保存しています。
 取得日、出典URL、変換形式、本戦日・大会期間、保留理由は [imports.json](sources/2026-2027/imports.json) にも記録しています。
 世界全体の網羅リストではありません。日付は原則として現地日付です。
@@ -111,6 +111,7 @@ python3 tools/convert_xcpcio.py sources/2026-2027/asia-east/2026_xian json/stand
 
 | 地域 | 大会ID | 収録チーム | 本戦日または大会期間 | 出典 |
 | --- | --- | ---: | --- | --- |
+| asia-pacific | `2026_yokohama` | 61 | 2026-12-06（本戦） | [順位表](https://icpcsec.firebaseapp.com/standings/) |
 | asia-pacific | `2026_jakarta` | 80 | 2026-11-29（本戦） | [順位表](https://competition.binus.ac.id/icpc2026/final/) |
 | europe | `2026_nwerc` | 139 | 2026-11-29 | [順位表](https://scoreboard.2026.nwerc.eu/) |
 | northern-eurasia | `2026_ural` | 68 | 2026-11-14 | [順位表](https://nerc.icpc.global/archive/2026/ural/standings.html) |
@@ -150,7 +151,7 @@ Southern and Volga Russiaは主催サイトの11月8–10日という大会期�
 
 ### 再生成と検証
 
-北米は `tools/convert_scoreboard.py kattis`、それ以外は新しい `tools/convert_regional.py` を使います。
+北米は `tools/convert_scoreboard.py kattis`、横浜は `tools/yokohama.py --year 2026`、その他の今回追加大会は `tools/convert_regional.py` を使います。
 DOMjudgeは `domjudge`、NERCは `nerc`、Belarusは `irunner`、Southern and Volga Russiaの順位表JSONは `sgu` を指定します。
 入力・出力の対応と形式は `imports.json` にあります。
 
@@ -161,7 +162,7 @@ python3 tools/convert_scoreboard.py kattis sources/2026-2027/north-america/2026_
 python3 -B tools/test_converters.py
 ```
 
-検証では15件の再生成・原表とのチーム別集計照合、既存North Central形式との互換性、同順位、凍結・未確定セル・途中で切れたHTML・不完全なチーム行の拒否を確認します。
+検証では16件の再生成・原表とのチーム別集計照合、既存North Central形式との互換性、同順位、凍結・未確定セル・途中で切れたHTML・不完全なチーム行の拒否を確認します。
 Replayへの反映には、冒頭の手順どおりReplay側へのJSONコピーと大会登録が必要です。
 
 ### 保留中
@@ -173,27 +174,36 @@ Replayへの反映には、冒頭の手順どおりReplay側へのJSONコピー�
 | Southern California / `2026_southern_california` | 11月7日 | [公式修正版最終順位表](https://scl.na.icpc.global/2026-2027-final-scoreboard/)は62チーム。順位・所属・正解数・時:分:秒の合計時間のみで問題別成績がないため、詳細表が必要です。 |
 | Indonesia National Contest / `2026_indonesia_national` | 10月24–25日（登録上の大会期間） | [ICPC公式順位](https://icpc.global/regionals/finder/Jakarta-National-2027/standings)は713件。問題別成績を確認できていないため保留。 |
 
-### 横浜2026：次回の取得準備
+### 横浜2026：凍結解除後の最終順位表
 
-準備のみ実施。順位表本体の取得・2026年JSONの生成・Replayへの登録はまだ行っていません。
-公式日程ページを `sources/2026-2027/asia-pacific/2026_yokohama/schedule.html` に保存し、
-開催日と出典・取得入口を同ディレクトリの [metadata.json](sources/2026-2027/asia-pacific/2026_yokohama/metadata.json) に記録しています。
+2026年12月6日16:48（日本時間）に[公式順位表](https://icpcsec.firebaseapp.com/standings/)をブラウザで描画して保存しました。
+元データは `sources/2026-2027/asia-pacific/2026_yokohama/scoreboard.html`、出力は `json/standings_2026_yokohama.json` です。
+61チーム・13問、競技300分・誤答20分。残り0:00:00、未確定セルなしを確認しました。
 
-1. [公式Regionalページ](https://icpc.jp/2026/regional/)から[観戦順位表](https://icpcsec.firebaseapp.com/)を開き、**2026年12月6日の本戦**を選ぶ。12月5日の練習とは区別する。入口や大会の選択方法が変わっていれば、公式リンクをたどり直す。
-2. 本戦終了後、最終順位の公開・凍結解除・pending解消・全チーム表示を確認する。終了時刻を過ぎただけでは最終表と判断しない。
-3. 順位表の形式を確認する。既存スクリプトはブラウザで描画した2025年形式のHTML用なので、単純なcurlで取得した空のアプリHTMLは使わない。形式が同じなら描画後のHTMLを `sources/2026-2027/asia-pacific/2026_yokohama/scoreboard.html` に保存する。形式が変わっていれば、公開データと表示を確認して変換処理を更新する。
-4. 問題数・競技時間・誤答ペナルティを2026年の公式設定と照合する（スクリプトの既定は300分・20分）。そのうえで下記を実行し、全チームの正解数・ペナルティとの一致、件数・同順位・未正解セルを確認する。2026年形式への対応は未検証なので、エラーを無視して取り込まない。
+| 順位 | チーム | 大学 | 正解数 | ペナルティ |
+| --- | --- | --- | ---: | ---: |
+| 1 | yawn at the top | The University of Osaka | 10 | 1298 |
+| 2 | bogosort | Kyoto University | 10 | 1327 |
+| 3 | polyrhythm | Kyoto University | 10 | 1378 |
+| 4 | Phantasm | Institute of Science Tokyo | 9 | 1110 |
+| 5 | u_u ..zZZ | The University of Tokyo | 9 | 1110 |
+
+全チームの正解数・ペナルティを照合し、13問すべての正解・提出チーム数をHTML末尾のサマリーと照合しました。
+正解数・総ペナルティが同じ場合に最終正解時刻で比較すると、61チームすべての表示順位と一致します。
+Replay側も `tieBreakOnLastSolve: true` を設定します（4位・5位は9問・1110分で同点）。
 
 ```bash
 python3 tools/yokohama.py --year 2026
+python3 -B tools/test_converters.py
 ```
 
-成功時の出力先は `json/standings_2026_yokohama.json`。`--input PATH` / `--output PATH` でも指定できます。
-引数なしの既定は従来どおり2025年です。年度指定の追加後、2025年の保存済みHTMLから既存JSONを同一内容で再生成できることを確認しました。
+引数なしの既定は2025年です。`--input PATH` / `--output PATH` で変更できます。
+2025年の保存済みHTMLからも既存JSONと同一内容を再生成できることを確認しています。
+変換は競技終了を確認できないHTMLと未確定セルを拒否し、チーム別・問題別集計を検証してから出力します。
 
-5. 検証後、`imports.json` とこのREADMEに出典・取得日・チーム数を追加する。
-6. Replay側の `public/json/` にコピーし、`app/standings_data.tsx` のインポート・`contest_data`・`json_data` に登録する。大会IDは `2026_yokohama`、シーズンは `2026–2027`、地域は `asia-pacific`、`heldOn` は **`2026-12-06`**。同順位の扱いは公式ルール・結果と照合して決める。
-7. Replayのビルドと並び順（横浜 → Jakarta → Seoul → South Pacific → 日本国内予選）を確認してからpushし、公開サイトで反映を確認する。
+公式日程・取得情報は同ディレクトリの `schedule.html` と [metadata.json](sources/2026-2027/asia-pacific/2026_yokohama/metadata.json) に保存しています。
+`snapshots/2026-12-06T042750Z/` は13:27時点の凍結中の比較資料です。最終JSONは `snapshots/2026-12-06T074845Z/` の取得結果を使います。
+Replayでは大会ID `2026_yokohama`、シーズン `2026–2027`、地域 `asia-pacific`、`heldOn: "2026-12-06"` とし、Asia Pacificの今シーズンの先頭に並べます。
 
 ### 直近の再確認日程
 
@@ -201,7 +211,6 @@ python3 tools/yokohama.py --year 2026
 
 | 大会 | 開催予定 | 出典・メモ |
 | --- | --- | --- |
-| Yokohama | 2026年12月5–6日、本戦は12月6日 | [公式日程](https://icpc.jp/2026/regional/)では12月6日のAsia Regional Contest枠は09:00–14:30（日本時間）。12月5日は練習。公式ページに観戦順位表・中継へのリンクあり。 |
 | Danang | 2026年12月10–11日 | [APAC公式の地域大会一覧](https://apac.icpc.global/regionals/) |
 | Yunlin | 2026年12月12–14日 | [APAC公式の地域大会一覧](https://apac.icpc.global/regionals/)。今年はTaichungではなくYunlin。 |
 | Northern Eurasia Finals | 2026年12月11–13日 | [公式地域大会日程](https://nerc.icpc.global/subregions/index.html)。各RegionalとFinalsは別大会。 |

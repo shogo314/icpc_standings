@@ -3,19 +3,30 @@
   "name": "ICPC 2026 Asia Yokohama Regional",
   "season": "2026-2027",
   "region": "asia-pacific",
-  "status": "prepared",
+  "status": "imported",
   "held_on": "2026-12-06",
   "timezone": "Asia/Tokyo",
-  "event_dates": ["2026-12-05", "2026-12-06"],
+  "event_dates": [
+    "2026-12-05",
+    "2026-12-06"
+  ],
   "schedule_source_url": "https://icpc.jp/2026/regional/",
   "schedule_file": "schedule.html",
   "standings_entry_url": "https://icpcsec.firebaseapp.com/",
   "prepared_on": "2026-12-06",
   "notes": [
-    "順位表入口は公式Regionalページから確認。順位表自体は未取得。",
-    "12月5日は練習。12月6日09:00–14:30は公式日程のAsia Regional Contest枠であり、実際の競技時間は取得時に確認する。",
-    "最終結果・凍結解除・全チーム表示を確認してからscoreboard.htmlとして保存する。",
-    "既存の横浜用変換はJavaScript描画後の2025年形式HTMLに対応。2026年の形式は未確認。",
-    "変換スクリプトの既定は競技300分・誤答20分。2026年の設定と一致するか確認してから使用する。"
-  ]
+    "2026-12-06 16:48（日本時間）に残り0:00:00・pendingなしの凍結解除後順位表を取得。",
+    "描画後HTMLは2025年と同じ形式。全61チームの正解数・総ペナルティを問題別セルから照合。",
+    "13問すべての正解・提出チーム数を末尾サマリーと照合。",
+    "同じ正解数・ペナルティの場合は最終正解時刻を用いると全61チームの表示順位に一致。4・5位はいずれも9問・1110分。",
+    "競技300分・誤答20分。準備時点の公式日程枠09:00–14:30とは区別する。",
+    "snapshots/2026-12-06T042750Z/は凍結中の比較資料で、Replayには使用しない。"
+  ],
+  "source_url": "https://icpcsec.firebaseapp.com/standings/",
+  "source_file": "scoreboard.html",
+  "retrieved_at": "2026-12-06T07:48:45.720Z",
+  "teams": 61,
+  "problems": 13,
+  "duration_minutes": 300,
+  "wrong_attempt_penalty_minutes": 20
 }
